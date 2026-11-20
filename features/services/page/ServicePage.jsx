@@ -6,16 +6,17 @@ import WhoWeAre from "../components/WhoWeAre";
 import Section4 from "../components/Section4";
 import Faqs from "../components/Faqs";
 import ContactSection from "@/components/Form/ContactSection";
-function ServicePage() {
+function ServicePage({ data }) {
+
   return (
     <>
-      <HeroSection></HeroSection> //d 
-      <Section3></Section3> //d 
-      <Section2></Section2> //d 
+      <HeroSection dynamicData={data.HeroSection}></HeroSection> //d
+      <Section3 data={data.Section2}></Section3> //d
+      <Section2 data={data.Section3}></Section2> //d
       <WhoWeAre></WhoWeAre>
-      <Section4></Section4> //d 
+      <Section4 data={data.section4}></Section4> //d
       <ContactSection></ContactSection>
-      <Faqs /> //5
+      <Faqs faqs={data.faq.faqs} /> //5
     </>
   );
 }

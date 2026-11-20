@@ -10,76 +10,21 @@ export interface SERVICE_CARD {
   title: string;
   para: string;
   imageSrc: string;
-  /** Optional: falls back to the card title */
   imageAlt?: string;
-  /** Optional small label on the image, e.g. "Repair" */
   tag?: string;
-  /** Optional: defaults to "Enquire now" */
   ctaLabel?: string;
-  /** Optional: defaults to "/contact-us" */
   ctaHref?: string;
 }
 
 export interface SECTION_DATA {
-  eyebrow: string;
-  h2_title: string;
-  para: string;
-  cards: SERVICE_CARD[];
+  eyebrow?: string;
+  h2_title?: string;
+  para?: string;
+  cards?: SERVICE_CARD[];
 }
 
 type Section3Props = {
-  data?: Partial<SECTION_DATA>;
-};
-
-/* ---------- Default (dummy) data, replace with dynamic data ---------- */
-const DEFAULT_DATA: SECTION_DATA = {
-  eyebrow: "Sofa repair services",
-  h2_title: "Every kind of sofa, restored properly",
-  para: "Different sofas fail in different ways. Here are the types we repair most often, each handled by a craftsman who knows its frame, padding and finish.",
-  cards: [
-    {
-      id: 1,
-      title: "High Back Sofa Repair",
-      para: "Sagging backrests, loose joints and worn padding restored so tall sofas regain their shape and support.",
-      imageSrc: "/home/s2/dummy1.jpg",
-      tag: "Repair",
-    },
-    {
-      id: 2,
-      title: "Carving Sofa Repair",
-      para: "Hand-carved wooden frames repaired and polished with a matching finish, so every detail keeps its character.",
-      imageSrc: "/home/s2/dummy2.jpg",
-      tag: "Repair",
-    },
-    {
-      id: 3,
-      title: "Chesterfield Sofa Repair",
-      para: "Deep-button tufting, rolled arms and upholstery refreshed with careful hand finishing.",
-      imageSrc: "/home/s2/dummy3.jpg",
-      tag: "Repair",
-    },
-    {
-      id: 4,
-      title: "L-Shape Sofa Repair",
-      para: "Corner joints, frames and cushions strengthened so large sectional sofas feel solid again.",
-      imageSrc: "/home/s2/dummy4.jpg",
-      tag: "Repair",
-    },
-    {
-      id: 5,
-      title: "Cushion & Fabric Replacement",
-      para: "Fresh high-density foam and upholstery fabric, chosen to match your room and your daily use.",
-      imageSrc: "/home/s2/dummy1.jpg",
-      tag: "Refresh",
-    },
-    {
-      id: 6,
-      title: "Leather Sofa Repair",
-      para: "Cracks, scuffs and worn seats treated and re-coloured for a smooth, even finish.",
-      imageSrc: "/home/s2/dummy2.jpg",
-      tag: "Repair",
-    },
-  ],
+  data?: SECTION_DATA;
 };
 
 /* ---------- Animation ---------- */
@@ -137,22 +82,24 @@ function ArrowIcon() {
 function ServiceCard({ card }: { card: SERVICE_CARD }) {
   return (
     /* Plain wrapper carries the staggered offset so it never fights the animation */
-    <div className="sm:max-lg:[&:nth-child(even)]:mt-10 lg:[&:nth-child(3n+2)]:mt-14">
+    <div className="sm:max-lg:[&:nth-child(even)]:mt-8 lg:[&:nth-child(3n+2)]:mt-12">
       <motion.article
         variants={cardIn}
         className="group relative isolate aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-[var(--color-surface)] sm:aspect-[3/4]"
       >
         {/* Photo */}
-        <motion.div variants={photoIn} className="absolute inset-0 -z-10">
-          <Image
-            src={card.imageSrc}
-            alt={card.imageAlt ?? card.title}
-            fill
-            quality={80}
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-            className="object-cover transition-transform duration-[1600ms] ease-out group-hover:scale-[1.07]"
-          />
-        </motion.div>
+        {card.imageSrc && (
+          <motion.div variants={photoIn} className="absolute inset-0 -z-10">
+            <Image
+              src={card.imageSrc}
+              alt={card.imageAlt ?? ""}
+              fill
+              quality={80}
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover transition-transform duration-[1600ms] ease-out group-hover:scale-[1.07]"
+            />
+          </motion.div>
+        )}
 
         {/* Shading for readable text */}
         <div
@@ -185,23 +132,29 @@ function ServiceCard({ card }: { card: SERVICE_CARD }) {
 
         {/* Content */}
         <div className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
-          <h3 className="text-2xl leading-[1.15] tracking-tight !text-[var(--color-background)]">
-            {card.title}
-          </h3>
+          {card.title && (
+            <h3 className="text-2xl leading-[1.15] tracking-tight !text-[var(--color-background)]">
+              {card.title}
+            </h3>
+          )}
 
-          <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-[var(--color-background)]/80">
-            {card.para}
-          </p>
+          {card.para && (
+            <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-[var(--color-background)]/80">
+              {card.para}
+            </p>
+          )}
 
           {/* Stretched link makes the whole card clickable */}
-          <Link
-            href={card.ctaHref ?? "/contact-us"}
-            className="mt-5 inline-flex text-sm font-medium text-[var(--color-background)] after:absolute after:inset-0 after:rounded-[1.75rem] after:content-[''] focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-[var(--color-bronze)]"
-          >
-            <span className="relative pb-1.5 after:absolute after:bottom-0 after:left-0 after:h-px after:w-8 after:bg-[var(--color-background)] after:transition-all after:duration-500 group-hover:after:w-full">
-              {card.ctaLabel ?? "Enquire now"}
-            </span>
-          </Link>
+          {card.ctaHref && card.ctaLabel && (
+            <Link
+              href={card.ctaHref}
+              className="mt-5 inline-flex text-sm font-medium text-[var(--color-background)] after:absolute after:inset-0 after:rounded-[1.75rem] after:content-[''] focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-[var(--color-bronze)]"
+            >
+              <span className="relative pb-1.5 after:absolute after:bottom-0 after:left-0 after:h-px after:w-8 after:bg-[var(--color-background)] after:transition-all after:duration-500 group-hover:after:w-full">
+                {card.ctaLabel}
+              </span>
+            </Link>
+          )}
         </div>
       </motion.article>
     </div>
@@ -210,63 +163,73 @@ function ServiceCard({ card }: { card: SERVICE_CARD }) {
 
 /* ---------- Section ---------- */
 function Section3({ data }: Section3Props) {
-  const content: SECTION_DATA = { ...DEFAULT_DATA, ...data };
+  const cards = data?.cards ?? [];
 
   return (
     <MotionConfig reducedMotion="user">
       <section
-        aria-label={content.eyebrow}
-        className="relative w-full bg-[var(--color-background)] py-20 sm:py-28 lg:pb-40 lg:pt-32"
+        aria-label={data?.eyebrow}
+        className="relative w-full bg-[var(--color-background)] py-20 sm:py-28 lg:pb-36"
       >
-        <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-8 lg:px-12">
           {/* Header */}
           <motion.div
             variants={headerStagger}
             initial="hidden"
             whileInView="show"
-            viewport={{ once: true, amount: 0.4 }}
-            className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end lg:gap-10"
+            viewport={{ once: true, amount: "some" }}
+            className="mx-auto flex max-w-4xl flex-col items-center text-center"
           >
-            <div className="lg:col-span-7">
-              <motion.div variants={fade} className="flex items-center gap-4">
-                <span className="h-px w-10 bg-[var(--color-bronze)] sm:w-14" />
+            {data?.eyebrow && (
+              <motion.div
+                variants={fade}
+                className="flex items-center justify-center gap-4"
+              >
+                <span className="h-px w-8 bg-[var(--color-bronze)] sm:w-12" />
                 <span className="text-xs font-medium tracking-[0.14em] text-[var(--color-bronze)]">
-                  {content.eyebrow}
+                  {data.eyebrow}
                 </span>
+                <span className="h-px w-8 bg-[var(--color-bronze)] sm:w-12" />
               </motion.div>
+            )}
 
-              <h2 className="mt-5 max-w-2xl text-4xl leading-[1.08] tracking-tight sm:text-5xl xl:text-6xl">
+            {data?.h2_title && (
+              <h2 className="mt-4 text-center text-[clamp(2rem,4vw,3.75rem)] leading-[1.08] tracking-tight sm:mt-5 lg:max-w-3xl">
                 <span className="block overflow-hidden pb-[0.12em]">
                   <motion.span variants={lineUp} className="block">
-                    {content.h2_title}
+                    {data.h2_title}
                   </motion.span>
                 </span>
               </h2>
-            </div>
+            )}
 
-            <motion.p
-              variants={fade}
-              className="max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg lg:col-span-5 lg:justify-self-end"
-            >
-              {content.para}
-            </motion.p>
+            {data?.para && (
+              <motion.p
+                variants={fade}
+                className="mt-4 text-center text-[clamp(0.95rem,1.25vw,1.125rem)] leading-relaxed text-[var(--color-paragraph)] sm:mt-5"
+              >
+                {data.para}
+              </motion.p>
+            )}
           </motion.div>
 
           {/* Cards */}
-          <motion.div
-            variants={{
-              hidden: {},
-              show: { transition: { staggerChildren: 0.14 } },
-            }}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, amount: 0.08 }}
-            className="mt-12 grid grid-cols-1 gap-5 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-3 lg:items-start lg:gap-7"
-          >
-            {content.cards.map((card) => (
-              <ServiceCard key={card.id} card={card} />
-            ))}
-          </motion.div>
+          {cards.length > 0 && (
+            <motion.div
+              variants={{
+                hidden: {},
+                show: { transition: { staggerChildren: 0.14 } },
+              }}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: "some" }}
+              className="mt-10 grid grid-cols-1 gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:mt-14 lg:grid-cols-3 lg:items-start lg:gap-7"
+            >
+              {cards.map((card) => (
+                <ServiceCard key={card.id} card={card} />
+              ))}
+            </motion.div>
+          )}
         </div>
       </section>
     </MotionConfig>

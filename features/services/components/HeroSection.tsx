@@ -5,12 +5,22 @@ import type { ChangeEvent, FormEvent, ReactNode } from "react";
 import Image from "next/image";
 import { MotionConfig, motion } from "framer-motion";
 
-/* ---------- Dynamic Data Interface ---------- */
+/* ---------- Dynamic Data Interfaces ---------- */
 export interface HeroDynamicData {
-  title: string;
-  description: string;
-  backgroundImage: string;
+  title?: string;
+  description?: string;
+  backgroundImage?: string;
   backgroundAlt?: string;
+}
+
+export interface HeroConfigData {
+  phoneDisplay?: string;
+  phoneTel?: string;
+  whatsappNumber?: string;
+  whatsappMessage?: string;
+  formTitle?: string;
+  formDescription?: string;
+  services?: readonly string[];
 }
 
 /* ---------- Form & Component Types ---------- */
@@ -23,45 +33,10 @@ export type EnquiryValues = {
 };
 
 type HeroSectionProps = {
-  /** Only title, description, and backgroundImage (plus optional alt) are dynamic */
-  dynamicData?: Partial<HeroDynamicData>;
-  /** Plug your API call in here. Throw an error to show the error message. */
+  dynamicData?: HeroDynamicData;
+  config?: HeroConfigData;
   onSubmit?: (values: EnquiryValues) => Promise<void>;
 };
-
-/* ---------- Static Data ---------- */
-export const SERVICES = [
-  "New Sofa",
-  "Sofa Repair",
-  "Sofa-Cum-Bed Repair",
-  "New Bed",
-  "Bed Repair",
-  "New Highback Chair",
-  "Highback Chair Repair",
-  "New Dining Chair",
-  "Dining Chair Repair",
-  "New Recliner",
-  "Recliner Repair",
-  "Other",
-] as const;
-
-const DEFAULT_DYNAMIC_DATA: HeroDynamicData = {
-  title: "Sofa repair and new sofas, made to last",
-  description:
-    "From frame repair and reupholstery to custom-built sofas, recliners and dining chairs, our craftsmen bring comfort back to your home. Tell us what you need and we will plan the right fix or build the right piece for your space.",
-  backgroundImage: "/services/hero-bg.jpg",
-  backgroundAlt: "Dark, softly lit living room with a handcrafted sofa",
-};
-
-const STATIC_CONFIG = {
-  phoneDisplay: "+91 98765 43210",
-  phoneTel: "+919876543210",
-  whatsappNumber: "919876543210",
-  whatsappMessage: "Hi, I'd like to talk about a furniture project.",
-  formTitle: "Tell us what you need",
-  formDescription:
-    "Fill in the details and we will call you back to discuss your project.",
-} as const;
 
 const EMPTY_FORM: EnquiryValues = {
   fullName: "",
@@ -89,9 +64,9 @@ const lineUp = {
   show: { y: "0%", transition: { duration: 1, ease: EASE } },
 };
 
-/* ---------- Shared input styles (compact from lg so everything fits one screen) ---------- */
+/* ---------- Shared input styles ---------- */
 const inputClass =
-  "w-full rounded-xl border border-[var(--color-border)] bg-white/60 px-4 py-3 text-base text-[var(--color-heading)] placeholder:text-[var(--color-muted)] transition-colors duration-200 hover:border-[var(--color-muted)] focus:border-[var(--color-bronze)] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-bronze)]/25 lg:py-2.5 lg:text-[15px]";
+  "w-full rounded-xl border border-[var(--color-border)] bg-white/60 px-3.5 py-3 text-base text-[var(--color-heading)] placeholder:text-[var(--color-muted)] transition-colors duration-200 hover:border-[var(--color-muted)] focus:border-[var(--color-bronze)] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-bronze)]/25 sm:px-4 lg:py-2.5 lg:text-[15px]";
 
 function Field({
   id,
@@ -178,8 +153,14 @@ function ChevronIcon() {
 
 /* ---------- Enquiry form ---------- */
 function EnquiryForm({
+  formTitle,
+  formDescription,
+  services = [],
   onSubmit,
 }: {
+  formTitle?: string;
+  formDescription?: string;
+  services?: readonly string[];
   onSubmit?: (values: EnquiryValues) => Promise<void>;
 }) {
   const [values, setValues] = useState<EnquiryValues>(EMPTY_FORM);
@@ -203,10 +184,6 @@ function EnquiryForm({
     try {
       if (onSubmit) {
         await onSubmit(values);
-      } else {
-        // TODO: replace with your real API call
-        await new Promise((resolve) => setTimeout(resolve, 800));
-        console.log("Enquiry:", values);
       }
       setValues(EMPTY_FORM);
       setStatus("success");
@@ -219,16 +196,22 @@ function EnquiryForm({
     <form
       onSubmit={handleSubmit}
       aria-label="Enquiry form"
-      className="grid grid-cols-1 gap-4 rounded-3xl border border-[var(--color-border)] bg-[var(--color-background)] p-6 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.55)] sm:grid-cols-2 sm:p-8 lg:gap-3.5 lg:p-7"
+      className="grid grid-cols-1 gap-3.5 rounded-3xl border border-[var(--color-border)] bg-[var(--color-background)] p-5 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.55)] sm:grid-cols-2 sm:gap-4 sm:p-7 lg:gap-3 lg:p-6 xl:p-7"
     >
-      <div className="sm:col-span-2">
-        <h2 className="text-3xl leading-tight tracking-tight sm:text-4xl lg:text-3xl xl:text-4xl">
-          {STATIC_CONFIG.formTitle}
-        </h2>
-        <p className="mt-2 text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-base lg:text-sm [@media(min-width:1024px)_and_(max-height:760px)]:hidden">
-          {STATIC_CONFIG.formDescription}
-        </p>
-      </div>
+      {(formTitle || formDescription) && (
+        <div className="sm:col-span-2">
+          {formTitle && (
+            <h2 className="text-2xl leading-tight tracking-tight sm:text-3xl xl:text-4xl">
+              {formTitle}
+            </h2>
+          )}
+          {formDescription && (
+            <p className="mt-1.5 text-sm leading-relaxed text-[var(--color-paragraph)]">
+              {formDescription}
+            </p>
+          )}
+        </div>
+      )}
 
       <Field id="fullName" label="Full name">
         <input
@@ -289,7 +272,7 @@ function EnquiryForm({
             <option value="" disabled>
               Select service
             </option>
-            {SERVICES.map((service) => (
+            {services.map((service) => (
               <option
                 key={service}
                 value={service}
@@ -314,14 +297,14 @@ function EnquiryForm({
           placeholder="Tell us about the piece, its condition, size or the look you want"
           value={values.details}
           onChange={handleChange}
-          className={`${inputClass} h-28 resize-none lg:h-20`}
+          className={`${inputClass} h-24 resize-none sm:h-28 lg:h-20`}
         />
       </Field>
 
       <button
         type="submit"
         disabled={status === "sending"}
-        className="inline-flex w-full items-center justify-center rounded-full bg-[var(--color-button)] px-6 py-3.5 text-base font-medium text-[var(--color-button-text)] transition-colors duration-300 hover:bg-[var(--color-button-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze)] disabled:cursor-not-allowed disabled:opacity-70 sm:col-span-2"
+        className="mt-1 inline-flex w-full items-center justify-center rounded-full bg-[var(--color-button)] px-6 py-3.5 text-sm font-medium text-[var(--color-button-text)] transition-colors duration-300 hover:bg-[var(--color-button-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze)] disabled:cursor-not-allowed disabled:opacity-70 sm:col-span-2 sm:text-base lg:py-3"
       >
         {status === "sending" ? "Sending..." : "Send enquiry"}
       </button>
@@ -346,36 +329,44 @@ function EnquiryForm({
 }
 
 /* ---------- Hero ---------- */
-function HeroSection({ dynamicData, onSubmit }: HeroSectionProps) {
-  const { title, description, backgroundImage, backgroundAlt }: HeroDynamicData = {
-    ...DEFAULT_DYNAMIC_DATA,
-    ...dynamicData,
-  };
+function HeroSection({ dynamicData, config, onSubmit }: HeroSectionProps) {
+  const title = dynamicData?.title;
+  const description = dynamicData?.description;
+  const backgroundImage = dynamicData?.backgroundImage;
+  const backgroundAlt = dynamicData?.backgroundAlt ?? "";
 
-  const whatsappHref = `https://wa.me/${STATIC_CONFIG.whatsappNumber.replace(
-    /\D/g,
-    ""
-  )}?text=${encodeURIComponent(STATIC_CONFIG.whatsappMessage)}`;
+  const phoneDisplay = config?.phoneDisplay;
+  const phoneTel = config?.phoneTel;
+  const whatsappDigits = config?.whatsappNumber?.replace(/\D/g, "");
+  const whatsappHref = whatsappDigits
+    ? `https://wa.me/${whatsappDigits}${
+        config?.whatsappMessage
+          ? `?text=${encodeURIComponent(config.whatsappMessage)}`
+          : ""
+      }`
+    : undefined;
 
   const ctaBase =
-    "inline-flex items-center justify-center gap-2.5 rounded-full px-6 py-3.5 text-sm font-medium transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze)] sm:text-base";
+    "inline-flex items-center justify-center gap-2.5 rounded-full px-5 py-3 text-sm font-medium transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-bronze)] sm:px-6 sm:py-3.5 sm:text-base";
 
   return (
     <MotionConfig reducedMotion="user">
       <section
         aria-label="Services"
-        className="relative isolate flex min-h-[100svh] w-full items-center bg-[var(--color-heading)] py-28 sm:py-32 lg:h-[100svh] lg:min-h-[600px] lg:pb-8 lg:pt-24"
+        className="relative isolate flex min-h-[100svh] w-full items-center bg-[var(--color-heading)] px-0 pt-24 pb-14 sm:pt-28 sm:pb-16 lg:pt-28 lg:pb-16"
       >
         {/* Dynamic background image */}
-        <Image
-          src={backgroundImage}
-          alt={backgroundAlt ?? DEFAULT_DYNAMIC_DATA.backgroundAlt!}
-          fill
-          priority
-          quality={80}
-          sizes="100vw"
-          className="-z-20 object-cover"
-        />
+        {backgroundImage && (
+          <Image
+            src={backgroundImage}
+            alt={backgroundAlt}
+            fill
+            priority
+            quality={80}
+            sizes="100vw"
+            className="-z-20 object-cover"
+          />
+        )}
         {/* Overlays keep the text readable on any image */}
         <div
           aria-hidden="true"
@@ -383,65 +374,82 @@ function HeroSection({ dynamicData, onSubmit }: HeroSectionProps) {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-gradient-to-r from-[var(--color-heading)]/90 via-[var(--color-heading)]/40 to-transparent"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[var(--color-heading)]/90 via-[var(--color-heading)]/50 to-[var(--color-heading)]/25"
         />
 
-        <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10 xl:px-12">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10 xl:gap-16">
-            {/* Left: dynamic content + static actions */}
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-8 lg:px-10 xl:px-12">
+          <div className="grid grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-8 xl:gap-12">
+            {/* Left: dynamic content + dynamic actions */}
             <motion.div
               variants={stagger}
               initial="hidden"
               animate="show"
-              className="lg:col-span-6"
+              className="min-w-0 lg:col-span-7"
             >
-              <h1 className="max-w-3xl text-4xl leading-[1.08] tracking-tight !text-[var(--color-background)] sm:text-5xl xl:text-6xl">
-                <span className="block overflow-hidden pb-[0.12em]">
-                  <motion.span variants={lineUp} className="block">
-                    {title}
-                  </motion.span>
-                </span>
-              </h1>
+              {title && (
+                <h1 className="max-w-3xl text-[clamp(2rem,3.6vw,3.625rem)] leading-[1.1] tracking-tight !text-[var(--color-background)]">
+                  <span className="block overflow-hidden pb-[0.12em]">
+                    <motion.span variants={lineUp} className="block">
+                      {title}
+                    </motion.span>
+                  </span>
+                </h1>
+              )}
 
-              <motion.p
-                variants={fade}
-                className="mt-6 max-w-xl text-base leading-relaxed text-[var(--color-background)]/80 sm:text-lg"
-              >
-                {description}
-              </motion.p>
+              {description && (
+                <motion.p
+                  variants={fade}
+                  className="mt-4 max-w-2xl text-[clamp(0.95rem,1.25vw,1.125rem)] leading-relaxed text-[var(--color-background)]/80 sm:mt-5"
+                >
+                  {description}
+                </motion.p>
+              )}
 
-              <motion.div
-                variants={fade}
-                className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap"
-              >
-                <a
-                  href={`tel:${STATIC_CONFIG.phoneTel}`}
-                  aria-label={`Call us on ${STATIC_CONFIG.phoneDisplay}`}
-                  className={`${ctaBase} bg-[var(--color-background)] text-[var(--color-heading)] hover:bg-[var(--color-bronze)] hover:text-[var(--color-button-text)]`}
+              {(phoneTel || whatsappHref) && (
+                <motion.div
+                  variants={fade}
+                  className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap"
                 >
-                  <PhoneIcon />
-                  Call us
-                </a>
-                <a
-                  href={whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`${ctaBase} border border-[var(--color-background)]/40 text-[var(--color-background)] hover:border-[var(--color-background)] hover:bg-[var(--color-background)]/10`}
-                >
-                  <ChatIcon />
-                  WhatsApp us
-                </a>
-              </motion.div>
+                  {phoneTel && (
+                    <a
+                      href={`tel:${phoneTel}`}
+                      aria-label={
+                        phoneDisplay ? `Call us on ${phoneDisplay}` : "Call us"
+                      }
+                      className={`${ctaBase} w-full bg-[var(--color-background)] text-[var(--color-heading)] hover:bg-[var(--color-bronze)] hover:text-[var(--color-button-text)] sm:w-auto`}
+                    >
+                      <PhoneIcon />
+                      Call us
+                    </a>
+                  )}
+                  {whatsappHref && (
+                    <a
+                      href={whatsappHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`${ctaBase} w-full border border-[var(--color-background)]/40 text-[var(--color-background)] hover:border-[var(--color-background)] hover:bg-[var(--color-background)]/10 sm:w-auto`}
+                    >
+                      <ChatIcon />
+                      WhatsApp us
+                    </a>
+                  )}
+                </motion.div>
+              )}
             </motion.div>
 
-            {/* Right: static enquiry form */}
+            {/* Right: dynamic enquiry form */}
             <motion.div
               initial={{ opacity: 0, y: 28 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, ease: EASE, delay: 0.35 }}
-              className="lg:col-span-6 xl:col-span-5 xl:col-start-8"
+              className="min-w-0 lg:col-span-5"
             >
-              <EnquiryForm onSubmit={onSubmit} />
+              <EnquiryForm
+                formTitle={config?.formTitle}
+                formDescription={config?.formDescription}
+                services={config?.services}
+                onSubmit={onSubmit}
+              />
             </motion.div>
           </div>
         </div>

@@ -20,7 +20,10 @@ export interface ServicePageData {
   faq: FaqSectionData;
 }
 
-export const newSofa: ServicePageData[] = [
+export const servicePageData: ServicePageData[] = [
+
+  // New Menufecturing Content
+
   {
     slug: "new-sofa",
     HeroSection: {
@@ -1131,6 +1134,1499 @@ export const newSofa: ServicePageData[] = [
             "Can I get new dining chairs manufactured in Delhi and Gurugram?",
           answer:
             "Customers in Delhi and Gurugram can contact ElaaInteriors to discuss their dining chair requirements. Whether you prefer wooden seating, cushioned upholstery, cane-back detailing or a contemporary dining armchair, our team can help you explore designs that complement your dining table and home interiors.",
+        },
+      ],
+    },
+  },
+
+  // Old  Repair Content
+  {
+    slug: "sofa-repair",
+    HeroSection: {
+      title:
+        "Sofa Repair in Delhi NCR – Restore Comfort and Give Your Old Sofa a Fresh Look",
+      description:
+        "Has your sofa started losing its comfort, developed torn upholstery or begun showing signs of wear? ElaaInteriors provides sofa repair services in Delhi NCR to help bring tired, damaged furniture back into use. From sagging cushions and worn-out foam to fabric replacement, upholstery work and wooden frame repairs, we look at what your sofa actually needs before recommending the work. Whether it is a family sofa you have used for years or a favourite piece that still suits your home, our aim is to restore its comfort, appearance and everyday usefulness.",
+      backgroundImage: "/services/sofa-repair/hero.jpg",
+      backgroundAlt:
+        "Restored comfortable sofa with fresh upholstery in a Delhi NCR living room",
+    },
+    Section2: {
+      eyebrow: "SOFA REPAIR & RESTORATION BY ELAAINTERIORS",
+      h2_title:
+        "Sofa Repair Services That Bring Back Comfort and Everyday Use",
+      para: "A sofa does not always need replacing when its cushions become flat, the fabric starts wearing out or a part of its frame becomes loose. Often, repairing the damaged section can make a noticeable difference. ElaaInteriors handles different sofa repair requirements, from cushion and foam work to upholstery changes and structural repairs. We first understand the condition of your furniture and the result you are looking for, then discuss suitable repair and material options with you.",
+      cards: [
+        {
+          id: 1,
+          title: "Sofa Foam Replacement & Cushion Repair",
+          para: "When sofa seats become flat, uneven or uncomfortable, worn-out foam may be the reason. We assess the condition of the cushions and discuss suitable foam and filling options according to the seating support you need. Whether one cushion has lost its shape or the entire sofa feels less comfortable than before, the repair can be planned around its actual condition.",
+          imageSrc: "/services/sofa-repair/foam-cushion-repair.jpg",
+          tag: "Repair",
+        },
+        {
+          id: 2,
+          title: "Sofa Fabric Change & Upholstery Repair",
+          para: "Faded fabric, torn corners and worn seating can make an otherwise good sofa look old. A fabric change or upholstery repair can give it a noticeably different appearance without changing the entire piece of furniture. Explore available fabric colours, textures and upholstery options with ElaaInteriors to find a finish that works with your living room.",
+          imageSrc: "/services/sofa-repair/fabric-upholstery-repair.jpg",
+          tag: "Refresh",
+        },
+        {
+          id: 3,
+          title: "Wooden Sofa Frame & Joint Repair",
+          para: "Loose joints, cracked wooden sections and an unstable frame can affect the strength of a sofa as well as the way it feels when you sit down. The damaged areas need to be checked carefully before deciding how they should be repaired. We consider the existing frame and its construction while discussing suitable ways to improve the sofa's stability and support.",
+          imageSrc: "/services/sofa-repair/frame-joint-repair.jpg",
+          tag: "Structural",
+        },
+        {
+          id: 4,
+          title: "Sofa Spring & Seat Support Repair",
+          para: "A sofa seat that dips in the middle or feels uneven may have a problem with its springs or underlying support. Simply adding new foam will not always solve the issue. We consider the seat structure and supporting components to understand what is causing the problem, then discuss the repair required to bring the seating back to a more comfortable condition.",
+          imageSrc: "/services/sofa-repair/spring-support-repair.jpg",
+          tag: "Support",
+        },
+        {
+          id: 5,
+          title: "Sofa Stitching & Upholstery Finishing Repair",
+          para: "Loose stitching, open seams and damaged upholstery around the arms, seats or backrest can spoil the appearance of a sofa. Depending on the extent of the damage, the affected sections may need stitching, refitting or upholstery work. Attention to these smaller details helps give the sofa a neater finish and keeps the repaired areas in line with the rest of the furniture.",
+          imageSrc: "/services/sofa-repair/stitching-finishing-repair.jpg",
+          tag: "Detailing",
+        },
+        {
+          id: 6,
+          title: "Leather & Rexine Sofa Repair",
+          para: "Leather and rexine sofas need an approach that suits their surface material. Cracked, peeling or damaged sections should be assessed before choosing a repair or upholstery solution. Share the sofa's condition and material details with our team so we can discuss the suitable treatment and available options for your furniture.",
+          imageSrc: "/services/sofa-repair/leather-rexine-repair.jpg",
+          tag: "Surface Care",
+        },
+        {
+          id: 7,
+          title: "Complete Sofa Repair & Restoration",
+          para: "Sometimes a sofa needs attention in more than one area. The cushions may have lost their support, the fabric may be worn and the frame may also need repair. In such cases, we consider the sofa as a whole and discuss the work needed across its different components. The aim is to make practical use of the existing furniture wherever its condition allows.",
+          imageSrc: "/services/sofa-repair/complete-restoration.jpg",
+          tag: "Restoration",
+        },
+      ],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title: "Why Choose ElaaInteriors for Sofa Repair in Delhi NCR?",
+      para: "A good sofa repair starts with understanding what has gone wrong, not simply covering up the visible damage. At ElaaInteriors, we consider the condition of your sofa, the materials already used and the kind of finish you want before discussing the repair. You can explore available fabric, foam and upholstery options before making a selection. Depending on the nature of the work and the site requirements, on-site or workshop-based arrangements can also be discussed. We pay attention to the parts that matter in everyday use, from the supporting frame and seat cushioning to upholstery fitting and final finishing. Our focus is to help you get more comfortable and useful years from furniture that is still worth keeping.",
+      imageSrc: "/services/sofa-repair/why-choose-us.jpg",
+      imageTitleandAlt:
+        "Craftsman inspecting and restoring a wooden sofa frame and cushioning",
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY ELAAINTERIORS",
+      h2_title:
+        "Reliable Sofa Repair with Assurance on Materials and Workmanship",
+      para: "At ElaaInteriors, we want you to feel confident about the sofa repair work carried out at your home. Our repair guarantee covers the materials used, fabric replaced and specific areas repaired, depending on the work included in your service. Whether we replace worn-out foam, change the upholstery fabric, repair the wooden frame or improve the seating support, we provide assurance on the work completed by our team. If the same problem returns in an area repaired by us within the applicable guarantee period, you can contact us so that the issue can be inspected and addressed under the agreed repair terms.",
+      materials: [
+        {
+          id: "materials-used",
+          title: "Guarantee on Materials Used",
+          para: "When new materials are used during your sofa repair, the applicable guarantee covers the materials supplied and installed by ElaaInteriors. Whether it involves replacing foam, springs or other supporting components, we take responsibility for the materials used as part of the agreed repair work, giving you added confidence in the restoration.",
+          imageSrc: "/services/sofa-repair/guarantee-materials.jpg",
+          imageAlt: "High-density replacement foam and spring support components",
+          highlights: ["Supplied foam & springs", "Verified quality", "Agreed terms"],
+        },
+        {
+          id: "fabric-replacement",
+          title: "Guarantee on Sofa Fabric Replacement",
+          para: "When we replace the fabric of your sofa, our guarantee covers the fabric supplied and the upholstery work completed by our team, according to the agreed terms. We pay attention to fabric fitting, stitching and finishing to ensure the replaced upholstery looks neat and complements your existing sofa.",
+          imageSrc: "/services/sofa-repair/guarantee-fabric.jpg",
+          imageAlt: "Replaced sofa upholstery fabric with neat stitching and finish",
+          highlights: ["Supplied fabric covered", "Neat upholstery fit", "Clean stitching"],
+        },
+        {
+          id: "frame-seating-support",
+          title: "Guarantee on Repaired Frame & Seating Support",
+          para: "A sofa's wooden frame, joints, springs and seating support play an important role in its stability and comfort. When these components are repaired by ElaaInteriors, our guarantee covers the specific areas and workmanship included in the repair. We focus on restoring the affected sections so your sofa can provide dependable support during everyday use.",
+          imageSrc: "/services/sofa-repair/guarantee-frame.jpg",
+          imageAlt: "Reinforced wooden sofa frame joints and seating support webbing",
+          highlights: ["Repaired joints & springs", "Restored stability", "Covered workmanship"],
+        },
+        {
+          id: "same-repair-assurance",
+          title: "Assurance Against the Same Repair Problem",
+          para: "We stand behind the repair work completed by our team. If the same problem returns in the specific area repaired by ElaaInteriors within its applicable guarantee period, you can contact us to have the issue inspected and addressed under the agreed terms. This assurance applies to the original repair work and does not automatically cover new damage, unrelated faults or problems caused by misuse or accidental damage.",
+          imageSrc: "/services/sofa-repair/guarantee-assurance.jpg",
+          imageAlt: "Quality inspection on a restored sofa after upholstery and frame repair",
+          highlights: ["Re-inspection support", "Original repair covered", "Transparent policy"],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "Assurance on materials supplied, fabric replaced, and specific repaired areas under agreed service terms.",
+      },
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title: "Common Questions About Sofa Repair Services in Delhi NCR",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I find professional sofa repair services in Delhi NCR?",
+          answer:
+            "ElaaInteriors provides sofa repair services for customers across Delhi NCR. We help with common furniture problems such as sagging cushions, worn-out foam, damaged upholstery, loose frame sections and fabric changes. You can discuss your sofa's condition, preferred materials and repair requirements with our team to understand the available options.",
+        },
+        {
+          id: 2,
+          question: "How much does sofa repair cost in Delhi NCR?",
+          answer:
+            "The cost of sofa repair in Delhi NCR depends on the type of damage, sofa size, materials and amount of work involved. Replacing a single cushion is different from changing the upholstery or repairing a damaged wooden frame. The final cost also depends on the fabric and foam options you select. Contact ElaaInteriors with your requirements to discuss a suitable repair estimate.",
+        },
+        {
+          id: 3,
+          question: "Does ElaaInteriors provide sofa repair at home?",
+          answer:
+            "ElaaInteriors can discuss on-site and workshop-based arrangements for sofa work. The suitable option depends on the type of repair, the condition of the sofa, the work required and the available space at your location. Share the details of your furniture with our team so the appropriate arrangement can be discussed before the work begins.",
+        },
+        {
+          id: 4,
+          question:
+            "Do you provide sofa repair services in Noida and Greater Noida?",
+          answer:
+            "Customers looking for sofa repair in Noida, Greater Noida and nearby areas can contact ElaaInteriors to discuss their requirements. Whether your sofa has damaged upholstery, flattened cushions, loose joints or a worn-out frame, our team can help you understand the possible repair options. Contact us to confirm availability for your specific locality and discuss the work required.",
+        },
+        {
+          id: 5,
+          question: "Can I get sofa repair services in Delhi and Gurugram?",
+          answer:
+            "ElaaInteriors caters to furniture requirements across Delhi NCR, including customers in Delhi and Gurugram. You can contact our team for sofa repair, cushion and foam work, upholstery changes and other restoration requirements. Share your location and a brief description of the damage so we can discuss the available service arrangements.",
+        },
+        {
+          id: 6,
+          question: "Does ElaaInteriors offer sofa repair in Ghaziabad?",
+          answer:
+            "Customers in Ghaziabad can contact ElaaInteriors for sofa repair and upholstery requirements. Whether you need help with damaged fabric, uncomfortable seating or a sofa that requires structural attention, we can discuss the condition of your furniture and the suitable work involved. Service arrangements can be confirmed according to your location and repair requirements.",
+        },
+        {
+          id: 7,
+          question:
+            "Can a sagging sofa be repaired without buying a new one?",
+          answer:
+            "In many cases, yes. A sofa that has started sagging may have worn-out foam, damaged springs, loose webbing or an issue with its supporting frame. The correct solution depends on what is causing the problem. If the main structure is still in a repairable condition, addressing the damaged components may help restore its seating comfort without replacing the entire sofa.",
+        },
+        {
+          id: 8,
+          question:
+            "Can you replace sofa foam without changing the existing fabric?",
+          answer:
+            "Yes, replacing the foam does not always require a complete fabric change. If the existing upholstery is in suitable condition, the possibility of retaining it can be discussed. The final approach depends on how the sofa has been made, how the covers are fitted and whether the old fabric can be removed and refitted properly.",
+        },
+        {
+          id: 9,
+          question:
+            "Can I change the fabric of my old sofa during repair?",
+          answer:
+            "Yes. A sofa fabric change can give old furniture a fresh appearance without requiring a completely new sofa. You can explore different upholstery fabrics, colours and textures with ElaaInteriors before choosing a suitable option. The condition of the existing cushions and frame should also be considered when planning the upholstery work.",
+        },
+        {
+          id: 10,
+          question:
+            "Can you repair a broken wooden sofa frame or loose joints?",
+          answer:
+            "A damaged wooden sofa frame or loose joints should be checked before deciding on the repair. The work depends on the location of the damage, the frame construction and the overall condition of the sofa. Where the existing structure can be repaired, the affected sections and joints can be addressed as part of the restoration work.",
+        },
+        {
+          id: 11,
+          question:
+            "Why does my sofa feel uncomfortable even after replacing its cushions?",
+          answer:
+            "If a sofa still feels uncomfortable after cushion replacement, the cause may be related to its springs, webbing or underlying frame support. The problem may not be limited to the foam. Having the seating structure checked can help identify the reason for uneven or sagging support and determine what should be repaired next.",
+        },
+        {
+          id: 12,
+          question: "Do you repair leather and rexine sofas?",
+          answer:
+            "Leather and rexine sofas need repair solutions suited to their particular surface material. The type of damage, such as peeling, cracking or worn upholstery, affects the work that may be possible. Share the material details and condition of your sofa with ElaaInteriors so the team can discuss suitable treatment and available options.",
+        },
+        {
+          id: 13,
+          question: "How long does it take to repair a sofa?",
+          answer:
+            "The time required depends on the type of repair and the amount of work involved. A small cushion or stitching repair may take less time than a complete fabric change or a job that also involves the wooden frame and seating support. The timeline can be discussed more accurately once the condition of the sofa and the required work have been understood.",
+        },
+        {
+          id: 14,
+          question:
+            "Is repairing an old sofa better than buying a new one?",
+          answer:
+            "It depends on the condition of the sofa and what needs to be repaired. If the frame is still sound and the main problems are related to foam, cushions or upholstery, repairing the existing furniture may be worth considering. If the structure is severely damaged or the repair required is extensive, replacement may be a more practical choice. Assessing the sofa first helps you make a more informed decision.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "sofa-cum-bed-repair",
+    HeroSection: {
+      title:
+        "Sofa Cum Bed Repair in Delhi NCR – Get Your Sofa Bed Working Smoothly Again",
+      description:
+        "Is your sofa cum bed becoming difficult to open, refusing to fold properly or losing its comfort when used as a bed? ElaaInteriors provides sofa cum bed repair services across Delhi NCR, helping restore the functionality and comfort of your existing furniture. From damaged folding mechanisms and loose hinges to worn-out foam, mattress support and upholstery problems, we look at the issue before recommending the repair. Whether you use your sofa bed every day or bring it out whenever guests visit, our aim is to make it easier to use and more comfortable for both sitting and sleeping. We cater to furniture repair requirements across Delhi, Noida, Gurugram and Ghaziabad.",
+      backgroundImage: "/services/sofa-cum-bed-repair/hero.jpg",
+      backgroundAlt:
+        "Smoothly restored sofa cum bed in a modern Delhi NCR living room",
+    },
+    Section2: {
+      eyebrow: "SOFA CUM BED REPAIR & RESTORATION BY ELAAINTERIORS",
+      h2_title:
+        "Sofa Cum Bed Repair for Smooth Folding and Comfortable Everyday Use",
+      para: "A sofa cum bed has to do two jobs: provide comfortable seating during the day and turn into a practical sleeping space whenever needed. With regular use, its folding parts may become stiff, the sliding section may get stuck or the mattress may start losing its support. These problems can make the furniture difficult to use, even when the rest of the sofa is still in good condition. At ElaaInteriors, we address different sofa cum bed repair requirements, including mechanism issues, frame damage, cushion problems and upholstery wear. The repair is planned according to the condition and construction of your existing furniture.",
+      cards: [
+        {
+          id: 1,
+          title: "Sofa Cum Bed Folding Mechanism & Hinge Repair",
+          para: "Does your sofa cum bed get stuck while folding or refuse to open into a proper sleeping position? The problem may be related to worn hinges, loose connections or a damaged folding mechanism. We assess the affected components and discuss the suitable repair or replacement work required to restore smoother movement. Proper alignment and fitting also help the sofa bed move more comfortably between its seating and sleeping positions.",
+          imageSrc: "/services/sofa-cum-bed-repair/folding-mechanism-repair.jpg",
+          tag: "Mechanism",
+        },
+        {
+          id: 2,
+          title: "Pull-Out Track & Roller Repair",
+          para: "Some sofa cum beds use a pull-out section that slides forward to create additional sleeping space. When the tracks become misaligned or the rollers get damaged, opening and closing the bed can become difficult. We assess the sliding arrangement and discuss the required repair to improve movement and alignment. The work may involve addressing loose fittings, damaged rollers or affected track components, depending on the mechanism used.",
+          imageSrc: "/services/sofa-cum-bed-repair/pull-out-track-repair.jpg",
+          tag: "Sliding",
+        },
+        {
+          id: 3,
+          title: "Sofa Cum Bed Frame & Structural Support Repair",
+          para: "A sofa cum bed needs a stable structure to support its seating and sleeping arrangements. Bent frame sections, loose joints or damaged wooden supports can affect its balance and make it feel unstable during use. We consider the existing frame construction and identify the affected sections before discussing suitable repair work. The aim is to improve the stability of the furniture while retaining the existing design wherever possible.",
+          imageSrc: "/services/sofa-cum-bed-repair/frame-support-repair.jpg",
+          tag: "Structural",
+        },
+        {
+          id: 4,
+          title: "Sofa Cum Bed Mattress & Foam Replacement",
+          para: "When the sleeping surface becomes flat, uneven or uncomfortable, the foam or mattress padding may need attention. A sofa cum bed requires suitable cushioning that provides comfort when unfolded and works with its folding arrangement. We discuss available foam and cushioning options according to the mattress dimensions and seating requirements. This can help improve the comfort of both the sofa seats and the sleeping surface.",
+          imageSrc: "/services/sofa-cum-bed-repair/mattress-foam-replacement.jpg",
+          tag: "Comfort",
+        },
+        {
+          id: 5,
+          title: "Sofa Cum Bed Fabric Change & Upholstery Repair",
+          para: "Damaged fabric, loose stitching and worn-out upholstery can make an otherwise functional sofa cum bed look old. A fabric change or targeted upholstery repair can improve its appearance without requiring you to replace the entire furniture piece. Explore available fabric colours, textures and upholstery options with ElaaInteriors. The repair can be planned around the sofa's existing design, cushions and folding sections.",
+          imageSrc: "/services/sofa-cum-bed-repair/fabric-upholstery-repair.jpg",
+          tag: "Refresh",
+        },
+        {
+          id: 6,
+          title: "Complete Sofa Cum Bed Repair & Restoration",
+          para: "Sometimes the problem is not limited to one component. The folding mechanism may need attention, the mattress may have lost its support and the upholstery may also show signs of wear. In such cases, we consider the overall condition of your sofa cum bed and discuss the repairs that may be required across different sections. Our focus is to restore its everyday usefulness while making practical use of the existing furniture wherever possible.",
+          imageSrc: "/services/sofa-cum-bed-repair/complete-restoration.jpg",
+          tag: "Restoration",
+        },
+      ],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title: "Why Choose ElaaInteriors for Sofa Cum Bed Repair in Delhi NCR?",
+      para: "Repairing a sofa cum bed requires attention to more than its appearance. The folding mechanism should move properly, the supporting frame should remain stable and the sleeping surface should feel comfortable when opened. At ElaaInteriors, we first understand the problem and consider the condition of the furniture before discussing the repair. We offer on-site and workshop-based arrangements depending on the type of work and project requirements. If foam, fabric or other materials need replacement, you can explore the available options before making your selection. From mechanism fitting and structural repairs to mattress cushioning and upholstery finishing, we focus on the parts that affect how your sofa cum bed works every day. Our aim is to help you get more use from your existing furniture without making unnecessary changes.",
+      imageSrc: "/services/sofa-cum-bed-repair/why-choose-us.jpg",
+      imageTitleandAlt:
+        "Craftsman repairing the folding mechanism and upholstery of a sofa cum bed at an ElaaInteriors workshop.",
+      ctaLabel: "Contact Now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "REPAIR ASSURANCE BY ELAAINTERIORS",
+      h2_title:
+        "Confidence in Every Fold, with Assurance on Your Sofa Cum Bed Repairs",
+      para: "A sofa cum bed must work properly in both positions. It should open without unnecessary difficulty, stay properly aligned when converted into a bed and provide stable support when someone uses it. At ElaaInteriors, our repair assurance is linked to the specific work carried out on your furniture. When we replace a mechanism part, repair the supporting structure, install new foam or change the fabric, the applicable guarantee covers the materials and work included in that repair. We also provide support when the same fault develops again in a repaired component within its agreed guarantee period.",
+      materials: [
+        {
+          id: "replaced-mechanism-parts",
+          title: "Assurance on Replaced Mechanism Parts",
+          para: "The hinges, connecting hardware and other moving components are essential to the sofa cum bed's conversion mechanism. When we replace any of these parts during repair, the applicable guarantee covers the supplied components and their fitting as recorded in the repair agreement. This gives you added confidence in the parts responsible for opening, folding and closing your sofa bed.",
+          imageSrc: "/services/sofa-cum-bed-repair/guarantee-mechanism.jpg",
+          imageAlt: "Heavy-duty folding hinges and hardware fitted on a sofa cum bed",
+          highlights: ["Hinges & hardware", "Proper alignment", "Agreed coverage"],
+        },
+        {
+          id: "bed-platform-structure",
+          title: "Guarantee on Bed Platform & Supporting Structure",
+          para: "The extended sleeping section should remain properly supported when the sofa cum bed is opened. If we repair its frame, joints or supporting structure, our guarantee applies to the specific sections worked on by our team. We focus on the stability and alignment of the repaired area so that the furniture can perform its intended seating and sleeping functions.",
+          imageSrc: "/services/sofa-cum-bed-repair/guarantee-platform.jpg",
+          imageAlt: "Reinforced sleeping platform and frame support structure",
+          highlights: ["Stable sleep platform", "Repaired joints", "Balanced support"],
+        },
+        {
+          id: "replacement-foam-upholstery",
+          title: "Assurance on Replacement Foam & Upholstery",
+          para: "A sofa cum bed's cushioning needs to work comfortably in its folded as well as unfolded position. When new foam or mattress padding is supplied, the applicable guarantee covers that material and its installation under the agreed terms. Similarly, when we change the fabric, the coverage applies to the replacement fabric and upholstery work completed by ElaaInteriors.",
+          imageSrc: "/services/sofa-cum-bed-repair/guarantee-foam-upholstery.jpg",
+          imageAlt: "Foldable high-density mattress foam and fresh upholstery fabric",
+          highlights: ["Fold-friendly foam", "Supplied fabric covered", "Neat stitching"],
+        },
+        {
+          id: "same-mechanical-fault-support",
+          title: "Support if the Same Mechanical Fault Returns",
+          para: "If the same folding, sliding or support-related problem reappears in a component repaired by ElaaInteriors during its applicable guarantee period, you can contact our team for an inspection. We will review the original repair and address the recurring issue according to the agreed coverage. This applies to the repaired fault, rather than unrelated damage or problems involving components that were not part of the original service.",
+          imageSrc: "/services/sofa-cum-bed-repair/guarantee-support.jpg",
+          imageAlt: "Technician inspecting folding and sliding mechanism alignment",
+          highlights: ["Re-inspection support", "Original fault covered", "Job-sheet backed"],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "As mentioned in the approved sofa cum bed repair quotation or job sheet.",
+      },
+      ctaLabel: "Get Your Sofa Cum Bed Repaired",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title:
+        "Common Questions About Sofa Cum Bed Repair Services in Delhi NCR",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I find sofa cum bed repair services in Delhi NCR?",
+          answer:
+            "ElaaInteriors provides sofa cum bed repair services for customers across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. We help with common problems such as damaged folding mechanisms, loose hinges, stuck sliding sections, frame issues, uncomfortable mattresses and worn upholstery. You can discuss the condition of your furniture with our team to understand the suitable repair options.",
+        },
+        {
+          id: 2,
+          question: "How much does sofa cum bed repair cost in Delhi NCR?",
+          answer:
+            "The cost of sofa cum bed repair depends on the type of damage, the mechanism used, the parts that need attention and the materials required. A hinge repair may involve different work from replacing a pull-out track, repairing the frame or changing the mattress foam. Fabric replacement and upholstery work can also affect the overall cost. Contact ElaaInteriors with your requirements to discuss a suitable repair estimate.",
+        },
+        {
+          id: 3,
+          question:
+            "Can you repair a sofa cum bed that is difficult to open or close?",
+          answer:
+            "Yes. A sofa cum bed that becomes difficult to open or close may have a problem with its hinges, folding joints, sliding tracks or alignment. The exact cause depends on the design and condition of the furniture. We assess the affected area and discuss suitable repair work to help restore smoother movement between the sofa and bed positions.",
+        },
+        {
+          id: 4,
+          question:
+            "Can a broken sofa cum bed folding mechanism or hinge be repaired?",
+          answer:
+            "In many cases, a damaged folding mechanism or hinge can be repaired or replaced, depending on its condition and the availability of compatible components. Loose fittings, worn connections and damaged hinge sections can affect the opening and closing process. The mechanism needs to be checked before deciding whether repair or replacement is the better option.",
+        },
+        {
+          id: 5,
+          question:
+            "Do you repair the pull-out sliding mechanism of sofa cum beds?",
+          answer:
+            "Yes. Pull-out sofa beds can develop problems when their tracks become misaligned, rollers wear out or sliding components get damaged. These issues may cause the bed section to drag, get stuck or move unevenly. The repair depends on the existing track and roller arrangement, along with the condition of the supporting frame.",
+        },
+        {
+          id: 6,
+          question:
+            "Can the wooden or metal frame of a sofa cum bed be repaired?",
+          answer:
+            "A damaged sofa cum bed frame should be inspected to understand the extent of the problem. Loose joints, bent metal sections and weakened wooden supports can affect the furniture's stability. Where the existing structure is suitable for repair, the affected sections can be addressed as part of the restoration work.",
+        },
+        {
+          id: 7,
+          question:
+            "Can I replace the mattress foam of my sofa cum bed without buying a new one?",
+          answer:
+            "Yes. If the existing frame and folding arrangement are in suitable condition, replacing worn-out mattress foam may be an option. The replacement foam should be selected according to the dimensions and folding design of the sofa cum bed so that it can be used comfortably in both seating and sleeping positions.",
+        },
+        {
+          id: 8,
+          question:
+            "Can I change the fabric of my sofa cum bed during repair?",
+          answer:
+            "Yes. You can discuss a sofa cum bed fabric change with ElaaInteriors if the existing upholstery has become faded, torn or worn. Different fabric colours, textures and finishes can be explored before selecting a suitable option. The work can be planned around the sofa's cushions, backrest and folding sections.",
+        },
+        {
+          id: 9,
+          question: "Does ElaaInteriors provide sofa cum bed repair at home?",
+          answer:
+            "ElaaInteriors can discuss on-site and workshop-based arrangements depending on the type of repair, the furniture's condition and the work involved. Some issues may be suitable for on-site attention, while repairs involving more extensive mechanism or structural work may require a workshop arrangement. Contact our team to understand which option is appropriate for your sofa cum bed.",
+        },
+        {
+          id: 10,
+          question:
+            "Do you provide sofa cum bed repair in Delhi, Noida, Gurugram and Ghaziabad?",
+          answer:
+            "ElaaInteriors serves furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need help with a damaged folding mechanism, uncomfortable mattress, loose frame or upholstery replacement, you can contact our team to discuss the repair and confirm the available arrangement for your location.",
+        },
+        {
+          id: 11,
+          question:
+            "Why does my sofa cum bed make noise while opening or closing?",
+          answer:
+            "Unusual sounds may occur because of loose fittings, friction between moving parts, worn rollers, damaged hinges or misalignment in the folding mechanism. The noise may become more noticeable when the furniture is opened or closed repeatedly. Having the affected components checked can help identify the reason and determine what repair is required.",
+        },
+        {
+          id: 12,
+          question: "How long does it take to repair a sofa cum bed?",
+          answer:
+            "The repair time depends on the type of issue and the work involved. A minor hinge adjustment may require less time than replacing a damaged mechanism, repairing the frame or changing the mattress foam and upholstery. The expected timeline can be discussed more accurately after understanding the condition of the sofa cum bed and the materials or components required.",
+        },
+        {
+          id: 13,
+          question:
+            "Is repairing a sofa cum bed better than buying a new one?",
+          answer:
+            "It depends on the condition of the furniture and the extent of the damage. If the frame is still in good condition and the main issues are related to the folding mechanism, foam, upholstery or a replaceable component, repair may be a practical option. However, if the structure is severely damaged or several major components need replacement, buying a new sofa cum bed may be worth considering. An assessment of the existing furniture can help you make a more informed decision.",
+        },
+        {
+          id: 14,
+          question:
+            "Does ElaaInteriors provide a guarantee after sofa cum bed repair?",
+          answer:
+            "Yes. ElaaInteriors provides repair-specific assurance on materials used, fabric replaced and the particular components or areas repaired by our team, according to the agreed terms. If the same issue returns in a repaired area within its applicable guarantee period, you can contact us to have it inspected and addressed. The guarantee period and coverage are specified in the approved repair quotation or job sheet.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "bed-repair",
+    HeroSection: {
+      title:
+        "Bed Repair in Delhi NCR – Restore Stability, Support and Comfort to Your Bed",
+      description:
+        "Is your bed making noise, wobbling when you move or showing signs of damage around its frame? ElaaInteriors provides bed repair services in Delhi NCR to help restore the strength, stability and appearance of your existing furniture. From broken wooden frames and loose joints to damaged hydraulic storage systems, sagging bed bases and worn-out headboards, we look at the actual condition of your bed before recommending the repair. Whether you have a single bed, double bed, king-size bed or a storage bed, we focus on practical repair solutions that help make your bedroom furniture comfortable and dependable again. We cater to repair requirements across Delhi, Noida, Gurugram and Ghaziabad.",
+      backgroundImage: "/services/bed-repair/hero.jpg",
+      backgroundAlt:
+        "Restored sturdy wooden bed with reinforced frame in a Delhi NCR bedroom",
+    },
+    Section2: {
+      eyebrow: "BED REPAIR & RESTORATION BY ELAAINTERIORS",
+      h2_title:
+        "Bed Repair Services That Bring Back Strength and Everyday Comfort",
+      para: "A damaged bed can affect more than the appearance of your bedroom. Loose joints may cause continuous noise, a weak base can make the mattress feel uneven, and a faulty hydraulic system can make storage difficult to access. Replacing the entire bed is not always necessary, especially when the problem is limited to a few repairable components. ElaaInteriors handles different bed repair requirements, including wooden frame restoration, storage mechanism repairs, headboard work and support reinforcement. We consider the construction and condition of your existing bed before discussing the work needed to make it stable and comfortable again.",
+      cards: [
+        {
+          id: 1,
+          title: "Wooden Bed Frame & Joint Repair",
+          para: "A wooden bed should have a firm frame that remains stable during everyday use. Over time, repeated movement, loose fittings or weakened joints can cause the structure to wobble, make noise or develop cracks. We examine the affected sections and discuss suitable repair work for damaged joints, side rails and supporting members. The aim is to strengthen the existing structure wherever possible instead of replacing the entire bed unnecessarily.",
+          imageSrc: "/services/bed-repair/wooden-frame-joint-repair.jpg",
+          tag: "Structural",
+        },
+        {
+          id: 2,
+          title: "Hydraulic Storage Bed Repair",
+          para: "When the hydraulic lift of a storage bed becomes difficult to operate, refuses to stay open or starts lowering unexpectedly, accessing the storage compartment can become inconvenient. The issue may involve the gas lift, hinges, mounting brackets or alignment of the lifting platform. We assess the mechanism and discuss the required repair or component replacement according to the bed's design. Proper fitting and alignment are important for the smooth operation of a hydraulic storage bed.",
+          imageSrc: "/services/bed-repair/hydraulic-storage-repair.jpg",
+          tag: "Mechanism",
+        },
+        {
+          id: 3,
+          title: "Bed Base, Slat & Support Repair",
+          para: "A mattress that dips in the middle or feels uneven may indicate a problem with the bed's underlying support. Broken wooden slats, a damaged plywood base or an inadequate centre support can affect how the mattress distributes weight. We inspect the support structure and identify the sections that need attention. Depending on the existing construction, the work may involve repairing the base, replacing damaged slats or improving the centre support.",
+          imageSrc: "/services/bed-repair/base-slat-support-repair.jpg",
+          tag: "Support",
+        },
+        {
+          id: 4,
+          title: "Bed Headboard & Footboard Repair",
+          para: "A loose headboard, cracked wooden panel or damaged footboard can make the bed look untidy and affect its stability. The problem may be caused by loose mounting points, damaged joints or worn-out fixing hardware. We consider the design and attachment of the existing panels before discussing suitable repairs. Whether the headboard needs reinforcement, refitting or attention to its upholstered section, the work is planned around the original bed structure.",
+          imageSrc: "/services/bed-repair/headboard-footboard-repair.jpg",
+          tag: "Restoration",
+        },
+        {
+          id: 5,
+          title: "Bed Legs, Fittings & Squeaking Repair",
+          para: "If your bed shakes, makes creaking sounds or feels uneven on the floor, the cause may be loose legs, fittings, bolts or frame connections. These problems should be checked rather than simply tightening random screws, because the noise may come from a different part of the structure. We look at the affected connections and discuss the adjustments or repairs required to improve the bed's stability and reduce unwanted movement.",
+          imageSrc: "/services/bed-repair/legs-fittings-squeaking-repair.jpg",
+          tag: "Stability",
+        },
+        {
+          id: 6,
+          title: "Bed Upholstery & Fabric Repair",
+          para: "Upholstered beds can develop torn fabric, loose stitching, worn padding or damaged sections around the headboard and side panels. These issues can make otherwise usable furniture look old and neglected. ElaaInteriors can discuss suitable upholstery repair and fabric replacement options according to the existing design. You can explore available material choices before deciding how you would like the repaired bed to look.",
+          imageSrc: "/services/bed-repair/upholstery-fabric-repair.jpg",
+          tag: "Refresh",
+        },
+        {
+          id: 7,
+          title: "Metal Bed Frame & Fitting Repair",
+          para: "Metal beds can develop loose bolt connections, unstable joints or damaged supporting sections after regular use. A frame that shifts or makes noise may need its fittings checked and affected components repaired. We consider the existing metal construction and the nature of the damage before discussing suitable work. The objective is to restore a stable connection between the frame components and make the bed more reliable for everyday use.",
+          imageSrc: "/services/bed-repair/metal-frame-fitting-repair.jpg",
+          tag: "Hardware",
+        },
+      ],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title: "Why Choose ElaaInteriors for Bed Repair in Delhi NCR?",
+      para: "A bed needs to remain stable night after night, so a repair should address the actual reason behind the problem rather than just hide its symptoms. At ElaaInteriors, we look at the condition of the frame, joints, base and supporting components before discussing the work. You can understand which parts need attention and explore available material options when replacement components or upholstery are required. Depending on the repair and site conditions, work can be arranged on-site or through our workshop. We pay attention to proper fitting, structural support and finishing so that the repaired sections work with the rest of your bed. Whether you are dealing with a noisy wooden bed, a damaged storage bed or a loose headboard, our focus is on making your existing furniture useful and dependable again.",
+      imageSrc: "/services/bed-repair/why-choose-us.jpg",
+      imageTitleandAlt:
+        "Craftsman inspecting and repairing the wooden frame and support joints of a bed at an ElaaInteriors workshop.",
+      ctaLabel: "Contact Now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY ELAAINTERIORS",
+      h2_title:
+        "Repair Assurance for the Parts That Keep Your Bed Strong and Stable",
+      para: "Your bed supports you every day, so the parts repaired during a service should be dependable after the work is completed. At ElaaInteriors, our repair assurance is linked to the components and materials included in your approved repair. When we reinforce a wooden frame, replace a damaged support, install hydraulic components or renew the headboard upholstery, the applicable guarantee covers the specific work and materials supplied by our team. We also provide support if the same fault returns in a repaired section within its agreed guarantee period, subject to the coverage recorded in your repair quotation or job sheet.",
+      materials: [
+        {
+          id: "replacement-materials-fittings",
+          title: "Guarantee on Replacement Materials & Fittings",
+          para: "When we supply replacement materials or fittings for your bed, the applicable guarantee covers the components provided and installed as part of the agreed repair. This may include replacement support pieces, fixing hardware, hydraulic components or other materials specified in your service quotation. Our assurance relates to the actual items supplied by ElaaInteriors, rather than parts of the bed that were not included in the repair.",
+          imageSrc: "/services/bed-repair/guarantee-materials-fittings.jpg",
+          imageAlt: "Replacement bed support hardware, brackets, and fittings",
+          highlights: ["Supplied hardware", "Verified components", "Quotation-backed"],
+        },
+        {
+          id: "wooden-frame-reinforcement",
+          title: "Guarantee on Wooden Frame & Structural Reinforcement",
+          para: "A bed frame needs properly secured joints and dependable supporting sections to remain stable. When we repair cracked wooden members, reinforce joints or work on damaged frame connections, the applicable guarantee covers the specific sections and workmanship completed by our team. This provides assurance on the structural repair carried out rather than making an unrestricted promise about the entire original bed.",
+          imageSrc: "/services/bed-repair/guarantee-frame-reinforcement.jpg",
+          imageAlt: "Reinforced wooden bed frame joints and side rail connections",
+          highlights: ["Secured joints", "Reinforced rails", "Covered workmanship"],
+        },
+        {
+          id: "hydraulic-mechanism-support",
+          title: "Guarantee on Hydraulic Mechanism & Support Repairs",
+          para: "The hydraulic lift and its connecting fittings help a storage bed open and close as intended. When these components are repaired or replaced by ElaaInteriors, the guarantee applies to the parts supplied and the particular fitting work included in the approved service. Our focus is on the repaired mechanism and its operation, subject to the component and installation coverage agreed before the work begins.",
+          imageSrc: "/services/bed-repair/guarantee-hydraulic-support.jpg",
+          imageAlt: "Fitted gas lift hydraulic struts and hinges on a storage bed",
+          highlights: ["Gas lift & hinges", "Smooth lift alignment", "Agreed coverage"],
+        },
+        {
+          id: "headboard-upholstery-work",
+          title: "Guarantee on Headboard & Upholstery Work",
+          para: "When we replace bed fabric, repair an upholstered headboard or renew its padding, the applicable guarantee covers the materials supplied and the upholstery work completed by our team. The assurance applies to the repaired or replaced sections according to the agreed terms, giving you clarity about the work carried out on your bedroom furniture.",
+          imageSrc: "/services/bed-repair/guarantee-headboard-upholstery.jpg",
+          imageAlt: "Reupholstered headboard panel with fresh padding and fabric",
+          highlights: ["Supplied fabric covered", "Renewed padding", "Clean upholstery fit"],
+        },
+        {
+          id: "same-bed-repair-issue",
+          title: "Support if the Same Bed Repair Issue Returns",
+          para: "If the same fault develops again in a particular area repaired by ElaaInteriors during its applicable guarantee period, contact our team for an inspection. We will review the original repair and address the recurring issue according to the coverage agreed in your repair quotation or job sheet. This applies to the original repaired fault and does not automatically include unrelated damage, newly affected components or problems caused by accidental damage or misuse.",
+          imageSrc: "/services/bed-repair/guarantee-support.jpg",
+          imageAlt: "Technician inspecting repaired bed joints and platform alignment",
+          highlights: ["Re-inspection support", "Original fault covered", "Job-sheet backed"],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "As specified in the approved bed repair quotation or job sheet.",
+      },
+      ctaLabel: "Discuss Your Bed Repair Requirements",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title: "Common Questions About Bed Repair Services in Delhi NCR",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I find reliable bed repair services in Delhi NCR?",
+          answer:
+            "ElaaInteriors provides bed repair services for customers across Delhi NCR. We help with common problems such as broken wooden frames, loose joints, damaged bed supports, faulty hydraulic storage mechanisms and worn-out headboards. Whether you have a single bed, double bed or king-size bed, you can discuss its condition and repair requirements with our team to explore suitable solutions.",
+        },
+        {
+          id: 2,
+          question: "How much does bed repair cost in Delhi NCR?",
+          answer:
+            "The cost of bed repair in Delhi NCR depends on the type of bed, the extent of the damage and the materials or components required. Repairing a loose joint may involve different work from replacing a hydraulic lift, reinforcing the frame or changing the headboard upholstery. The overall cost also depends on the amount of labour and replacement material involved. Contact ElaaInteriors with your requirements to discuss a suitable repair estimate.",
+        },
+        {
+          id: 3,
+          question: "Can a broken wooden bed frame be repaired?",
+          answer:
+            "In many cases, a broken or weakened wooden bed frame can be repaired if the main structure is still suitable for restoration. The work may involve repairing damaged joints, reinforcing side rails or addressing cracked supporting sections. The correct approach depends on the extent of the damage and the construction of the bed. An inspection helps determine whether repair is practical or whether a particular section needs replacement.",
+        },
+        {
+          id: 4,
+          question: "Do you provide hydraulic storage bed repair in Delhi NCR?",
+          answer:
+            "Yes. ElaaInteriors can discuss hydraulic storage bed repair requirements involving faulty lifting components, damaged hinges, loose mounting points and alignment problems. If your storage bed is difficult to open, refuses to stay raised or does not close properly, the lifting arrangement should be checked to identify the cause before deciding on the repair.",
+        },
+        {
+          id: 5,
+          question: "Why does my bed make a squeaking or creaking noise?",
+          answer:
+            "A bed may produce squeaking sounds because of loose joints, moving fittings, worn connections or friction between frame components. The noise can sometimes appear to come from the mattress even when the actual problem is underneath it. Checking the frame, legs, centre support and joints helps identify the source so the right repair can be carried out instead of tightening unrelated fittings.",
+        },
+        {
+          id: 6,
+          question:
+            "Can you repair a sagging bed base or replace broken wooden slats?",
+          answer:
+            "Yes. A sagging bed base may be caused by cracked slats, weakened plywood, insufficient centre support or damage to the supporting frame. We can assess the existing structure and discuss whether the affected sections need repair, reinforcement or replacement. Restoring proper support helps the mattress sit more evenly and makes the bed more stable.",
+        },
+        {
+          id: 7,
+          question: "Can I get my bed headboard repaired or upholstered again?",
+          answer:
+            "Yes. A damaged headboard can often be repaired depending on its construction and condition. The work may involve tightening loose fittings, repairing wooden sections, replacing worn padding or changing the upholstery fabric. You can discuss the existing headboard design and explore suitable finishing and fabric options with ElaaInteriors.",
+        },
+        {
+          id: 8,
+          question: "Do you repair loose bed legs and unstable bed joints?",
+          answer:
+            "Yes. Loose bed legs and unstable joints can make the entire frame wobble during use. The issue may be related to worn fittings, damaged connections or weakened sections of wood or metal. We assess the affected areas before discussing the necessary tightening, reinforcement or component replacement to improve the bed's stability.",
+        },
+        {
+          id: 9,
+          question: "Does ElaaInteriors provide bed repair at home?",
+          answer:
+            "ElaaInteriors can discuss on-site and workshop-based arrangements depending on the type of damage and the work involved. Some repairs may be suitable for completion at your location, while more extensive structural or finishing work may require a workshop arrangement. Share the problem and your location with our team to understand the suitable option.",
+        },
+        {
+          id: 10,
+          question:
+            "Do you provide wooden bed repair for single, double, queen and king-size beds?",
+          answer:
+            "Yes. You can contact ElaaInteriors regarding repair requirements for different bed sizes, including single, double, queen-size and king-size beds. The repair approach depends on the design, construction and damaged components rather than the size alone. We can discuss the frame, base, headboard and support issues according to your existing furniture.",
+        },
+        {
+          id: 11,
+          question:
+            "Can the fabric of an upholstered bed or headboard be changed?",
+          answer:
+            "Yes. If the upholstery has become faded, torn or worn, you can discuss fabric replacement with ElaaInteriors. Available fabric colours, textures and material options can be explored before selecting a suitable finish. The work can be planned around the existing headboard or upholstered bed panels so the repaired sections complement the furniture.",
+        },
+        {
+          id: 12,
+          question: "Can an old bed be repaired instead of buying a new one?",
+          answer:
+            "That depends on the condition of its main structure and the amount of repair required. If the frame is reasonably sound and the problems are limited to loose joints, damaged supports, hydraulic fittings or upholstery, repairing the existing bed may be worth considering. When the structure is extensively damaged, replacement may be more practical. Assessing the bed first helps you compare the available options.",
+        },
+        {
+          id: 13,
+          question:
+            "Do you provide bed repair services in Delhi, Noida, Gurugram and Ghaziabad?",
+          answer:
+            "ElaaInteriors caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need wooden bed frame repair, hydraulic storage bed repair, headboard work or support reinforcement, you can contact our team to discuss your requirements and confirm the available service arrangement for your location.",
+        },
+        {
+          id: 14,
+          question: "Does ElaaInteriors provide a guarantee after bed repair?",
+          answer:
+            "Yes. ElaaInteriors provides repair-specific assurance on materials supplied, replacement fittings and the particular sections repaired by our team, according to the agreed terms. If the same issue returns in a repaired area within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered components are specified in the approved repair quotation or job sheet.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "highback-chair-repair",
+    HeroSection: {
+      title:
+        "High Back Chair Repair in Delhi NCR – Restore Comfort, Support and a Fresh Look",
+      description:
+        "Has your high back chair become uncomfortable, lost its cushioning or started showing signs of wear? ElaaInteriors provides high back chair repair services in Delhi NCR, helping restore chairs that deserve more use rather than unnecessary replacement. From flattened seat and backrest foam to torn upholstery, loose armrests and damaged wooden frames, we look at the condition of your chair before recommending the repair. Whether it is a high-back upholstered chair for your living space or an executive-style chair used every day, we focus on bringing back its comfort, appearance and proper support. Our services cater to customers across Delhi, Noida, Gurugram and Ghaziabad.",
+      backgroundImage: "/services/highback-chair-repair/hero.jpg",
+      backgroundAlt:
+        "Restored upholstered high back chair in a modern Delhi NCR living space",
+    },
+    Section2: {
+      eyebrow: "HIGH BACK CHAIR REPAIR & RESTORATION BY ELAAINTERIORS",
+      h2_title:
+        "High Back Chair Repair That Brings Back Comfort and Proper Support",
+      para: "A high back chair should provide comfortable seating with proper support for both your back and shoulders. With regular use, its cushioning can become flat, the upholstery may start wearing out and the frame or armrests can develop loose connections. These problems affect how the chair feels as well as its overall appearance. ElaaInteriors handles different high back chair repair requirements, including backrest restoration, foam replacement, upholstery changes and structural repairs. We consider the chair's design and existing condition before discussing the work and materials needed.",
+      cards: [
+        {
+          id: 1,
+          title: "High Back Chair Backrest Repair & Cushion Replacement",
+          para: "The backrest is one of the most important parts of a high-back chair, providing support across a larger seating area. If its padding becomes flat, uneven or uncomfortable, the chair may no longer feel the way it used to. We assess the existing cushioning and discuss suitable foam and padding options for the backrest. The repair is planned around the chair's original shape so that its appearance and seating support remain properly balanced.",
+          imageSrc:
+            "/services/highback-chair-repair/backrest-cushion-repair.jpg",
+          tag: "Back Support",
+        },
+        {
+          id: 2,
+          title: "High Back Chair Seat Foam & Padding Replacement",
+          para: "A seat that has become hard, sagging or uncomfortable can make even a well-designed high-back chair difficult to use. This often happens when the original foam loses its shape after prolonged use. We examine the seat padding and discuss suitable replacement foam according to the chair's construction and desired seating feel. Properly fitted cushioning can help bring back a more comfortable sitting experience.",
+          imageSrc: "/services/highback-chair-repair/seat-foam-replacement.jpg",
+          tag: "Comfort",
+        },
+        {
+          id: 3,
+          title: "High Back Chair Fabric Change & Upholstery Repair",
+          para: "Faded fabric, torn corners and worn-out upholstery can make a chair look older than the rest of your furniture. A fabric change is a practical way to refresh its appearance while retaining the existing frame. ElaaInteriors offers upholstery repair and fabric replacement options that can be discussed according to your preferred colours, textures and finishes. The work can include the seat, backrest, sides and other upholstered sections as required.",
+          imageSrc:
+            "/services/highback-chair-repair/fabric-upholstery-repair.jpg",
+          tag: "Refresh",
+        },
+        {
+          id: 4,
+          title: "Wooden High Back Chair Frame & Joint Repair",
+          para: "A high-back chair depends on a stable frame to support its seat, backrest and armrests. Loose joints, cracked wooden sections or damaged connections can make it wobble and affect its overall strength. We inspect the affected parts and discuss appropriate repair work according to the existing construction. Wherever practical, the focus is on restoring the original structure rather than changing the entire chair.",
+          imageSrc:
+            "/services/highback-chair-repair/wooden-frame-joint-repair.jpg",
+          tag: "Structural",
+        },
+        {
+          id: 5,
+          title: "High Back Chair Armrest & Side Support Repair",
+          para: "Armrests and side supports contribute to the overall comfort and stability of a high-back chair. With everyday use, their joints can loosen, wooden sections may develop damage or the padding and upholstery can start wearing out. We look at the affected areas and discuss suitable repairs, including tightening, reinforcement, cushioning work or upholstery replacement where required.",
+          imageSrc:
+            "/services/highback-chair-repair/armrest-side-support-repair.jpg",
+          tag: "Stability",
+        },
+        {
+          id: 6,
+          title: "Executive High Back Chair Mechanism & Base Repair",
+          para: "Executive-style high-back chairs may include adjustable height, reclining support, tilt mechanisms and revolving bases. Problems with these components can make the chair difficult to adjust, unstable or uncomfortable during use. Depending on the chair model and repair requirements, we can discuss suitable attention to the affected mechanism, fittings or supporting components. The specific repair is determined by the chair's construction and the availability of compatible parts.",
+          imageSrc:
+            "/services/highback-chair-repair/executive-mechanism-base-repair.jpg",
+          tag: "Mechanism",
+        },
+        {
+          id: 7,
+          title: "Complete High Back Chair Restoration",
+          para: "Sometimes a chair requires more than one type of repair. The backrest may have lost its padding, the seat fabric may be torn and the wooden frame may also need attention. Instead of treating each visible issue separately, we consider the overall condition of the chair and discuss the work required across its different sections. This helps plan a more complete restoration while retaining the existing design wherever possible.",
+          imageSrc: "/services/highback-chair-repair/complete-restoration.jpg",
+          tag: "Restoration",
+        },
+      ],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title:
+        "Why Choose ElaaInteriors for High Back Chair Repair in Delhi NCR?",
+      para: "A high-back chair needs careful attention because its comfort depends on how the seat, backrest, frame and armrests work together. At ElaaInteriors, we consider these parts before recommending a repair, so the work addresses the actual condition of your chair rather than only its visible wear. You can explore available fabrics, foam and upholstery materials before choosing what suits your requirements. Depending on the chair's construction and the work involved, on-site or workshop-based repair arrangements can also be discussed. From refreshing old upholstery to restoring damaged cushioning and strengthening loose frame connections, our focus is to make your existing chair comfortable, presentable and suitable for continued use.",
+      imageSrc: "/services/highback-chair-repair/why-choose-us.jpg",
+      imageTitleandAlt:
+        "Craftsman restoring the backrest cushioning and upholstery of a high-back chair at an ElaaInteriors workshop.",
+      ctaLabel: "Contact Now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY ELAAINTERIORS",
+      h2_title:
+        "Repair Assurance for the Backrest, Seating and Structure of Your Chair",
+      para: "A high-back chair should feel properly supported after its repair, especially in the areas that carry most of your weight during everyday use. At ElaaInteriors, our repair assurance is linked to the specific materials, components and workmanship included in your approved service. When we replace the seat or backrest foam, renew the upholstery, repair the wooden frame or work on an executive chair mechanism, the applicable guarantee covers the agreed repair work. If the same fault returns in a component repaired by our team within its applicable guarantee period, you can contact us for an inspection and assistance under the agreed terms.",
+      materials: [
+        {
+          id: "replacement-foam-backrest-padding",
+          title: "Guarantee on Replacement Foam & Backrest Padding",
+          para: "When we replace the seat foam or backrest padding of your high-back chair, the applicable guarantee covers the materials supplied and fitted by ElaaInteriors, according to the agreed repair scope. This is particularly relevant when worn cushioning is replaced to restore the chair's seating comfort and back support. The coverage applies to the replacement materials included in your repair rather than the original padding that was not changed.",
+          imageSrc:
+            "/services/highback-chair-repair/guarantee-foam-padding.jpg",
+          imageAlt:
+            "High-density replacement seat foam and backrest padding for high back chairs",
+          highlights: [
+            "Supplied seat & back foam",
+            "Restored support",
+            "Scope-backed",
+          ],
+        },
+        {
+          id: "fabric-replacement-upholstery",
+          title: "Guarantee on Fabric Replacement & Upholstery Fitting",
+          para: "A fabric change involves more than selecting a new colour. The material needs to be measured, cut, stitched and fitted around the chair's backrest, seat and other upholstered sections. When ElaaInteriors supplies new fabric and completes the upholstery work, the applicable guarantee covers the replacement material and fitting carried out by our team, subject to the agreed terms.",
+          imageSrc:
+            "/services/highback-chair-repair/guarantee-fabric-upholstery.jpg",
+          imageAlt:
+            "Tailored upholstery fabric fitting and stitching on a high back chair",
+          highlights: [
+            "Supplied fabric covered",
+            "Precision tailoring",
+            "Clean stitching",
+          ],
+        },
+        {
+          id: "repaired-wooden-frame-armrests",
+          title: "Guarantee on Repaired Wooden Frame & Armrests",
+          para: "The frame and armrests help maintain the chair's shape and stability. When we repair a loose joint, reinforce a wooden section or restore an affected armrest connection, the applicable guarantee covers the specific repaired areas and workmanship included in the service. This gives you clarity about which structural parts have been worked on and what assurance applies to them.",
+          imageSrc:
+            "/services/highback-chair-repair/guarantee-frame-armrests.jpg",
+          imageAlt:
+            "Reinforced wooden high back chair frame joints and armrest connections",
+          highlights: [
+            "Repaired joints & arms",
+            "Restored stability",
+            "Covered workmanship",
+          ],
+        },
+        {
+          id: "executive-chair-mechanism",
+          title: "Assurance on Executive Chair Mechanism Repairs",
+          para: "Where an executive high-back chair includes adjustable or reclining components, problems may occur with the mechanism, fittings or supporting base. If ElaaInteriors repairs or replaces any of these components, the applicable guarantee relates to the specific parts supplied and work completed by our team. Coverage depends on the chair model and the components included in the approved repair.",
+          imageSrc:
+            "/services/highback-chair-repair/guarantee-executive-mechanism.jpg",
+          imageAlt:
+            "Executive high back chair tilt mechanism, hydraulic lift, and base fittings",
+          highlights: [
+            "Tilt & lift components",
+            "Fitted hardware",
+            "Model-specific cover",
+          ],
+        },
+        {
+          id: "same-chair-repair-issue",
+          title: "Support if the Same Chair Repair Issue Returns",
+          para: "If the same problem develops again in a particular section repaired by ElaaInteriors during its applicable guarantee period, you can contact us for an inspection. We will review the original work and address the recurring issue according to the coverage recorded in your repair quotation or job sheet. This applies to the original repaired fault and does not automatically include new damage, unrelated components or problems caused by accidental damage or misuse.",
+          imageSrc: "/services/highback-chair-repair/guarantee-support.jpg",
+          imageAlt:
+            "Craftsman inspecting repaired backrest and frame alignment on a high back chair",
+          highlights: [
+            "Re-inspection support",
+            "Original fault covered",
+            "Job-sheet backed",
+          ],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "As specified in the approved high back chair repair quotation or job sheet.",
+      },
+      ctaLabel: "Discuss Your High Back Chair Repair Requirements",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title:
+        "Common Questions About High Back Chair Repair Services in Delhi NCR",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I find high back chair repair services in Delhi NCR?",
+          answer:
+            "ElaaInteriors provides high back chair repair services for customers across Delhi NCR. We help with problems such as damaged backrest cushioning, worn-out seat foam, torn upholstery, loose armrests and wooden frame damage. Whether you have an upholstered high-back chair or an executive-style chair, you can discuss its condition and repair requirements with our team.",
+        },
+        {
+          id: 2,
+          question:
+            "How much does high back chair repair cost in Delhi NCR?",
+          answer:
+            "The cost of high back chair repair depends on the chair's construction, the extent of damage and the materials required. Replacing seat foam may involve different work from changing the backrest upholstery or repairing a damaged wooden frame. The fabric selected, quantity of foam and labour involved can also affect the quotation. Contact ElaaInteriors with your chair's requirements to discuss a suitable repair estimate.",
+        },
+        {
+          id: 3,
+          question: "Can I change the fabric of my old high back chair?",
+          answer:
+            "Yes. If your chair's upholstery has become faded, torn or worn out, you can discuss a fabric change with ElaaInteriors. You can explore different colours, textures and upholstery options for the seat and backrest. The work can be planned according to the chair's existing shape and design so the new fabric fits properly.",
+        },
+        {
+          id: 4,
+          question: "Can you replace the foam in a high back chair?",
+          answer:
+            "Yes. High-back chairs can develop flat or compressed padding in the seat and backrest after prolonged use. Replacing the worn foam can help improve the chair's comfort and support. The suitable foam and padding arrangement depends on the chair's dimensions, original construction and the seating feel you prefer.",
+        },
+        {
+          id: 5,
+          question:
+            "Can a damaged high back chair backrest be repaired?",
+          answer:
+            "In many cases, yes. A backrest with loose upholstery, damaged padding or a weakened supporting section may be repairable depending on its condition. The work may involve replacing foam, repairing the frame, refitting upholstery or addressing loose connections. The chair should be assessed first to understand which parts need attention.",
+        },
+        {
+          id: 6,
+          question: "Do you repair wooden high back chairs?",
+          answer:
+            "Yes. Wooden high-back chairs can be checked for loose joints, cracked frame sections, damaged armrests and worn upholstery. Depending on the construction, the required work may involve joint repair, structural reinforcement, cushioning replacement or a fresh fabric finish. The aim is to retain the existing design wherever practical.",
+        },
+        {
+          id: 7,
+          question: "Can the armrests of a high back chair be repaired?",
+          answer:
+            "Yes. Loose, damaged or worn armrests can often be addressed depending on their construction. The repair may involve tightening connections, strengthening the supporting frame, replacing damaged wooden sections or renewing the padding and upholstery. The exact work depends on whether the chair has wooden, metal or upholstered armrests.",
+        },
+        {
+          id: 8,
+          question:
+            "Do you repair high back executive and revolving chairs?",
+          answer:
+            "ElaaInteriors can discuss executive high-back chair repairs according to their construction and the type of issue. This may include upholstery, seat and backrest foam, armrests and certain structural components. Chairs with hydraulic lifts, tilt mechanisms or revolving bases require compatible replacement parts and should be assessed before confirming the repair.",
+        },
+        {
+          id: 9,
+          question:
+            "Can I get high back chair upholstery repaired without replacing the entire chair?",
+          answer:
+            "Yes. If the main frame is still in good condition, repairing the existing upholstery may be a practical alternative to purchasing a new chair. Depending on the damage, the work may involve stitching, replacing a damaged fabric section, renewing the backrest padding or completing a full fabric change. An assessment helps establish which option makes sense.",
+        },
+        {
+          id: 10,
+          question:
+            "Does ElaaInteriors provide high back chair repair in Delhi, Noida, Gurugram and Ghaziabad?",
+          answer:
+            "ElaaInteriors caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need backrest cushioning, upholstery replacement, wooden frame work or other chair repairs, contact our team to discuss your location and confirm the available service arrangement.",
+        },
+        {
+          id: 11,
+          question: "Why has my high back chair become uncomfortable?",
+          answer:
+            "A high-back chair can become uncomfortable when its seat foam or backrest padding loses its original shape. Other possible reasons include a loose supporting frame, damaged upholstery or worn-out cushioning around the lower and upper back. Identifying the affected area helps determine whether foam replacement, structural repair or upholstery work is needed.",
+        },
+        {
+          id: 12,
+          question:
+            "Do you repair leather and leatherette high back chairs?",
+          answer:
+            "Leather and leatherette chairs can be assessed for peeling, cracking, torn surfaces and damaged upholstery sections. Depending on the material's condition and the extent of wear, suitable repair or replacement options can be discussed. You can share the chair's condition with ElaaInteriors to understand the available upholstery solutions.",
+        },
+        {
+          id: 13,
+          question: "How long does high back chair repair take?",
+          answer:
+            "The time required depends on the type of damage and the work involved. A minor joint repair or stitching job may take less time than replacing foam, changing the upholstery or restoring a damaged frame. The expected timeline can be discussed after understanding the chair's construction and the materials or components required.",
+        },
+        {
+          id: 14,
+          question:
+            "Does ElaaInteriors provide a guarantee after high back chair repair?",
+          answer:
+            "Yes. ElaaInteriors provides repair-specific assurance on replacement materials, upholstery work and the particular components repaired by our team, according to the agreed terms. If the same problem returns in a repaired section within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered work are specified in the approved repair quotation or job sheet.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "dining-chair-repair",
+    HeroSection: {
+      title:
+        "Dining Chair Repair in Delhi NCR – Restore Comfort, Strength and a Better Finish",
+      description:
+        "Are your dining chairs becoming wobbly, showing signs of damaged upholstery or losing their original comfort? ElaaInteriors provides dining chair repair services in Delhi NCR, helping restore the furniture you use every day. From loose wooden legs and damaged joints to worn-out seat foam, torn fabric, broken backrests and surface scratches, we address different repair requirements according to the condition of your chairs. Whether you need attention for one damaged chair or want to refresh an entire dining set, we focus on practical repairs that bring back stability, comfortable seating and a neat appearance. Our services cater to customers across Delhi, Noida, Gurugram and Ghaziabad.",
+      backgroundImage: "/services/dining-chair-repair/hero.jpg",
+      backgroundAlt:
+        "Restored wooden and upholstered dining chairs around a dining table in Delhi NCR",
+    },
+    Section2: {
+      eyebrow: "DINING CHAIR REPAIR & RESTORATION BY ELAAINTERIORS",
+      h2_title:
+        "Dining Chair Repair That Makes Your Seating Comfortable and Dependable Again",
+      para: "Dining chairs go through regular use, from everyday family meals to long conversations around the table. Over time, their joints can loosen, wooden legs may become unstable and upholstered seats can lose their cushioning. A chair that rocks on the floor or feels uncomfortable does not always need to be replaced. ElaaInteriors looks at the individual parts of your dining chairs to understand whether they need structural work, cushioning replacement, upholstery attention or a fresh finish. We also consider how the chairs look together, especially when several pieces from the same dining set need repair.",
+      cards: [
+        {
+          id: 1,
+          title: "Wooden Dining Chair Leg & Frame Repair",
+          para: "A dining chair should stand firmly on the floor without rocking or shifting whenever someone sits down. Broken legs, cracked wooden sections and damaged frame connections can affect its stability and make everyday use uncomfortable. We examine the affected parts and discuss suitable repair or replacement work according to the chair's construction. The focus is on restoring its balance and strength while retaining the original shape and design wherever practical.",
+          imageSrc:
+            "/services/dining-chair-repair/wooden-leg-frame-repair.jpg",
+          tag: "Structural",
+        },
+        {
+          id: 2,
+          title: "Loose Dining Chair Joint & Backrest Repair",
+          para: "Repeated movement can loosen the connections between a chair's legs, seat and backrest. You may notice creaking sounds, movement in the backrest or a chair that feels less sturdy than the others around your dining table. We assess the affected joints and discuss the necessary tightening, rejoining or structural reinforcement. The repair is planned around the existing construction so that the chair feels more stable during everyday seating.",
+          imageSrc:
+            "/services/dining-chair-repair/loose-joint-backrest-repair.jpg",
+          tag: "Stability",
+        },
+        {
+          id: 3,
+          title: "Dining Chair Seat Foam & Cushion Replacement",
+          para: "A dining chair seat that feels hard, flat or uneven can make even a short meal uncomfortable. The original padding may have compressed after prolonged use or the seat cushion may have lost its shape. We examine the existing cushioning and discuss suitable foam and padding options according to the chair's design. Properly fitted replacement foam can improve the seating feel without changing the overall appearance of the chair.",
+          imageSrc:
+            "/services/dining-chair-repair/seat-foam-cushion-replacement.jpg",
+          tag: "Comfort",
+        },
+        {
+          id: 4,
+          title: "Dining Chair Fabric Change & Upholstery Repair",
+          para: "Stained, faded or torn upholstery can make a complete dining set look worn, even when its wooden frames are still in good condition. A fabric change offers a way to refresh the seating while retaining the existing chairs. ElaaInteriors can discuss available upholstery materials, colours and textures according to your dining room and furniture style. The work may include removing the old covering, preparing the seat and fitting the selected fabric with neat stitching and finishing.",
+          imageSrc:
+            "/services/dining-chair-repair/fabric-upholstery-repair.jpg",
+          tag: "Refresh",
+        },
+        {
+          id: 5,
+          title: "Cane & Rattan Dining Chair Seat Repair",
+          para: "Cane and rattan detailing can give dining chairs a distinctive appearance, but woven sections may loosen, break or lose their original shape with regular use. Depending on the chair design and the extent of damage, we can discuss repair or replacement of the affected woven sections. The aim is to restore the seat or backrest while maintaining the natural look and character of the original furniture.",
+          imageSrc:
+            "/services/dining-chair-repair/cane-rattan-seat-repair.jpg",
+          tag: "Handwoven",
+        },
+        {
+          id: 6,
+          title: "Dining Chair Backrest & Armrest Restoration",
+          para: "A damaged backrest or loose armrest can affect both the appearance and usability of a dining chair. Wooden panels, decorative spindles and supporting connections may become loose, while upholstered sections can develop worn padding or torn covers. We consider the chair's design and discuss the required structural, cushioning or upholstery work to bring the affected areas back into better condition.",
+          imageSrc:
+            "/services/dining-chair-repair/backrest-armrest-restoration.jpg",
+          tag: "Restoration",
+        },
+        {
+          id: 7,
+          title: "Dining Chair Wood Polishing & Surface Refinishing",
+          para: "Scratches, faded polish, dull patches and surface marks can take away from the appearance of wooden dining chairs. Refinishing can help improve the look of the existing wood without changing the entire furniture piece. Depending on the current finish and surface condition, we can discuss suitable polishing and touch-up options to bring the chairs closer to the appearance of the rest of your dining furniture.",
+          imageSrc:
+            "/services/dining-chair-repair/wood-polishing-refinishing.jpg",
+          tag: "Refinishing",
+        },
+        {
+          id: 8,
+          title: "Complete Dining Chair Set Repair & Restoration",
+          para: "When several chairs around the same dining table start showing signs of wear, repairing them together can help maintain a consistent appearance. Some may need joint tightening, others may require new seat padding or fabric replacement, while a few may need attention to their wooden finish. We consider the requirements of the complete set and discuss the work needed for each chair. This helps create a more coordinated result instead of leaving one repaired chair looking noticeably different from the rest.",
+          imageSrc:
+            "/services/dining-chair-repair/complete-set-restoration.jpg",
+          tag: "Full Set",
+        },
+      ],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title:
+        "Why Choose ElaaInteriors for Dining Chair Repair in Delhi NCR?",
+      para: "Dining chairs are usually used as a set, so their repair should consider both individual comfort and the overall appearance of your dining area. At ElaaInteriors, we look beyond the visible damage and consider the frame, joints, seat padding, backrest and upholstery before discussing suitable work. You can explore available foam and fabric options when materials need replacement, while the repair can be planned around the existing chair design. We also take the number of chairs and their individual condition into account, which is especially useful when an entire dining set needs attention. Depending on the type of repair and site requirements, on-site or workshop-based arrangements can be discussed. Our aim is to help you continue using your existing dining furniture with better stability, comfort and finishing.",
+      imageSrc: "/services/dining-chair-repair/why-choose-us.jpg",
+      imageTitleandAlt:
+        "Craftsman repairing a wooden dining chair joint and restoring its upholstered seat at an ElaaInteriors workshop.",
+      ctaLabel: "Contact Now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY ELAAINTERIORS",
+      h2_title: "Assurance on the Joints, Seating and Finishing We Restore",
+      para: "Dining chairs need properly secured connections and well-fitted seating because even a small fault can become noticeable every time someone uses them. At ElaaInteriors, our repair assurance relates to the specific work carried out on your chairs. When we repair a loose joint, replace damaged seat padding, fit new upholstery or restore a wooden section, the applicable guarantee covers the materials supplied and workmanship included in that service. For dining sets with multiple repaired chairs, the coverage is considered according to the work recorded for each chair. This gives you clarity about what has been repaired and the assurance provided after the job is completed.",
+      materials: [
+        {
+          id: "repaired-legs-frames-joints",
+          title: "Guarantee on Repaired Legs, Frames & Joint Connections",
+          para: "The legs and frame joints are responsible for keeping a dining chair steady under regular use. When we rejoin loose connections, reinforce damaged sections or repair a broken leg, the applicable guarantee covers the particular structural work completed by our team. It relates to the repaired joints and frame sections rather than the entire original chair, giving you clear coverage for the work actually carried out.",
+          imageSrc:
+            "/services/dining-chair-repair/guarantee-legs-frames-joints.jpg",
+          imageAlt:
+            "Rejoined and reinforced wooden dining chair frame and leg joints",
+          highlights: [
+            "Rejoined connections",
+            "Steady floor balance",
+            "Structural coverage",
+          ],
+        },
+        {
+          id: "replacement-foam-seat-padding",
+          title: "Guarantee on Replacement Foam & Seat Padding",
+          para: "When we supply and fit new foam or padding for a dining chair, the applicable guarantee covers the replacement material and fitting work included in your approved repair. This applies to the repaired seat or backrest sections, helping you understand which cushioning components are covered rather than including the original padding that has not been changed.",
+          imageSrc:
+            "/services/dining-chair-repair/guarantee-foam-seat-padding.jpg",
+          imageAlt:
+            "High-density replacement seat foam cut and fitted for dining chairs",
+          highlights: [
+            "Supplied seat foam",
+            "Shape-retaining pad",
+            "Scope-backed",
+          ],
+        },
+        {
+          id: "new-upholstery-cane-work",
+          title: "Guarantee on New Upholstery & Cane Work",
+          para: "If we replace the dining chair fabric or carry out cane and woven-seat work, the applicable guarantee relates to the materials supplied and the particular fitting or weaving work completed by ElaaInteriors. The coverage is limited to the replaced or repaired sections under the agreed terms, including the upholstery or woven components specified in your repair order.",
+          imageSrc:
+            "/services/dining-chair-repair/guarantee-upholstery-cane.jpg",
+          imageAlt:
+            "Freshly upholstered dining chair seat and handwoven cane backrest",
+          highlights: [
+            "Supplied fabric & cane",
+            "Neat stitching & weave",
+            "Order-backed",
+          ],
+        },
+        {
+          id: "repaired-backrests-armrests",
+          title: "Guarantee on Repaired Backrests & Armrests",
+          para: "A dining chair's backrest and armrests should remain securely connected to the main structure. When we repair their joints, reinforce the supporting sections or restore their upholstered parts, our guarantee covers the specific components and workmanship included in the approved service. This gives you assurance on the areas that have been worked on.",
+          imageSrc:
+            "/services/dining-chair-repair/guarantee-backrests-armrests.jpg",
+          imageAlt:
+            "Secured wooden dining chair backrest spindles and armrests",
+          highlights: [
+            "Secured backrests",
+            "Reinforced armrests",
+            "Covered workmanship",
+          ],
+        },
+        {
+          id: "same-chair-repair-fault",
+          title: "Assistance if the Same Chair Repair Fault Returns",
+          para: "If a repaired joint becomes loose again, the same structural issue reappears or another fault develops in the specific section worked on by ElaaInteriors within its applicable guarantee period, you can contact us for an inspection. We will review the original repair and address the recurring issue according to the coverage recorded in your quotation or job sheet. This applies to the original repaired problem and does not automatically cover unrelated damage, newly affected components or accidental damage.",
+          imageSrc: "/services/dining-chair-repair/guarantee-assistance.jpg",
+          imageAlt:
+            "Technician inspecting restored dining chair set stability and finish",
+          highlights: [
+            "Re-inspection support",
+            "Original fault covered",
+            "Job-sheet backed",
+          ],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "As specified in the approved dining chair repair quotation or job sheet.",
+      },
+      ctaLabel: "Discuss Your Dining Chair Repair Requirements",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title:
+        "Common Questions About Dining Chair Repair Services in Delhi NCR",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I find dining chair repair services in Delhi NCR?",
+          answer:
+            "ElaaInteriors provides dining chair repair services for customers across Delhi NCR. We help with wooden chair frame damage, loose joints, broken legs, damaged backrests, worn-out seat padding and upholstery replacement. Whether you need to repair one dining chair or restore a complete set, you can discuss your requirements with our team to explore suitable repair options.",
+        },
+        {
+          id: 2,
+          question: "How much does dining chair repair cost in Delhi NCR?",
+          answer:
+            "The cost of dining chair repair depends on the type of chair, the damage involved and the materials required. Fixing a loose wooden joint may involve different work from replacing the seat foam, changing the fabric or restoring a cane seat. The number of chairs being repaired can also affect the overall quotation. Contact ElaaInteriors with your chair details to discuss an estimate based on the actual work needed.",
+        },
+        {
+          id: 3,
+          question:
+            "Can you repair a wobbly or unstable wooden dining chair?",
+          answer:
+            "Yes. A dining chair may wobble because of loose joints, uneven legs, worn connections or damage to its wooden frame. We examine the affected sections and discuss the appropriate tightening, rejoining or reinforcement work. The goal is to restore the chair's balance so it stands firmly and feels more stable during everyday use.",
+        },
+        {
+          id: 4,
+          question: "Can a broken dining chair leg be repaired?",
+          answer:
+            "In many cases, a broken dining chair leg can be repaired depending on the type and extent of damage. The work may involve securing a cracked section, rebuilding a damaged joint or replacing the affected part when necessary. The chair's frame construction and the condition of its other supporting components are considered before deciding on the repair.",
+        },
+        {
+          id: 5,
+          question: "Can I change the fabric of my existing dining chairs?",
+          answer:
+            "Yes. If your dining chairs have faded, stained or torn upholstery, you can discuss fabric replacement with ElaaInteriors. Available fabric colours, patterns and textures can be explored before selecting a suitable option. The new upholstery can be planned around the existing seat and backrest design to give your dining chairs a coordinated appearance.",
+        },
+        {
+          id: 6,
+          question:
+            "Do you provide dining chair foam and cushion replacement?",
+          answer:
+            "Yes. Dining chair seats can lose their cushioning after prolonged use, making them feel flat, hard or uneven. Depending on the chair design, the existing padding can be replaced with suitable foam and cushioning materials. This helps improve the seating feel while retaining the original frame and overall design.",
+        },
+        {
+          id: 7,
+          question: "Can you repair cane and rattan dining chairs?",
+          answer:
+            "Cane and rattan dining chairs can be assessed for loose, damaged or broken woven sections. Depending on the type of weave and the chair's construction, the affected seat or backrest may be suitable for repair or replacement. Share details of your chair with our team so the available restoration options can be discussed.",
+        },
+        {
+          id: 8,
+          question:
+            "Do you repair loose joints and damaged dining chair backrests?",
+          answer:
+            "Yes. Loose joints can make a chair creak, wobble or feel unstable, while a damaged backrest may affect both comfort and support. Depending on the construction, the repair may involve reconnecting frame sections, tightening fittings, restoring broken wooden components or replacing damaged padding and upholstery.",
+        },
+        {
+          id: 9,
+          question:
+            "Can old wooden dining chairs be polished or refinished?",
+          answer:
+            "Yes. Wooden dining chairs with scratches, faded colour or dull surfaces can be assessed for polishing and refinishing. The suitable treatment depends on the existing wood finish and the condition of the surface. Depending on the required work, polishing or touch-up can help improve the appearance of the chairs and make them coordinate better with your dining table.",
+        },
+        {
+          id: 10,
+          question:
+            "Can you repair all the chairs in my dining set together?",
+          answer:
+            "Yes. You can discuss repair requirements for an entire dining set with ElaaInteriors. Some chairs may need joint tightening, while others may require foam replacement, upholstery work or polishing. Considering the chairs together helps plan their individual repairs while maintaining a more consistent finish across the dining area.",
+        },
+        {
+          id: 11,
+          question: "Does ElaaInteriors provide dining chair repair at home?",
+          answer:
+            "On-site and workshop-based arrangements can be discussed depending on the type of chair and the work required. Some joint adjustments and minor repairs may be suitable for on-site attention, while extensive upholstery, cane work or structural restoration may require a workshop arrangement. Contact our team to understand the suitable option for your furniture.",
+        },
+        {
+          id: 12,
+          question:
+            "Do you repair dining chairs used in restaurants, cafes and commercial spaces?",
+          answer:
+            "You can discuss repair requirements for dining chairs used in restaurants, cafes and other commercial spaces. The type of furniture, number of chairs and extent of wear help determine the work involved. Whether the chairs need structural repairs, upholstery replacement or seat padding work, our team can discuss the project requirements and available arrangements.",
+        },
+        {
+          id: 13,
+          question:
+            "Do you provide dining chair repair in Delhi, Noida, Gurugram and Ghaziabad?",
+          answer:
+            "ElaaInteriors caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need wooden dining chair repair, fabric replacement, foam cushioning, cane work or joint restoration, you can contact our team to discuss your location and confirm the available service arrangement.",
+        },
+        {
+          id: 14,
+          question:
+            "Does ElaaInteriors provide a guarantee after dining chair repair?",
+          answer:
+            "Yes. ElaaInteriors provides repair-specific assurance on materials supplied, replacement upholstery, cushioning and the particular structural sections repaired by our team, according to the agreed terms. If the same fault returns in a repaired section within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered work are specified in the approved repair quotation or job sheet.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "recliner-repair",
+    HeroSection: {
+      title:
+        "Recliner Repair in Delhi NCR – Get Your Recliner Moving and Feeling Right Again",
+      description:
+        "Is your recliner stuck in one position, struggling to extend its footrest or no longer providing the comfort you expect? ElaaInteriors offers recliner repair services in Delhi NCR for furniture that needs attention to its mechanism, cushioning or upholstery. We work with different repair requirements, from damaged reclining handles and loose mechanism connections to worn-out foam, torn fabric and damaged seating components. Whether you have a manual recliner, an electric recliner or a recliner sofa, we first understand what is causing the problem before discussing suitable repair options. Our service coverage includes customers in Delhi, Noida, Gurugram and Ghaziabad.",
+      backgroundImage: "/services/recliner-repair/hero.jpg",
+      backgroundAlt:
+        "Restored comfortable recliner chair with smoothly operating footrest in Delhi NCR",
+    },
+    Section2: {
+      eyebrow: "RECLINER REPAIR & RESTORATION BY ELAAINTERIORS",
+      h2_title:
+        "Recliner Repair for Stuck Mechanisms, Worn Cushions and Damaged Upholstery",
+      para: "A recliner is designed to adjust with your body, allowing you to change your seating position and put your feet up whenever you want to relax. But when the handle stops responding, the footrest refuses to move or the seat starts losing its cushioning, using it can become frustrating. Different recliners have different mechanisms, so the repair depends on whether the problem is mechanical, electrical or related to the furniture itself. ElaaInteriors handles a range of recliner repair requirements, helping identify the affected parts and work out an appropriate solution for your particular model.",
+      cards: [
+        {
+          id: 1,
+          title: "Manual Recliner Handle, Lever & Cable Repair",
+          para: "If pulling the recliner handle no longer releases the footrest, the problem could be a damaged handle, disconnected cable or faulty release connection. These components control the movement of many manual recliners, and even a small failure can stop the entire reclining function. We examine the handle assembly and its connecting mechanism before discussing the necessary repair or replacement. The aim is to bring back proper control without unnecessarily changing other working parts.",
+          imageSrc: "/services/recliner-repair/handle-lever-cable-repair.jpg",
+          tag: "Manual",
+        },
+        {
+          id: 2,
+          title: "Recliner Footrest & Folding Mechanism Repair",
+          para: "A footrest that gets stuck halfway, refuses to close or feels uneven during movement can indicate a problem with the reclining linkage. The connecting brackets, pivot points and spring-loaded components all contribute to the movement of the footrest. We check the affected mechanism and discuss the required adjustments or component repairs according to its construction. Proper alignment is important for the footrest to extend and return without unwanted resistance.",
+          imageSrc:
+            "/services/recliner-repair/footrest-folding-mechanism-repair.jpg",
+          tag: "Mechanism",
+        },
+        {
+          id: 3,
+          title: "Electric Recliner Motor & Remote Control Repair",
+          para: "Powered recliners depend on electrical components to adjust the backrest and footrest. When the motor stops responding, the remote fails to operate or the recliner suddenly loses power, the issue may involve the actuator, handset, wiring or power supply. ElaaInteriors can discuss suitable repair options according to the recliner model and availability of compatible components. The electrical system should be checked before replacing parts so that the actual source of the problem can be identified.",
+          imageSrc: "/services/recliner-repair/motor-remote-control-repair.jpg",
+          tag: "Motorised",
+        },
+        {
+          id: 4,
+          title: "Recliner Frame, Springs & Supporting Mechanism Repair",
+          para: "The reclining mechanism needs a properly supported frame to work as intended. Loose connections, worn springs, damaged brackets or bent supporting sections can affect the recliner's balance and movement. We examine the structural components and discuss the necessary work to restore the affected areas. Addressing these issues is important when the recliner feels unstable, shifts during use or makes unusual sounds while changing positions.",
+          imageSrc: "/services/recliner-repair/frame-springs-support-repair.jpg",
+          tag: "Structural",
+        },
+        {
+          id: 5,
+          title: "Recliner Foam, Seat & Backrest Cushion Replacement",
+          para: "A recliner should remain comfortable whether you are sitting upright or leaning back. If its seat feels sunken, the backrest has become flat or the headrest padding no longer provides enough support, the original foam may have lost its shape. We assess the cushioning and discuss suitable replacement foam and padding options according to the recliner's design. The intention is to improve the seating feel while keeping the original contours of the furniture.",
+          imageSrc:
+            "/services/recliner-repair/foam-seat-backrest-replacement.jpg",
+          tag: "Comfort",
+        },
+        {
+          id: 6,
+          title: "Recliner Fabric Change, Leather & Rexine Upholstery Repair",
+          para: "Recliners experience regular movement, which can put extra wear on the upholstery around the seat, armrests, footrest and backrest. Fabric may tear, stitching can loosen and leather or rexine surfaces may begin to peel or crack. ElaaInteriors offers upholstery repair and replacement options according to the material and condition of your recliner. You can explore available fabrics, colours and finishes when planning to refresh its appearance.",
+          imageSrc:
+            "/services/recliner-repair/fabric-leather-upholstery-repair.jpg",
+          tag: "Refresh",
+        },
+        {
+          id: 7,
+          title: "Complete Recliner Repair & Restoration",
+          para: "Sometimes a recliner needs attention in several areas at once. Its handle may have stopped working, the footrest mechanism may be loose and the cushioning may have become uncomfortable after years of use. Rather than looking at each issue in isolation, we consider the overall condition of the furniture and discuss the work needed across its different components. This helps plan a more complete restoration while retaining the existing recliner wherever practical.",
+          imageSrc: "/services/recliner-repair/complete-restoration.jpg",
+          tag: "Restoration",
+        },
+      ],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title: "Why Choose ElaaInteriors for Recliner Repair in Delhi NCR?",
+      para: "Recliner repairs require an understanding of how the moving parts work together with the seat, backrest and supporting frame. Simply replacing a handle or adding fresh foam may not solve the problem if another component is causing the difficulty. At ElaaInteriors, we take the time to understand how your recliner is behaving and which areas need attention before discussing the repair. You can explore available upholstery and cushioning materials when replacement is required. Depending on the recliner model and the nature of the work, on-site or workshop-based arrangements can also be discussed. Whether the issue involves a stiff footrest, damaged upholstery or uncomfortable seating, we focus on the specific work needed to make the furniture useful again.",
+      imageSrc: "/services/recliner-repair/why-choose-us.jpg",
+      imageTitleandAlt:
+        "Technician inspecting and restoring a recliner footrest mechanism and seating components at an ElaaInteriors workshop.",
+      ctaLabel: "Contact Now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY ELAAINTERIORS",
+      h2_title:
+        "Added Confidence in the Mechanism, Movement and Materials We Repair",
+      para: "A recliner has several working components that need to function together every time you change your seating position. That is why our repair assurance is based on the actual parts and work included in your service. At ElaaInteriors, when we replace a release cable, repair a footrest connection, install a motor component or renew the upholstery, the applicable guarantee covers the specific materials and workmanship supplied by our team. We also provide support for a recurring fault in the same repaired component within its agreed guarantee period, giving you a clear understanding of the work covered after your recliner has been repaired.",
+      materials: [
+        {
+          id: "reclining-handles-cables-parts",
+          title: "Guarantee on Reclining Handles, Cables & Mechanism Parts",
+          para: "The handle and release cable help initiate the reclining movement in many manual models. When these components are replaced or repaired by our team, the applicable guarantee covers the supplied parts and the specific fitting work included in your service. This assurance relates to the handle, cable and connected mechanism sections worked on, rather than the entire original reclining assembly.",
+          imageSrc: "/services/recliner-repair/guarantee-handles-cables.jpg",
+          imageAlt:
+            "Replacement recliner release handle, cable, and manual mechanism parts",
+          highlights: [
+            "Supplied cables & handles",
+            "Precision fitting",
+            "Service-backed",
+          ],
+        },
+        {
+          id: "repaired-footrest-connections",
+          title: "Guarantee on Repaired Footrest & Moving Connections",
+          para: "The footrest assembly moves through a series of connected brackets, pivots and supporting components. When we repair or replace these parts, our guarantee applies to the specific mechanism sections and fitting work included in the approved repair. This provides assurance on the movement-related components we have addressed, according to the agreed coverage.",
+          imageSrc:
+            "/services/recliner-repair/guarantee-footrest-connections.jpg",
+          imageAlt:
+            "Aligned recliner footrest linkage brackets and pivot joints",
+          highlights: [
+            "Linkage & pivot repair",
+            "Smooth footrest travel",
+            "Agreed coverage",
+          ],
+        },
+        {
+          id: "electrical-components-motors",
+          title: "Guarantee on Electrical Components & Replacement Motors",
+          para: "For electric recliners, the applicable guarantee covers the motor, actuator, handset or electrical component supplied and installed by ElaaInteriors, where such repair is included in the service. Coverage depends on the replacement part and work specified in your repair quotation. Electrical components that were not part of the original repair are not automatically included.",
+          imageSrc:
+            "/services/recliner-repair/guarantee-electrical-motors.jpg",
+          imageAlt:
+            "Replacement electric recliner actuator motor, power supply, and remote handset",
+          highlights: [
+            "Motors & actuators",
+            "Remote & wiring",
+            "Quotation-backed",
+          ],
+        },
+        {
+          id: "replacement-foam-upholstery",
+          title: "Guarantee on Replacement Foam & Upholstery",
+          para: "When we supply new foam, cushioning or upholstery fabric for your recliner, the applicable guarantee covers those materials and the fitting work completed by our team. This applies to the replaced seat, backrest, headrest or upholstered sections included in your repair, according to the agreed terms.",
+          imageSrc:
+            "/services/recliner-repair/guarantee-foam-upholstery.jpg",
+          imageAlt:
+            "High-density recliner cushioning foam and fresh upholstery finish",
+          highlights: [
+            "Supplied foam & fabric",
+            "Contour-matched fit",
+            "Agreed terms",
+          ],
+        },
+        {
+          id: "reclining-function-same-fault",
+          title:
+            "Assistance if the Repaired Reclining Function Develops the Same Fault",
+          para: "If the same issue returns in a handle, cable, footrest connection or other component repaired by ElaaInteriors during its applicable guarantee period, you can contact our team for an inspection. We will review the original work and address the recurring fault according to the coverage mentioned in your repair quotation or job sheet. This assurance applies to the original repaired issue and does not automatically cover fresh damage, unrelated components or problems caused by accidental damage or misuse.",
+          imageSrc: "/services/recliner-repair/guarantee-assistance.jpg",
+          imageAlt:
+            "Technician testing smooth reclining and footrest operation after repair",
+          highlights: [
+            "Re-inspection support",
+            "Original fault covered",
+            "Job-sheet backed",
+          ],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "As specified in the approved recliner repair quotation or job sheet.",
+      },
+      ctaLabel: "Get Your Recliner Repair Requirements Discussed",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title: "Common Questions About Recliner Repair Services in Delhi NCR",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I find professional recliner repair services in Delhi NCR?",
+          answer:
+            "ElaaInteriors provides recliner repair services for customers across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. We handle different repair requirements involving manual reclining mechanisms, footrests, upholstery, foam cushioning and supporting components. You can share the type of recliner you own and describe the problem so our team can discuss the available repair options.",
+        },
+        {
+          id: 2,
+          question: "How much does recliner repair cost in Delhi NCR?",
+          answer:
+            "The cost of recliner repair depends on the type of recliner, the damaged component and whether any replacement parts or upholstery materials are required. Repairing a manual handle or release cable involves different work from replacing an electric motor or changing the entire upholstery. The recliner's construction and availability of compatible parts can also affect the quotation. Contact ElaaInteriors with your repair requirements to discuss the estimated cost.",
+        },
+        {
+          id: 3,
+          question: "Can you repair a recliner that is stuck in one position?",
+          answer:
+            "Yes, a recliner stuck in one position may be repairable depending on the cause. Manual models can develop problems with their release cables, handles, springs or connected mechanisms. Electric models may have issues with their motors, actuators or power connections. The affected components need to be checked to identify why the recliner is no longer changing positions.",
+        },
+        {
+          id: 4,
+          question:
+            "Why is my recliner footrest not opening or closing properly?",
+          answer:
+            "A footrest that refuses to extend or return may have a problem with its connecting brackets, pivot points, springs or reclining linkage. In some models, a damaged release cable or handle can also prevent the mechanism from operating. The exact cause depends on the recliner design, so the movement system should be inspected before deciding on replacement parts.",
+        },
+        {
+          id: 5,
+          question: "Do you provide manual recliner mechanism repair?",
+          answer:
+            "Yes. Manual recliners can develop problems with their side handles, pull cables, release connections, springs and footrest mechanisms. We can discuss repair and replacement options according to the existing mechanism and the condition of its components. Sharing a photograph or the recliner model details can help us understand the type of mechanism involved.",
+        },
+        {
+          id: 6,
+          question:
+            "Can you repair an electric recliner if its motor stops working?",
+          answer:
+            "Electric recliner problems can involve the motor, actuator, power adapter, wiring or control handset. A recliner that does not respond to its controls should be checked to identify whether the fault is electrical or mechanical. ElaaInteriors can discuss the available repair options according to the recliner model and availability of compatible components.",
+        },
+        {
+          id: 7,
+          question: "Can a noisy recliner be repaired?",
+          answer:
+            "Unusual clicking, grinding or squeaking sounds may come from the reclining linkage, loose fittings, springs or moving metal components. The source of the noise matters because simply applying lubricant may not resolve a damaged or misaligned part. An inspection can help determine whether the recliner needs tightening, adjustment, lubrication or component repair.",
+        },
+        {
+          id: 8,
+          question:
+            "Can you replace the foam in an old recliner without changing its upholstery?",
+          answer:
+            "Yes, foam replacement does not always require a complete upholstery change. If the existing fabric or leatherette is in suitable condition and can be removed and refitted properly, the possibility of retaining it can be discussed. The final approach depends on the recliner's construction and the condition of its existing covers.",
+        },
+        {
+          id: 9,
+          question:
+            "Do you provide recliner sofa fabric change and leather upholstery repair?",
+          answer:
+            "Yes. You can discuss fabric replacement and upholstery repair for recliners with faded covers, torn seating sections, loose stitching or damaged leather and rexine surfaces. The available options depend on the existing material and extent of wear. ElaaInteriors can help you explore suitable fabrics and finishes for your recliner.",
+        },
+        {
+          id: 10,
+          question:
+            "Can a recliner with a broken handle or release cable be repaired?",
+          answer:
+            "In many cases, yes. A broken handle or snapped cable can prevent the manual reclining mechanism from releasing properly. The repair may involve replacing the handle, fitting a compatible cable or addressing the connected mechanism. The correct replacement depends on the recliner's make and mechanism design.",
+        },
+        {
+          id: 11,
+          question: "Does ElaaInteriors provide recliner repair at home?",
+          answer:
+            "On-site and workshop-based repair arrangements can be discussed according to the recliner model and the work required. Some adjustments and upholstery-related jobs may be suitable for on-site attention, while certain mechanical or electrical repairs may need a workshop arrangement. Contact our team to understand the appropriate option for your recliner.",
+        },
+        {
+          id: 12,
+          question:
+            "Do you provide recliner repair in Delhi, Noida, Gurugram and Ghaziabad?",
+          answer:
+            "ElaaInteriors caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Customers can discuss manual recliner problems, electric recliner issues, footrest repairs, foam replacement and upholstery work with our team. Contact us with your locality and repair requirements to confirm the available service arrangement.",
+        },
+        {
+          id: 13,
+          question:
+            "Is it better to repair an old recliner or purchase a new one?",
+          answer:
+            "It depends on the condition of the reclining mechanism, frame, motor and upholstery. If the main structure is still usable and the problem is limited to a replaceable component, cushioning or fabric, repairing the existing recliner may be a sensible option. However, if several major parts are damaged or compatible components are unavailable, replacement may be more practical. Assessing the furniture first can help you make a better decision.",
+        },
+        {
+          id: 14,
+          question:
+            "Does ElaaInteriors provide a guarantee after recliner repair?",
+          answer:
+            "Yes. ElaaInteriors provides repair-specific assurance on replacement materials, mechanism components, electrical parts where supplied, upholstery and the work completed by our team, according to the agreed terms. If the same fault returns in a component repaired by us within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered parts are specified in the approved repair quotation or job sheet.",
         },
       ],
     },

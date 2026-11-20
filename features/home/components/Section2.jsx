@@ -11,14 +11,54 @@ const CITIES = ["Noida", "Ghaziabad", "Greater Noida", "Delhi", "Gurugram"];
 
 // Alternating image / stat tiles, same checkerboard as the reference design
 const TILES = [
-  { type: "image", src: "/home/s2/dummy1.jpg", alt: "Warm minimal living room with a low bench and plant" },
-  { type: "stat", value: 15, suffix: "+", title: "Years of Experience", desc: "Shaping timeless interiors with unmatched creative expertise." },
-  { type: "image", src: "/home/s2/dummy2.jpg", alt: "Open kitchen and lounge with warm ambient lighting" },
-  { type: "stat", value: 400, suffix: "+", title: "Satisfied Clients", desc: "Built on exceptional client trust and lasting relationships." },
-  { type: "stat", value: 250, suffix: "+", title: "Projects Completed", desc: "Delivering thoughtfully designed spaces for every kind of home." },
-  { type: "image", src: "/home/s2/dummy3.jpg", alt: "Double-height living space with lounge chair" },
-  { type: "stat", value: 5, suffix: "", title: "Cities Covered", desc: "Serving homes across Delhi NCR with the same care and quality." },
-  { type: "image", src: "/home/s2/dummy4.jpg", alt: "Living room with large windows and mountain view" },
+  {
+    type: "image",
+    src: "/home/s2/dummy1.jpg",
+    alt: "Warm minimal living room with a low bench and plant",
+  },
+  {
+    type: "stat",
+    value: 15,
+    suffix: "+",
+    title: "Years of Experience",
+    desc: "Over 15 years of experience in sofa manufacturing, furniture craftsmanship, repairs, and interior solutions.",
+  },
+  {
+    type: "image",
+    src: "/home/s2/dummy2.jpg",
+    alt: "Open kitchen and lounge with warm ambient lighting",
+  },
+  {
+    type: "stat",
+    value: 400,
+    suffix: "+",
+    title: "Satisfied Clients",
+    desc: "Building lasting relationships through reliable furniture services, quality workmanship, and personalized customer care.",
+  },
+  {
+    type: "stat",
+    value: 250,
+    suffix: "+",
+    title: "Projects Completed",
+    desc: "Successfully delivering sofa manufacturing, furniture repair, upholstery, and interior projects for diverse residential spaces.",
+  },
+  {
+    type: "image",
+    src: "/home/s2/dummy3.jpg",
+    alt: "Double-height living space with lounge chair",
+  },
+  {
+    type: "stat",
+    value: 5,
+    suffix: "",
+    title: "Cities Covered",
+    desc: "Providing professional sofa and furniture services across Delhi NCR, bringing quality craftsmanship and dependable solutions closer to your home.",
+  },
+  {
+    type: "image",
+    src: "/home/s2/dummy4.jpg",
+    alt: "Living room with large windows and mountain view",
+  },
 ];
 
 /* ---------- Animation variants ---------- */
@@ -87,7 +127,7 @@ function Section2() {
             initial="hidden"
             whileInView="show"
             viewport={viewport}
-            className="mx-auto flex max-w-2xl flex-col items-center text-center"
+            className="mx-auto flex max-w-4xl flex-col items-center text-center"
           >
             <motion.span
               variants={rise}
@@ -100,17 +140,17 @@ function Section2() {
             <motion.h2
               id="about-heading"
               variants={rise}
-              className="mt-6 text-4xl leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl"
+              className="mt-6 text-4xl leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl lg:max-w-3xl"
             >
-              Built on trust, <span className="italic text-[var(--color-bronze)]">crafted</span> with care
+              Furniture & Interior Craftsmanship <span className="italic text-[var(--color-bronze)]">Built on Trust,</span> Crafted with Care
+
             </motion.h2>
 
             <motion.p
               variants={rise}
-              className="mt-5 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
+              className="mt-5 text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
             >
-              For over a decade we have been designing, repairing and crafting furniture and interiors that
-              feel personal, built through honest work and lasting client relationships.
+             We have been providing custom furniture along with sofa making, servicing and interiors to the Delhi NCR region for more than 15 years. Using our strong knowledge base and values of high standards, integrity and good customer relations, we combine classic skills with contemporary styles so that our furniture is perfectly suited to your way of life. Whether you are looking for new sofas and upholstery, or furniture servicing and interior upgrades, we continuously strive to apply the highest quality, precision and level of customer service.
             </motion.p>
           </motion.div>
 

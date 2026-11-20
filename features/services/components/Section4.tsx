@@ -209,7 +209,7 @@ function Section4({ data }: Section4Props) {
       */}
       <section
         aria-label={content.eyebrow}
-        className="relative flex w-full items-center bg-[var(--color-heading)] py-20 sm:py-28 md:min-h-[100svh] md:py-0"
+        className="relative flex w-full items-center bg-[var(--color-heading)] py-20 sm:py-20 md:min-h-[100svh]"
       >
         <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 md:py-[clamp(1.5rem,5svh,3.5rem)] lg:px-12">
           <div className="grid grid-cols-1 gap-y-8 md:grid-cols-12 md:gap-x-10 md:gap-y-[clamp(1.25rem,4svh,2rem)] lg:gap-x-14 xl:gap-x-20">
