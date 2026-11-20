@@ -10,13 +10,13 @@ function ServicePage({ data }) {
 
   return (
     <>
-      <HeroSection dynamicData={data.HeroSection}></HeroSection> //d
-      <Section3 data={data.Section2}></Section3> //d
-      <Section2 data={data.Section3}></Section2> //d
+      <HeroSection dynamicData={data.HeroSection}></HeroSection> 
+      <Section3 data={data.Section2}></Section3> 
+      <Section2 data={data.Section3}></Section2> 
       <WhoWeAre></WhoWeAre>
-      <Section4 data={data.section4}></Section4> //d
+      <Section4 data={data.section4}></Section4> 
       <ContactSection></ContactSection>
-      <Faqs faqs={data.faq.faqs} /> //5
+      <Faqs faqs={data.faq.faqs} />
     </>
   );
 }
