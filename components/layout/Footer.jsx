@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { FiArrowUpRight, FiPhone } from "react-icons/fi";
 import { FaInstagram, FaFacebookF, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
+import Image from "next/image";
 
-const PHONE_LABEL = "+91 98765 43210";
-const PHONE_HREF = "tel:+919876543210";
+const PHONE_LABEL = "+91 63985 55038";
+const PHONE_HREF = "tel:+919398555038";
 const EMAIL = "hello@atelierworkshop.com";
 
 const SERVICES = [
@@ -28,7 +29,7 @@ const SOCIALS = [
   { icon: FaInstagram, label: "Instagram", href: "https://instagram.com" },
   { icon: FaFacebookF, label: "Facebook", href: "https://facebook.com" },
   { icon: FaLinkedinIn, label: "LinkedIn", href: "https://linkedin.com" },
-  { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/919876543210" },
+  { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/9163985 55038" },
 ];
 
 function Footer() {
@@ -41,11 +42,22 @@ function Footer() {
           
           {/* Brand & Direct Actions (Col 1-4) */}
           <div className="lg:col-span-4 flex flex-col justify-between">
-            <div>
-              <Link href="/" className="font-[family-name:var(--font-heading)] text-2xl sm:text-3xl font-medium tracking-tight text-[#F4F0E8]">
-                Atelier<span className="text-[#9B795B]">.</span>
+           <div>
+              <Link
+                href="/"
+                aria-label="Craftify Interiors Home"
+                className="inline-block transition-opacity duration-300 hover:opacity-90"
+              >
+                <Image
+                  src="/logo/craftify-white-logo.png"
+                  alt="Craftify Interiors White Logo"
+                  title="Craftify Interiors"
+                  width={170}
+                  height={48}
+                  className="h-10 w-auto object-contain sm:h-12"
+                />
               </Link>
-              <p className="mt-3 text-sm text-[#D6CCBE]/80 leading-relaxed max-w-sm">
+              <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#D6CCBE]/80">
                 Master furniture repair, restoration, and bespoke custom craftsmanship built to endure across generations.
               </p>
             </div>
@@ -60,7 +72,7 @@ function Footer() {
                 Call ({PHONE_LABEL})
               </a>
               <a
-                href="https://wa.me/919876543210"
+                href="https://wa.me/9163985 55038"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-2.5 text-xs font-medium text-[#F4F0E8] transition-colors duration-300 hover:bg-white/10 hover:border-[#9B795B]"

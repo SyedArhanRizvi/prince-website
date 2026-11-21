@@ -11,9 +11,9 @@ export const metadata = {
 
 /* ---------- Replace with your real details ---------- */
 const BRAND = "Your Brand Name";
-const EMAIL = "hello@yourbrand.com";
-const PHONE_LABEL = "+91 98765 43210";
-const PHONE_HREF = "tel:+919876543210";
+const EMAIL = "craftify.connect@gmail.com";
+const PHONE_LABEL = "+91 63985 55038";
+const PHONE_HREF = "tel:+919398555038";
 const ADDRESS = "Sector 62, Noida, Uttar Pradesh 201301";
 const UPDATED = "22 November 2026";
 

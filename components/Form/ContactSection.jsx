@@ -19,9 +19,9 @@ import { FaWhatsapp } from "react-icons/fa";
 /* ---------- Static data ---------- */
 const EASE = [0.22, 1, 0.36, 1];
 
-const PHONE_LABEL = "+91 98765 43210";
-const PHONE_HREF = "tel:+919876543210";
-const EMAIL = "hello@yourbrand.com";
+const PHONE_LABEL = "+91 63985 55038";
+const PHONE_HREF = "tel:+919398555038";
+const EMAIL = "craftify.connect@gmail.com";
 const ADDRESS = "Sector 62, Noida, Uttar Pradesh 201301";
 const MAP_HREF = "https://maps.google.com/?q=Sector+62+Noida";
 
@@ -34,7 +34,7 @@ const DETAILS = [
 const SOCIALS = [
   { icon: FiInstagram, label: "Instagram", href: "https://instagram.com/yourbrand" },
   { icon: FiFacebook, label: "Facebook", href: "https://facebook.com/yourbrand" },
-  { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/919876543210" },
+  { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/9163985 55038" },
   { icon: FiLinkedin, label: "LinkedIn", href: "https://linkedin.com/company/yourbrand" },
 ];
 
@@ -363,7 +363,7 @@ function ContactSection() {
                           type="tel"
                           inputMode="tel"
                           autoComplete="tel"
-                          placeholder="+91 98765 43210"
+                          placeholder="+91 63985 55038"
                           value={values.phone}
                           onChange={handleChange}
                           disabled={loading}

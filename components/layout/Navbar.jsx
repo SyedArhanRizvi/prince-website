@@ -11,12 +11,16 @@ import {
   FiPhone,
   FiX,
 } from "react-icons/fi";
+import Image from "next/image";
 
 const EASE = [0.22, 1, 0.36, 1];
 
 const BRAND = "Elara";
-const PHONE_LABEL = "+91 98765 43210";
-const PHONE_HREF = "tel:+919876543210";
+const PHONE_LABEL = "+91 63985 55038";
+const PHONE_HREF = "tel:+916398555038";
+
+const LOGO_DARK_SURFACE = "/logo/craftify-white-logo.png";
+const LOGO_LIGHT_SURFACE = "/logo/craftify-logo.png";
 
 /* Scroll behaviour */
 const SHOW_ALWAYS_BELOW = 80; // px from top where the navbar is always visible
@@ -70,6 +74,7 @@ function Navbar() {
   // Transparent only on the home page (over the hero) before scrolling
   const isHome = pathname === "/";
   const solid = scrolled || mobileOpen || !isHome;
+  const activeLogoSrc = solid ? LOGO_LIGHT_SURFACE : LOGO_DARK_SURFACE;
 
   // Never hide while a menu is open
   const hideNav = hidden && !mobileOpen && !dropdownOpen;
@@ -99,7 +104,7 @@ function Navbar() {
       const y = window.scrollY;
       const maxY = document.documentElement.scrollHeight - window.innerHeight;
 
-      setScrolled(y > 20);
+      setScrolled(y > 0);
 
       // Ignore iOS rubber-band overscroll at the top and bottom
       if (y >= 0 && y <= maxY) {
@@ -221,17 +226,31 @@ function Navbar() {
         <Link
           href="/"
           aria-label={`${BRAND} home`}
-          className={`flex items-baseline gap-2 justify-self-start transition-colors duration-300 ${
-            solid ? "text-[var(--color-heading)]" : "text-[var(--color-background)]"
-          }`}
+          className="relative flex h-11 items-center justify-self-start transition-opacity duration-300 hover:opacity-90"
         >
-          <span className="font-[family-name:var(--font-heading)] text-[1.75rem] font-semibold leading-none tracking-tight sm:text-3xl">
-            {BRAND}
-            <span className="text-[var(--color-bronze)]">.</span>
-          </span>
-          <span className="hidden text-[0.65rem] font-medium uppercase tracking-[0.3em] opacity-80 sm:inline">
-            Interiors
-          </span>
+          <Image
+            src={LOGO_DARK_SURFACE}
+            alt={`${BRAND} Interiors White Logo`}
+            title={`${BRAND} Interiors`}
+            width={160}
+            height={44}
+            priority
+            className={`h-9 w-auto object-contain transition-opacity duration-300 sm:h-11 ${
+              solid ? "pointer-events-none opacity-0" : "opacity-100"
+            }`}
+          />
+          <Image
+            src={LOGO_LIGHT_SURFACE}
+            alt={`${BRAND} Interiors Logo`}
+            title={`${BRAND} Interiors`}
+            width={160}
+            height={44}
+            priority
+            aria-hidden={!solid}
+            className={`absolute left-0 top-1/2 h-9 w-auto -translate-y-1/2 object-contain transition-opacity duration-300 sm:h-11 ${
+              solid ? "opacity-100" : "pointer-events-none opacity-0"
+            }`}
+          />
         </Link>
 
         {/* ================= CENTER: Links (Desktop) ================= */}

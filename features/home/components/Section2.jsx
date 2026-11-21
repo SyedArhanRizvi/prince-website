@@ -45,7 +45,7 @@ const TILES = [
   {
     type: "image",
     src: "/home/s2/Luxury Interiors & Craftsmanship Montage.jpg",
-    alt: "Double-height living space with lounge chair",
+    alt: "Double-height living space with lounge chair", 
   },
   {
     type: "stat",

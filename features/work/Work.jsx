@@ -26,10 +26,10 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 const EASE = [0.22, 1, 0.36, 1];
 
 // Replace with your real details
-const PHONE_LABEL = "+91 98765 43210";
-const PHONE_HREF = "tel:+919876543210";
+const PHONE_LABEL = "+91 63985 55038";
+const PHONE_HREF = "tel:+919398555038";
 const WHATSAPP_HREF =
-  "https://wa.me/919876543210?text=Hi%2C%20I%20saw%20your%20work%20and%20would%20like%20to%20enquire.";
+  "https://wa.me/9163985 55038?text=Hi%2C%20I%20saw%20your%20work%20and%20would%20like%20to%20enquire.";
 
 // Hero background (any file from public/photo-gallery)
 const HERO_IMAGE = "/photo-gallery/gallery_image1.jpeg";
@@ -260,7 +260,7 @@ function EnquiryForm() {
                 type="tel"
                 inputMode="tel"
                 autoComplete="tel"
-                placeholder="+91 98765 43210"
+                placeholder="+91 63985 55038"
                 value={values.phone}
                 onChange={handleChange}
                 disabled={loading}

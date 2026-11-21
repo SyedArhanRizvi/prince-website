@@ -13,9 +13,9 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 /* ---------- Static data (outside the component, so nothing is recreated on render) ---------- */
 // Replace with your real details
-const PHONE_HREF = "tel:+919876543210";
+const PHONE_HREF = "tel:+919398555038";
 const WHATSAPP_HREF =
-  "https://wa.me/919876543210?text=Hi%2C%20I%20need%20help%20choosing%20a%20service.";
+  "https://wa.me/9163985 55038?text=Hi%2C%20I%20need%20help%20choosing%20a%20service.";
 
 const pad = (n) => String(n).padStart(2, "0");
 
