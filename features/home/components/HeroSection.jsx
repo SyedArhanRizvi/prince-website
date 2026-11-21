@@ -12,47 +12,56 @@ function HeroSection() {
   const container = {
     hidden: {},
     show: {
-      transition: { staggerChildren: 0.15, delayChildren: 0.2 },
+      transition: { staggerChildren: 0.14, delayChildren: 0.15 },
     },
   };
 
   const fadeUp = {
-    hidden: { opacity: 0, y: reduceMotion ? 0 : 28 },
+    hidden: { opacity: 0, y: reduceMotion ? 0 : 24 },
     show: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.9, ease: EASE },
+      transition: { duration: 0.85, ease: EASE },
     },
   };
 
   return (
-    <section className="relative isolate flex min-h-screen w-full items-center justify-center overflow-hidden bg-[var(--color-heading)] pt-28 pb-16 sm:pt-32 lg:pt-36">
+    <section className="relative isolate flex min-h-[100svh] w-full items-center justify-center overflow-hidden bg-[var(--color-heading)] px-4 pt-24 pb-14 sm:px-6 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-20">
       {/* Background image with slow zoom-in */}
       <motion.div
-        initial={{ scale: reduceMotion ? 1 : 1.12 }}
+        initial={{ scale: reduceMotion ? 1 : 1.1 }}
         animate={{ scale: 1 }}
-        transition={{ duration: 2.4, ease: EASE }}
+        transition={{ duration: 2.2, ease: EASE }}
         className="absolute inset-0 -z-20"
       >
         <Image
-          src="/home/s1/hero.jpg"
+          src="/home/s1/hero-banner.jpg"
           alt="Elegant modern living room with warm neutral tones"
           fill
           priority
           quality={85}
           sizes="100vw"
-          className="object-cover object-center"
+          className="object-cover object-center hidden md:block"
+        />
+    <Image
+          src="/home/s1/hero-mobile-banner.jpg"
+          alt="Elegant modern living room with warm neutral tones"
+          fill
+          priority
+          quality={85}
+          sizes="100vw"
+          className="object-cover object-center block md:hidden"
         />
       </motion.div>
 
-      {/* Overlays for text readability */}
+      {/* Overlays for text contrast and readability */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[var(--color-heading)]/45"
+        className="absolute inset-0 -z-10 bg-[var(--color-heading)]/70"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-b from-[var(--color-heading)]/70 via-transparent to-[var(--color-heading)]/40"
+        className="absolute inset-0 -z-10 bg-gradient-to-b from-[var(--color-heading)]/75 via-[var(--color-heading)]/30 to-[var(--color-heading)]/60"
       />
 
       {/* Content */}
@@ -60,39 +69,40 @@ function HeroSection() {
         variants={container}
         initial="hidden"
         animate="show"
-        className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-5 text-center sm:px-8 lg:px-12"
+        className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center text-center"
       >
         <motion.span
           variants={fadeUp}
-          className="mb-5 text-xs font-medium uppercase tracking-[0.3em] text-[var(--color-surface)] sm:text-sm"
+          className="mb-4 text-[11px] font-medium uppercase tracking-[0.22em] text-[var(--color-surface)] sm:mb-5 sm:text-xs sm:tracking-[0.28em]"
         >
-          Interior Design Studio
+          Custom Crafting &amp; Doorstep Repair · Delhi NCR
         </motion.span>
 
         <motion.h1
           variants={fadeUp}
-          className="text-[2.5rem] leading-[1.05] tracking-tight !text-[var(--color-background)] sm:text-6xl md:text-7xl lg:text-[5.5rem]"
+          className="max-w-4xl text-3xl font-semibold leading-[1.12] tracking-tight !text-[var(--color-background)] sm:text-5xl sm:leading-[1.08] md:text-[3.4rem] lg:text-6xl xl:text-[4.25rem]"
         >
-          Spaces designed to{" "}
-          <span className="italic text-[var(--color-surface)]">feel</span> like
-          home
+          Showroom-new comfort for{" "}
+          <span className="italic font-normal text-[var(--color-surface)]">
+            sofas, recliners, beds &amp; chairs
+          </span>
         </motion.h1>
 
         <motion.p
           variants={fadeUp}
-          className="mt-6 max-w-xl text-base leading-relaxed text-[var(--color-border)] sm:max-w-2xl sm:text-lg"
+          className="mt-5 max-w-md text-sm leading-relaxed text-[var(--color-border)] sm:mt-6 sm:max-w-xl sm:text-base md:max-w-2xl md:text-lg"
         >
-          We craft timeless, thoughtfully designed interiors that balance
-          elegance, comfort and function, tailored to the way you live.
+          Bespoke furniture building and on-site upholstery restoration across
+          Delhi NCR tailored to your space for lasting comfort.
         </motion.p>
 
-        <motion.div variants={fadeUp} className="mt-9">
+        <motion.div variants={fadeUp} className="mt-7 sm:mt-9">
           <Link href="/contact-us" className="inline-block">
             <motion.span
-              whileHover={reduceMotion ? undefined : { scale: 1.04 }}
+              whileHover={reduceMotion ? undefined : { scale: 1.03 }}
               whileTap={reduceMotion ? undefined : { scale: 0.97 }}
-              transition={{ type: "spring", stiffness: 300, damping: 20 }}
-              className="group inline-flex items-center gap-3 rounded-full bg-[var(--color-background)] px-8 py-4 text-sm font-medium tracking-wide text-[var(--color-heading)] transition-colors duration-300 hover:bg-[var(--color-button-hover)] hover:text-[var(--color-button-text)] sm:text-base"
+              transition={{ type: "spring", stiffness: 320, damping: 22 }}
+              className="group inline-flex items-center gap-2.5 rounded-full bg-[var(--color-background)] px-6 py-3.5 text-xs font-medium tracking-wide text-[var(--color-heading)] transition-colors duration-300 hover:bg-[var(--color-button-hover)] hover:text-[var(--color-button-text)] sm:gap-3 sm:px-8 sm:py-4 sm:text-sm md:text-base"
             >
               Book a Consultation
               <svg

@@ -13,7 +13,7 @@ const CITIES = ["Noida", "Ghaziabad", "Greater Noida", "Delhi", "Gurugram"];
 const TILES = [
   {
     type: "image",
-    src: "/home/s2/dummy1.jpg",
+    src: "/home/s2/Craftsman Upholstering a Cream Sofa.jpg",
     alt: "Warm minimal living room with a low bench and plant",
   },
   {
@@ -25,7 +25,7 @@ const TILES = [
   },
   {
     type: "image",
-    src: "/home/s2/dummy2.jpg",
+    src: "/home/s2/Warm Living Room Fabric Consultation.jpg",
     alt: "Open kitchen and lounge with warm ambient lighting",
   },
   {
@@ -44,7 +44,7 @@ const TILES = [
   },
   {
     type: "image",
-    src: "/home/s2/dummy3.jpg",
+    src: "/home/s2/Luxury Interiors & Craftsmanship Montage.jpg",
     alt: "Double-height living space with lounge chair",
   },
   {
@@ -56,7 +56,7 @@ const TILES = [
   },
   {
     type: "image",
-    src: "/home/s2/dummy4.jpg",
+    src: "/home/s2/Smart City Living_ Connected Landmarks and Modern Comfort.jpg",
     alt: "Living room with large windows and mountain view",
   },
 ];

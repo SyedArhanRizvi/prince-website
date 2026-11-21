@@ -31,7 +31,7 @@ export const servicePageData: ServicePageData[] = [
         "Custom Sofa Manufacturer in Delhi NCR – Get Your New Sofa Designed Your Way",
       description:
         "Get premium-quality custom sofas in Delhi NCR, designed to match your home's style, comfort, and space requirements. Whether you need a modern sofa set, L-shaped sofa, 3-seater sofa, or a completely customized design, we create sofas using quality materials, durable frames, and comfortable cushioning. Choose your preferred fabric, colour, size, and design to get a sofa that perfectly complements your living room.",
-      backgroundImage: "/services/new-sofa/hero.jpg",
+      backgroundImage: "/services/new-sofa/hero-banner.jpg",
       backgroundAlt:
         "Custom-made modern sofa in a stylish Delhi NCR living room",
     },
@@ -270,7 +270,7 @@ export const servicePageData: ServicePageData[] = [
         "Custom Bed Manufacturer in Delhi NCR – Get a Bed Designed for Your Bedroom",
       description:
         "ELAAINTERIORS specialises in the new manufacturing of beds. We tailor beds to fit your bedroom in terms of size, type and storage facility. This includes wooden beds, queen and king size beds and even beds which include a stylish headboard and storage facilities. We can advise you on these so that you can then select the ideal bed to enhance and suit your bedroom environment.",
-      backgroundImage: "/services/new-bed/hero.jpg",
+      backgroundImage: "/services/new-bed/hero-banner.jpg",
       backgroundAlt:
         "Custom-made wooden bed with upholstered headboard in a modern Delhi NCR bedroom",
     },
@@ -503,7 +503,7 @@ export const servicePageData: ServicePageData[] = [
         "High Back Chair Manufacturer in Delhi NCR – Designed for Comfort & Style",
       description:
         "Give your living space a more elegant and comfortable look with beautifully crafted high back chairs in Delhi NCR. At ElaaInteriors, we offer new high back chair manufacturing with different designs, wooden frames, upholstery and cushioning options. Whether you prefer a classic wingback chair, a modern upholstered armchair, a stylish wooden high back chair or a statement accent chair, we help you explore designs that complement your interiors. Choose your preferred fabric, colour and finish to create a chair that suits your space and personal style.",
-      backgroundImage: "/services/new-highback-chair/hero.jpg",
+      backgroundImage: "/services/new-highback-chair/hero-banner.jpg",
       backgroundAlt:
         "Custom-crafted high back armchair in a stylish Delhi NCR living room",
     },
@@ -720,7 +720,7 @@ export const servicePageData: ServicePageData[] = [
         "Recliner Chair Manufacturer in Delhi NCR – Comfort Designed Around You",
       description:
         "ElaaInteriors is among the leading manufacturers of custom recliner chairs to make your home cozier. We design, upholster, and cushion new recliners tailored to your comfort and space. Whether you are looking for a manual or motorised recliner, or a single-seater lounge recliner, you can customise the styling, materials, and reclining features with our team to create the perfect recliner for everyday rest.",
-      backgroundImage: "/services/new-recliner/hero.jpg",
+      backgroundImage: "/services/new-recliner/hero-banner.jpg",
       backgroundAlt:
         "Custom-made upholstered recliner chair in a cozy Delhi NCR living room",
     },
@@ -928,7 +928,7 @@ export const servicePageData: ServicePageData[] = [
         "Custom Dining Chair Manufacturer in Delhi NCR – Made to Suit Your Dining Space",
       description:
         "Looking for dining chairs that complement your table and the way your home is designed? ElaaInteriors offers new dining chair manufacturing in Delhi NCR, with options for different frame styles, seating designs, cushioning and finishes. Whether you prefer classic wooden chairs, comfortable upholstered seating, cane-back designs or modern dining armchairs, you can discuss your preferred look and material choices with our team. We focus on creating seating that feels comfortable around the dining table and looks right in your home.",
-      backgroundImage: "/services/new-dining-chair/hero.jpg",
+      backgroundImage: "/services/new-dining-chair/hero-banner.jpg",
       backgroundAlt:
         "Custom-crafted dining chairs around a modern wooden dining table in Delhi NCR",
     },
@@ -1147,7 +1147,7 @@ export const servicePageData: ServicePageData[] = [
         "Sofa Repair in Delhi NCR – Restore Comfort and Give Your Old Sofa a Fresh Look",
       description:
         "Has your sofa started losing its comfort, developed torn upholstery or begun showing signs of wear? ElaaInteriors provides sofa repair services in Delhi NCR to help bring tired, damaged furniture back into use. From sagging cushions and worn-out foam to fabric replacement, upholstery work and wooden frame repairs, we look at what your sofa actually needs before recommending the work. Whether it is a family sofa you have used for years or a favourite piece that still suits your home, our aim is to restore its comfort, appearance and everyday usefulness.",
-      backgroundImage: "/services/sofa-repair/hero.jpg",
+      backgroundImage: "/services/sofa-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored comfortable sofa with fresh upholstery in a Delhi NCR living room",
     },
@@ -1372,7 +1372,7 @@ export const servicePageData: ServicePageData[] = [
         "Sofa Cum Bed Repair in Delhi NCR – Get Your Sofa Bed Working Smoothly Again",
       description:
         "Is your sofa cum bed becoming difficult to open, refusing to fold properly or losing its comfort when used as a bed? ElaaInteriors provides sofa cum bed repair services across Delhi NCR, helping restore the functionality and comfort of your existing furniture. From damaged folding mechanisms and loose hinges to worn-out foam, mattress support and upholstery problems, we look at the issue before recommending the repair. Whether you use your sofa bed every day or bring it out whenever guests visit, our aim is to make it easier to use and more comfortable for both sitting and sleeping. We cater to furniture repair requirements across Delhi, Noida, Gurugram and Ghaziabad.",
-      backgroundImage: "/services/sofa-cum-bed-repair/hero.jpg",
+      backgroundImage: "/services/sofa-cum-bed-repair/hero-banner.jpg",
       backgroundAlt:
         "Smoothly restored sofa cum bed in a modern Delhi NCR living room",
     },
@@ -1594,7 +1594,7 @@ export const servicePageData: ServicePageData[] = [
         "Bed Repair in Delhi NCR – Restore Stability, Support and Comfort to Your Bed",
       description:
         "Is your bed making noise, wobbling when you move or showing signs of damage around its frame? ElaaInteriors provides bed repair services in Delhi NCR to help restore the strength, stability and appearance of your existing furniture. From broken wooden frames and loose joints to damaged hydraulic storage systems, sagging bed bases and worn-out headboards, we look at the actual condition of your bed before recommending the repair. Whether you have a single bed, double bed, king-size bed or a storage bed, we focus on practical repair solutions that help make your bedroom furniture comfortable and dependable again. We cater to repair requirements across Delhi, Noida, Gurugram and Ghaziabad.",
-      backgroundImage: "/services/bed-repair/hero.jpg",
+      backgroundImage: "/services/bed-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored sturdy wooden bed with reinforced frame in a Delhi NCR bedroom",
     },
@@ -1824,7 +1824,7 @@ export const servicePageData: ServicePageData[] = [
         "High Back Chair Repair in Delhi NCR – Restore Comfort, Support and a Fresh Look",
       description:
         "Has your high back chair become uncomfortable, lost its cushioning or started showing signs of wear? ElaaInteriors provides high back chair repair services in Delhi NCR, helping restore chairs that deserve more use rather than unnecessary replacement. From flattened seat and backrest foam to torn upholstery, loose armrests and damaged wooden frames, we look at the condition of your chair before recommending the repair. Whether it is a high-back upholstered chair for your living space or an executive-style chair used every day, we focus on bringing back its comfort, appearance and proper support. Our services cater to customers across Delhi, Noida, Gurugram and Ghaziabad.",
-      backgroundImage: "/services/highback-chair-repair/hero.jpg",
+      backgroundImage: "/services/highback-chair-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored upholstered high back chair in a modern Delhi NCR living space",
     },
@@ -2093,7 +2093,7 @@ export const servicePageData: ServicePageData[] = [
         "Dining Chair Repair in Delhi NCR – Restore Comfort, Strength and a Better Finish",
       description:
         "Are your dining chairs becoming wobbly, showing signs of damaged upholstery or losing their original comfort? ElaaInteriors provides dining chair repair services in Delhi NCR, helping restore the furniture you use every day. From loose wooden legs and damaged joints to worn-out seat foam, torn fabric, broken backrests and surface scratches, we address different repair requirements according to the condition of your chairs. Whether you need attention for one damaged chair or want to refresh an entire dining set, we focus on practical repairs that bring back stability, comfortable seating and a neat appearance. Our services cater to customers across Delhi, Noida, Gurugram and Ghaziabad.",
-      backgroundImage: "/services/dining-chair-repair/hero.jpg",
+      backgroundImage: "/services/dining-chair-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored wooden and upholstered dining chairs around a dining table in Delhi NCR",
     },
@@ -2372,7 +2372,7 @@ export const servicePageData: ServicePageData[] = [
         "Recliner Repair in Delhi NCR – Get Your Recliner Moving and Feeling Right Again",
       description:
         "Is your recliner stuck in one position, struggling to extend its footrest or no longer providing the comfort you expect? ElaaInteriors offers recliner repair services in Delhi NCR for furniture that needs attention to its mechanism, cushioning or upholstery. We work with different repair requirements, from damaged reclining handles and loose mechanism connections to worn-out foam, torn fabric and damaged seating components. Whether you have a manual recliner, an electric recliner or a recliner sofa, we first understand what is causing the problem before discussing suitable repair options. Our service coverage includes customers in Delhi, Noida, Gurugram and Ghaziabad.",
-      backgroundImage: "/services/recliner-repair/hero.jpg",
+      backgroundImage: "/services/recliner-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored comfortable recliner chair with smoothly operating footrest in Delhi NCR",
     },

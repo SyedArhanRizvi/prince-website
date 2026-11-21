@@ -11,8 +11,9 @@ function HomePage() {
   return (
     <>
       <HeroSection />
+        <Section2 />
       <Section3 />
-      <Section2 />
+    
       <Section4 />
       <ContactSection></ContactSection>
       <Section5></Section5>
