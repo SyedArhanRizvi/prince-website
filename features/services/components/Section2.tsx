@@ -116,7 +116,7 @@ function Section2({ data }: Section2Props) {
             {/* Image */}
             {data?.imageSrc && (
               <div className="min-w-0 lg:col-span-6">
-                <SectionImage src={data.imageSrc} alt={imageAlt} />
+                <SectionImage src={'/services/Comfortify Upholstery Craftsmanship.png'} alt={imageAlt} />
               </div>
             )}
 

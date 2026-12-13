@@ -38,72 +38,73 @@ export const servicePageData: ServicePageData[] = [
     Section2: {
       eyebrow: "SOFAS by ElaaInteriors",
       h2_title: "Modern and sophisticated sofas in Delhi NCR",
-      para: "ElaaInteriors provides a wide variety of modern and quality sofas available in Delhi NCR. Our range includes L-shape sofas, large sectionals along with 2 and 3 seater sofas. You can select from various fabric and colour options and modern designs to ensure that you are able to find the ideal sofa to suit your home. Additionally, you will also be able to choose from a variety of seat cushion styles for optimum levels of comfort.",
-      cards: [
-        {
-          id: 1,
-          title: "Chesterfield Sofa Designs",
-          para: "Explore timeless Chesterfield sofa designs featuring deep button tufting, elegant rolled arms, and premium upholstery. These sofas bring classic sophistication and comfortable seating to modern and traditional homes across Delhi NCR.",
-          imageSrc: "/services/new-sofa/chesterfield-sofa.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 2,
-          title: "Premium Leather Sofas",
-          para: "Enhance your living room with premium leather sofas that combine refined aesthetics with everyday comfort. Choose from different colours, finishes, and seating arrangements to complement your home interiors.",
-          imageSrc: "/services/new-sofa/leather-sofa.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 3,
-          title: "Outdoor Sofas for Gardens & Patios",
-          para: "Create a relaxing outdoor space with stylish outdoor sofas designed for balconies, terraces, gardens, and patios. Explore comfortable seating options that complement your outdoor surroundings while offering practical functionality.",
-          imageSrc: "/services/new-sofa/outdoor-sofa.jpg",
-          tag: "Outdoor",
-        },
-        {
-          id: 4,
-          title: "Comfortable Recliner Sofas",
-          para: "Experience superior relaxation with comfortable recliner sofas designed for everyday lounging. Featuring adjustable reclining positions, supportive cushioning, and attractive upholstery, these sofas make a perfect addition to modern living spaces.",
-          imageSrc: "/services/new-sofa/recliner-sofa.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 5,
-          title: "Modern Sofa Sets for Living Rooms",
-          para: "Discover elegant sofa sets featuring coordinated seating arrangements, including 2-seater and 3-seater sofas. ElaaInteriors offers a variety of modern sofa styles to create a welcoming and well-designed living room.",
-          imageSrc: "/services/new-sofa/modern-sofa-set.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 6,
-          title: "L-Shaped Sofas & Sectional Couches",
-          para: "Make the most of your living space with stylish L-shaped sofas and sectional couches. Designed to provide generous seating, these sofas are ideal for spacious living rooms, family areas, and contemporary apartments.",
-          imageSrc: "/services/new-sofa/l-shape-sofa.jpg",
-          tag: "Sectional",
-        },
-        {
-          id: 7,
-          title: "Stylish 2-Seater & 3-Seater Sofas",
-          para: "Find comfortable 2-seater and 3-seater sofas suited to different room sizes and seating requirements. From compact apartment furniture to spacious family seating, explore attractive designs with comfortable cushioning and quality upholstery.",
-          imageSrc: "/services/new-sofa/two-three-seater-sofa.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 8,
-          title: "Space-Saving Sofa Beds & Sofa-Cum-Beds",
-          para: "Maximise your available space with versatile sofa beds that transform into comfortable sleeping arrangements whenever needed. Ideal for guest rooms and compact apartments, these designs combine practical functionality with modern styling.",
-          imageSrc: "/services/new-sofa/sofa-cum-bed.jpg",
-          tag: "Multi-Use",
-        },
-        {
-          id: 9,
-          title: "Modern Straight-Line & Carved Wooden Sofas",
-          para: "Explore modern straight-line sofas featuring clean silhouettes alongside beautifully carved wooden sofas showcasing detailed craftsmanship. Complete your living room arrangement with a coordinating sofa table for a sophisticated interior.",
-          imageSrc: "/services/new-sofa/wooden-carved-sofa.jpg",
-          tag: "Artisan Wood",
-        },
-      ],
+      para: "Comfortify provides a wide variety of modern and quality sofas available in Delhi NCR. Our range includes L-shape sofas, large sectionals along with 2 and 3 seater sofas. You can select from various fabric and colour options and modern designs to ensure that you are able to find the ideal sofa to suit your home. Additionally, you will also be able to choose from a variety of seat cushion styles for optimum levels of comfort.",
+    
+cards: [
+  {
+    id: 1,
+    title: "Chesterfield Sofa Designs",
+    para: "Explore timeless Chesterfield sofa designs featuring deep button tufting, elegant rolled arms, and premium upholstery. These sofas bring classic sophistication and comfortable seating to modern and traditional homes across Delhi NCR.",
+    imageSrc: "/services/sofa/new/chester-filed-sofa.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 2,
+    title: "Premium Leather Sofas",
+    para: "Enhance your living room with premium leather sofas that combine refined aesthetics with everyday comfort. Choose from different colours, finishes, and seating arrangements to complement your home interiors.",
+    imageSrc: "/services/sofa/new/leather-sofa.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 3,
+    title: "Outdoor Sofas for Gardens & Patios",
+    para: "Create a relaxing outdoor space with stylish outdoor sofas designed for balconies, terraces, gardens, and patios. Explore comfortable seating options that complement your outdoor surroundings while offering practical functionality.",
+    imageSrc: "/services/sofa/new/outdoor-sofa.jpg",
+    tag: "Outdoor",
+  },
+  {
+    id: 4,
+    title: "Comfortable Recliner Sofas",
+    para: "Experience superior relaxation with comfortable recliner sofas designed for everyday lounging. Featuring adjustable reclining positions, supportive cushioning, and attractive upholstery, these sofas make a perfect addition to modern living spaces.",
+    imageSrc: "/services/sofa/new/recliner-sofa.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 5,
+    title: "Modern Sofa Sets for Living Rooms",
+    para: "Discover elegant sofa sets featuring coordinated seating arrangements, including 2-seater and 3-seater sofas. Comfortify offers a variety of modern sofa styles to create a welcoming and well-designed living room.",
+    imageSrc: "/services/sofa/new/modren-sofa.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 6,
+    title: "L-Shaped Sofas & Sectional Couches",
+    para: "Make the most of your living space with stylish L-shaped sofas and sectional couches. Designed to provide generous seating, these sofas are ideal for spacious living rooms, family areas, and contemporary apartments.",
+    imageSrc: "/services/sofa/new/l-shape-sofa.jpg",
+    tag: "Sectional",
+  },
+  {
+    id: 7,
+    title: "Stylish 2-Seater & 3-Seater Sofas",
+    para: "Find comfortable 2-seater and 3-seater sofas suited to different room sizes and seating requirements. From compact apartment furniture to spacious family seating, explore attractive designs with comfortable cushioning and quality upholstery.",
+    imageSrc: "/services/sofa/new/two-three-seater.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 8,
+    title: "Space-Saving Sofa Beds & Sofa-Cum-Beds",
+    para: "Maximise your available space with versatile sofa beds that transform into comfortable sleeping arrangements whenever needed. Ideal for guest rooms and compact apartments, these designs combine practical functionality with modern styling.",
+    imageSrc: "/services/sofa/new/cumbed.jpg",
+    tag: "Multi-Use",
+  },
+  {
+    id: 9,
+    title: "Modern Straight-Line & Carved Wooden Sofas",
+    para: "Explore modern straight-line sofas featuring clean silhouettes alongside beautifully carved wooden sofas showcasing detailed craftsmanship. Complete your living room arrangement with a coordinating sofa table for a sophisticated interior.",
+    imageSrc: "/services/sofa/new/straight-line.jpg",
+    tag: "Artisan Wood",
+  },
+],
     },
     Section3: {
       eyebrow: "Why choose us?",
@@ -171,13 +172,13 @@ export const servicePageData: ServicePageData[] = [
           id: 1,
           question: "Where can I get custom sofas manufactured?",
           answer:
-            "We at ElaaInteriors manufacture new sofas in Delhi NCR. We are able to tailor-make a sofa to cater for your desired style, size, colour and comfort. We can produce a whole new sofa set, L section sofa, sectionals and 3 seater sofas. We utilise high quality materials and take care in our production methods.",
+            "We at Comfortify manufacture new sofas in Delhi NCR. We are able to tailor-make a sofa to cater for your desired style, size, colour and comfort. We can produce a whole new sofa set, L section sofa, sectionals and 3 seater sofas. We utilise high quality materials and take care in our production methods.",
         },
         {
           id: 2,
           question: "How much does it cost to manufacture a custom sofa?",
           answer:
-            "Prices for newly-manufactured sofas can vary in Delhi NCR depending on the sofa size, style, type of wood, foam and fabric and finishing. Prices will vary for 2, 3 and L-section sofas. Please speak to our team at ElaaInteriors who will advise you on appropriate materials and then provide a bespoke quote.",
+            "Prices for newly-manufactured sofas can vary in Delhi NCR depending on the sofa size, style, type of wood, foam and fabric and finishing. Prices will vary for 2, 3 and L-section sofas. Please speak to our team at Comfortify who will advise you on appropriate materials and then provide a bespoke quote.",
         },
         {
           id: 3,
@@ -188,7 +189,7 @@ export const servicePageData: ServicePageData[] = [
         },
         {
           id: 4,
-          question: "Does ElaaInteriors manufacture new sofas on-site?",
+          question: "Does Comfortify manufacture new sofas on-site?",
           answer:
             "Yes. We can manufacture new sofas either on-site or within our workshop. Which method is most appropriate can be discussed with our team and then production will proceed accordingly.",
         },
@@ -209,7 +210,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 7,
           question:
-            "Can ElaaInteriors manufacture L-section and sectionals for my modern living room?",
+            "Can Comfortify manufacture L-section and sectionals for my modern living room?",
           answer:
             "Yes. L-Section and sectionals can be an ideal choice for a modern living room where large and comfortable seating is needed. Our team can analyse and establish the appropriate sofa size, seating pattern, fabric and foam for a sofa which is in keeping with your living room and style.",
         },
@@ -229,21 +230,21 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 10,
           question:
-            "Does ElaaInteriors manufacture new sofas in Noida, Greater Noida and Ghaziabad?",
+            "Does Comfortify manufacture new sofas in Noida, Greater Noida and Ghaziabad?",
           answer:
             "Our clients in Noida, Greater Noida and Ghaziabad can all benefit from our new sofa manufacturing expertise. Having established your desired sofa style, material and manufacture needs, our team can advise you which on-site and/or workshop-based production option is available for your area.",
         },
         {
           id: 11,
           question:
-            "Does ElaaInteriors manufacture new sofas in Delhi and Gurugram?",
+            "Does Comfortify manufacture new sofas in Delhi and Gurugram?",
           answer:
             "Yes. In addition to providing new sofa manufacture throughout Delhi NCR, we also service clients from Delhi and Gurugram. Whether you wish to manufacture a contemporary new sofa set, luxury leather sofa, L-section or tailor-made new sofa, our team can advise you.",
         },
         {
           id: 12,
           question:
-            "Does ElaaInteriors offer a warranty for new manufactured sofas?",
+            "Does Comfortify offer a warranty for new manufactured sofas?",
           answer:
             "Yes. Our 5 year warranty for newly manufactured sofas includes the wood, fabric, foam and labour. This is detailed within our warranty policy and again demonstrates our commitment to quality materials and expert production methods. Prior to placing an order, clients are advised to examine the relevant warranty details and scope.",
         },
@@ -256,9 +257,9 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 14,
           question:
-            "Why should I use ElaaInteriors for new sofa manufacture?",
+            "Why should I use Comfortify for new sofa manufacture?",
           answer:
-            "With over 15 years’ experience in furniture making and repair, together with interior expertise, we at ElaaInteriors can both manufacture new sofas on-site and within our workshop. We can also advise you on fabric, foam and upholstery materials. Furthermore, we pay great attention to the quality of our production methods. Our objective is to manufacture high quality, comfortable new sofas which are in line with your home, style and needs.",
+            "With over 15 years’ experience in furniture making and repair, together with interior expertise, we at Comfortify can both manufacture new sofas on-site and within our workshop. We can also advise you on fabric, foam and upholstery materials. Furthermore, we pay great attention to the quality of our production methods. Our objective is to manufacture high quality, comfortable new sofas which are in line with your home, style and needs.",
         },
       ],
     },
@@ -269,7 +270,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "Custom Bed Manufacturer in Delhi NCR – Get a Bed Designed for Your Bedroom",
       description:
-        "ELAAINTERIORS specialises in the new manufacturing of beds. We tailor beds to fit your bedroom in terms of size, type and storage facility. This includes wooden beds, queen and king size beds and even beds which include a stylish headboard and storage facilities. We can advise you on these so that you can then select the ideal bed to enhance and suit your bedroom environment.",
+        "Comfortify specialises in the new manufacturing of beds. We tailor beds to fit your bedroom in terms of size, type and storage facility. This includes wooden beds, queen and king size beds and even beds which include a stylish headboard and storage facilities. We can advise you on these so that you can then select the ideal bed to enhance and suit your bedroom environment.",
       backgroundImage: "/services/new-bed/hero-banner.jpg",
       backgroundAlt:
         "Custom-made wooden bed with upholstered headboard in a modern Delhi NCR bedroom",
@@ -277,76 +278,76 @@ export const servicePageData: ServicePageData[] = [
     Section2: {
       eyebrow: "BEDS BY ELAAINTERIORS",
       h2_title: "Stylish and Functional Bed Manufacturing for Modern Bedrooms",
-      para: "As well as aesthetically enhancing a bedroom, it is also important that your bed is functional and fits well within the room. ElaaInteriors specialises in the new manufacturing of beds. We can produce beds of various sizes, in wood and including storage and/or design headboards. Talk to our team at ElaaInteriors to advise on the best bed for you, including size, frame type and colour/finish.",
+      para: "As well as aesthetically enhancing a bedroom, it is also important that your bed is functional and fits well within the room. Comfortify specialises in the new manufacturing of beds. We can produce beds of various sizes, in wood and including storage and/or design headboards. Talk to our team at Comfortify to advise on the best bed for you, including size, frame type and colour/finish.",
       cards: [
-        {
-          id: 1,
-          title: "King Size Wood Bed",
-          para: "Create a large and cosy bedroom environment using a beautifully designed king sized wooden bed. As well as being large, these beds can be personalised with your favourite headboard design and finish and can also include storage facilities. Functionality and visual impact can successfully be combined with this bed type.",
-          imageSrc: "/services/new-bed/king-size-wood-bed.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 2,
-          title: "Queen Size Bed",
-          para: "Utilise and enhance your bedroom by furnishing it with a contemporary queen sized bed. Queen beds are often used in both master bedrooms and guest bedrooms and can effectively be both functional and visually pleasing. There are numerous wood, headboard and finish options that can be explored and matched to your bedroom.",
-          imageSrc: "/services/new-bed/queen-size-bed.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 3,
-          title: "Double Bed",
-          para: "Double beds can be manufactured to be both functional and visually appealing. ElaaInteriors can advise you on the most suitable design and frame type. You can opt for either a basic wooden double bed or a more ornate version. Double beds are appropriate for those wanting to equally emphasise function and visual appeal within their bedroom.",
-          imageSrc: "/services/new-bed/double-bed.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 4,
-          title: "Hydraulic Storage Bed",
-          para: "Optimise the space within your bedroom with a hydraulic storage bed. This enables you to lift the section of the bed which holds the mattress, to then gain access to the bed storage area. Extra bedding and other household items can thus be stored. Our team can advise on the best headboard and storage design and facilities for your bedroom.",
-          imageSrc: "/services/new-bed/hydraulic-storage-bed.jpg",
-          tag: "Storage",
-        },
-        {
-          id: 5,
-          title: "Wooden Box Bed",
-          para: "A wooden box bed is a good way of storing bedroom items including seasonal bedding. As it contains the storage space within the bed itself, further storage furniture is not necessary. Talk to our team at ElaaInteriors about the most suitable bed size and design and finish to match your bedroom.",
-          imageSrc: "/services/new-bed/wooden-box-bed.jpg",
-          tag: "Storage",
-        },
-        {
-          id: 6,
-          title: "Drawer Storage Bed",
-          para: "A bed with integrated drawers is a convenient method of storage. Our team can advise you on the best drawer design for your bedroom. Discussions can also be had regarding the bed size and design. This is dependent upon the design and bedroom environment.",
-          imageSrc: "/services/new-bed/drawer-storage-bed.jpg",
-          tag: "Storage",
-        },
-        {
-          id: 7,
-          title: "Upholstered and Designer Headboard Bed",
-          para: "Enhance the softness and sophistication of your bedroom with an upholstered bed and designer headboard. There is a wide variety of headboard designs, fabrics and colours. Select a design which can be paired with your bedroom environment, whether you favour a minimalistic or more elaborately padded style.",
-          imageSrc: "/services/new-bed/upholstered-headboard-bed.jpg",
-          tag: "Designer",
-        },
-        {
-          id: 8,
-          title: "Contemporary Wooden Bed",
-          para: "Furnish your bedroom in a modern manner using contemporary wooden beds. These can range from minimalist and straight-edged beds to more intricately designed variations. Following discussion regarding the desired bed size and finish, our team can advise on the most appropriate design for your bedroom environment. These can suit modern apartments, as well as families and well thought out bedrooms.",
-          imageSrc: "/services/new-bed/contemporary-wooden-bed.jpg",
-          tag: "Modern",
-        },
-        {
-          id: 9,
-          title: "Traditional and Ornate Wooden Bed",
-          para: "Introduce traditional artisanship into your bedroom by selecting a traditional wooden bed with ornate elements. This bed type is appropriate for homeowners who wish to add a more classic and unique feel to their furniture. Our team can advise on the best design and finish for your bedroom furnishings and environment.",
-          imageSrc: "/services/new-bed/traditional-wooden-bed.jpg",
-          tag: "Artisan Wood",
-        },
-      ],
+  {
+    id: 1,
+    title: "King Size Wood Bed",
+    para: "Create a large and cosy bedroom environment using a beautifully designed king sized wooden bed. As well as being large, these beds can be personalised with your favourite headboard design and finish and can also include storage facilities. Functionality and visual impact can successfully be combined with this bed type.",
+    imageSrc: "/services/bed/new/king-size-wooden-bed.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 2,
+    title: "Queen Size Bed",
+    para: "Utilise and enhance your bedroom by furnishing it with a contemporary queen sized bed. Queen beds are often used in both master bedrooms and guest bedrooms and can effectively be both functional and visually pleasing. There are numerous wood, headboard and finish options that can be explored and matched to your bedroom.",
+    imageSrc: "/services/bed/new/queen-size-bed.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 3,
+    title: "Double Bed",
+    para: "Double beds can be manufactured to be both functional and visually appealing. Comfortify can advise you on the most suitable design and frame type. You can opt for either a basic wooden double bed or a more ornate version. Double beds are appropriate for those wanting to equally emphasise function and visual appeal within their bedroom.",
+    imageSrc: "/services/bed/new/double-bed.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 4,
+    title: "Hydraulic Storage Bed",
+    para: "Optimise the space within your bedroom with a hydraulic storage bed. This enables you to lift the section of the bed which holds the mattress, to then gain access to the bed storage area. Extra bedding and other household items can thus be stored. Our team can advise on the best headboard and storage design and facilities for your bedroom.",
+    imageSrc: "/services/bed/new/hydrolic-bed.jpg",
+    tag: "Storage",
+  },
+  {
+    id: 5,
+    title: "Wooden Box Bed",
+    para: "A wooden box bed is a good way of storing bedroom items including seasonal bedding. As it contains the storage space within the bed itself, further storage furniture is not necessary. Talk to our team at Comfortify about the most suitable bed size and design and finish to match your bedroom.",
+    imageSrc: "/services/bed/new/wooden-box-bed.jpg",
+    tag: "Storage",
+  },
+  {
+    id: 6,
+    title: "Drawer Storage Bed",
+    para: "A bed with integrated drawers is a convenient method of storage. Our team can advise you on the best drawer design for your bedroom. Discussions can also be had regarding the bed size and design. This is dependent upon the design and bedroom environment.",
+    imageSrc: "/services/bed/new/drawer-bed.jpg",
+    tag: "Storage",
+  },
+  {
+    id: 7,
+    title: "Upholstered and Designer Headboard Bed",
+    para: "Enhance the softness and sophistication of your bedroom with an upholstered bed and designer headboard. There is a wide variety of headboard designs, fabrics and colours. Select a design which can be paired with your bedroom environment, whether you favour a minimalistic or more elaborately padded style.",
+    imageSrc: "/services/bed/new/headboard-bed.jpg",
+    tag: "Designer",
+  },
+  {
+    id: 8,
+    title: "Contemporary Wooden Bed",
+    para: "Furnish your bedroom in a modern manner using contemporary wooden beds. These can range from minimalist and straight-edged beds to more intricately designed variations. Following discussion regarding the desired bed size and finish, our team can advise on the most appropriate design for your bedroom environment. These can suit modern apartments, as well as families and well thought out bedrooms.",
+    imageSrc: "/services/bed/new/wooden-bed.jpg",
+    tag: "Modern",
+  },
+  {
+    id: 9,
+    title: "Traditional and Ornate Wooden Bed",
+    para: "Introduce traditional artisanship into your bedroom by selecting a traditional wooden bed with ornate elements. This bed type is appropriate for homeowners who wish to add a more classic and unique feel to their furniture. Our team can advise on the best design and finish for your bedroom furnishings and environment.",
+    imageSrc: "/services/bed/new/ornate-wooden-bed.jpg",
+    tag: "Artisan Wood",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
-      h2_title: "Why Choose ElaaInteriors for Bed Manufacturing in Delhi NCR?",
+      h2_title: "Why Choose Comfortify for Bed Manufacturing in Delhi NCR?",
       para: "We believe that bedroom furniture should be personalised and not restricted to generic styles. Following discussion regarding your ideal bed type, bedroom size and storage and finish needs, we can then manufacture your bed. On-site and/or workshop based manufacturing can also be discussed depending on your specific requirements. Where relevant, our team can advise on the most suitable materials, finish and fabric for your bed so that you can decide on the most fitting option. We place emphasis on our high quality, skilled manufacturing so that we can supply you with aesthetically pleasing and functional bedroom furniture.",
       imageSrc: "/services/new-bed/why-choose-us.jpg",
       imageTitleandAlt:
@@ -409,7 +410,7 @@ export const servicePageData: ServicePageData[] = [
           id: 1,
           question: "Where can I source a personal bed manufacturer in Delhi NCR?",
           answer:
-            "ElaaInteriors specialises in new bed manufacturing and can advise you on the most appropriate bed for your bedroom. Discussing your favoured bed type, size, material, finish, headboard and storage needs with our team will enable you to select an appropriate bed for your home. We can advise on a number of bed variations such as king, queen and double beds as well as storage beds.",
+            "Comfortify specialises in new bed manufacturing and can advise you on the most appropriate bed for your bedroom. Discussing your favoured bed type, size, material, finish, headboard and storage needs with our team will enable you to select an appropriate bed for your home. We can advise on a number of bed variations such as king, queen and double beds as well as storage beds.",
         },
         {
           id: 2,
@@ -431,7 +432,7 @@ export const servicePageData: ServicePageData[] = [
         },
         {
           id: 5,
-          question: "Can ElaaInteriors manufacture king and queen sized beds?",
+          question: "Can Comfortify manufacture king and queen sized beds?",
           answer:
             "Yes. King and queen beds are commonly used within master bedrooms and other large sleeping areas. Our team can advise you on mattress size, frame type, headboard and storage needs. We can then advise on the most appropriate bed design for your bedroom, taking into account your bedroom environment and requirements.",
         },
@@ -476,20 +477,20 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 12,
           question:
-            "Does ElaaInteriors manufacture new beds in Noida, Greater Noida and Ghaziabad?",
+            "Does Comfortify manufacture new beds in Noida, Greater Noida and Ghaziabad?",
           answer:
-            "As well as catering for furniture needs throughout Delhi NCR, ElaaInteriors can also advise you on new bed manufacturing in Noida, Greater Noida and Ghaziabad. Discussing your favoured bed size, type, storage and material with our team will allow you to advise you on available manufacturing options for your region.",
+            "As well as catering for furniture needs throughout Delhi NCR, Comfortify can also advise you on new bed manufacturing in Noida, Greater Noida and Ghaziabad. Discussing your favoured bed size, type, storage and material with our team will allow you to advise you on available manufacturing options for your region.",
         },
         {
           id: 13,
           question: "Can new wooden beds be manufactured in Delhi and Gurugram?",
           answer:
-            "Those in both Delhi and Gurugram can contact ElaaInteriors to discuss new bed manufacturing. Whether you want a modern wooden, king, queen or storage bed, our team can advise you on the most suitable bed for your bedroom, following discussion of your bedroom size and preferences.",
+            "Those in both Delhi and Gurugram can contact Comfortify to discuss new bed manufacturing. Whether you want a modern wooden, king, queen or storage bed, our team can advise you on the most suitable bed for your bedroom, following discussion of your bedroom size and preferences.",
         },
         {
           id: 14,
           question:
-            "Does ElaaInteriors supply a warranty or guarantee for newly manufactured beds?",
+            "Does Comfortify supply a warranty or guarantee for newly manufactured beds?",
           answer:
             "Depending on your favoured bed design, materials and components, an applicable warranty/guarantee may be in place. Please contact our team prior to ordering so that you can ascertain warranty/guarantee details, including duration and conditions. Ensure that you are fully aware of the extent of, and conditions for, your bed's warranty/guarantee.",
         },
@@ -510,49 +511,35 @@ export const servicePageData: ServicePageData[] = [
     Section2: {
       eyebrow: "HIGH BACK CHAIRS BY ELAAINTERIORS",
       h2_title: "Elegant High Back Chair Designs for Modern Living Spaces",
-      para: "A well-designed high back chair can add character, comfortable seating and a distinctive touch to your interiors. ElaaInteriors offers different high back chair styles for living rooms, bedrooms, reading corners and other indoor spaces. From upholstered armchairs and classic wingback designs to modern wooden high back chairs, you can explore different frame styles, fabric options, colours and cushioning preferences. Discuss your requirements with our team to find a design that complements your home.",
-      cards: [
-        {
-          id: 1,
-          title: "Upholstered High Back Armchairs",
-          para: "Add comfort and sophistication to your interiors with upholstered high back armchairs. Featuring a tall backrest, cushioned seating and attractive fabric finishes, these chairs can complement living rooms, bedrooms and personal seating areas. Explore different upholstery colours, textures and designs to create a chair that matches your home interiors.",
-          imageSrc: "/services/new-highback-chair/upholstered-armchair.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 2,
-          title: "Wooden High Back Chairs",
-          para: "Bring timeless craftsmanship into your home with wooden high back chairs designed to combine an elegant appearance with practical seating. Explore different wooden frame styles, armrest designs and finishing options according to your preferences. From simple contemporary designs to more traditional furniture styles, choose a high back wooden chair that complements your living space.",
-          imageSrc: "/services/new-highback-chair/wooden-highback-chair.jpg",
-          tag: "Artisan Wood",
-        },
-        {
-          id: 3,
-          title: "Classic Wingback Chairs",
-          para: "Create a distinctive seating corner with a classic wingback chair featuring an extended backrest and characteristic side wings. These chairs bring a traditional yet sophisticated appearance to living rooms, bedrooms and reading areas. Choose suitable upholstery fabrics, colours and finishing details to complement classic or contemporary interiors.",
-          imageSrc: "/services/new-highback-chair/wingback-chair.jpg",
-          tag: "Classic",
-        },
-        {
-          id: 4,
-          title: "Tufted & Designer High Back Chairs",
-          para: "Make a style statement with designer high back chairs featuring decorative tufting, detailed upholstery and attractive backrest designs. Explore button-tufted and other upholstered styles with different fabric textures and colour combinations. These chairs can add visual interest to living rooms, lounge areas and thoughtfully designed bedroom interiors.",
-          imageSrc: "/services/new-highback-chair/tufted-designer-chair.jpg",
-          tag: "Designer",
-        },
-        {
-          id: 5,
-          title: "High Back Accent & Lounge Chairs",
-          para: "Create a comfortable personal seating space with high back accent and lounge chairs. Whether placed beside a sofa, near a window or in a bedroom reading corner, these chairs can add both functionality and visual appeal. Explore suitable seat cushioning, backrest styles and upholstery options to complement your available space.",
-          imageSrc: "/services/new-highback-chair/accent-lounge-chair.jpg",
-          tag: "Accent",
-        },
-      ],
+      para: "A well-designed high back chair can add character, comfortable seating and a distinctive touch to your interiors. Comfortify offers different high back chair styles for living rooms, bedrooms, reading corners and other indoor spaces. From upholstered armchairs and classic wingback designs to modern wooden high back chairs, you can explore different frame styles, fabric options, colours and cushioning preferences. Discuss your requirements with our team to find a design that complements your home.",
+   cards: [
+  {
+    id: 1,
+    title: "Upholstered High Back Armchairs",
+    para: "Add comfort and sophistication to your interiors with upholstered high back armchairs. Featuring a tall backrest, cushioned seating and attractive fabric finishes, these chairs can complement living rooms, bedrooms and personal seating areas. Explore different upholstery colours, textures and designs to create a chair that matches your home interiors.",
+    imageSrc: "/services/highback-chairs/new/highback-arm-chair.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 2,
+    title: "Wooden High Back Chairs",
+    para: "Bring timeless craftsmanship into your home with wooden high back chairs designed to combine an elegant appearance with practical seating. Explore different wooden frame styles, armrest designs and finishing options according to your preferences. From simple contemporary designs to more traditional furniture styles, choose a high back wooden chair that complements your living space.",
+    imageSrc: "/services/highback-chairs/new/highback-wooden-chair.jpg",
+    tag: "Artisan Wood",
+  },
+  {
+    id: 3,
+    title: "Classic Wingback Chairs",
+    para: "Create a distinctive seating corner with a classic wingback chair featuring an extended backrest and characteristic side wings. These chairs bring a traditional yet sophisticated appearance to living rooms, bedrooms and reading areas. Choose suitable upholstery fabrics, colours and finishing details to complement classic or contemporary interiors.",
+    imageSrc: "/services/highback-chairs/new/classic-wingback-chair.jpg",
+    tag: "Classic",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
       h2_title:
-        "Why Choose ElaaInteriors for High Back Chair Manufacturing in Delhi NCR?",
+        "Why Choose Comfortify for High Back Chair Manufacturing in Delhi NCR?",
       para: "At ElaaInteriors, we believe that comfortable furniture should also reflect your personal style and interior preferences. We offer personalised high back chair manufacturing according to your preferred design, frame style, dimensions, upholstery and cushioning requirements. Depending on your project, you can discuss on-site or workshop-based manufacturing options with our team. We also present available fabric, foam and upholstery choices so that you can compare the options before making your selection. Our attention to material selection, craftsmanship and finishing helps us create high back chairs that complement your home and everyday seating needs.",
       imageSrc: "/services/new-highback-chair/why-choose-us.jpg",
       imageTitleandAlt:
@@ -618,25 +605,25 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find a high back chair manufacturer in Delhi NCR?",
           answer:
-            "ElaaInteriors offers new high back chair manufacturing services for customers looking for personalised residential furniture in Delhi NCR. You can discuss your preferred chair design, frame style, upholstery, fabric, colour and cushioning requirements with our team. Whether you need a wooden high back chair, upholstered armchair or classic wingback chair, we help you explore suitable options for your home.",
+            "Comfortify offers new high back chair manufacturing services for customers looking for personalised residential furniture in Delhi NCR. You can discuss your preferred chair design, frame style, upholstery, fabric, colour and cushioning requirements with our team. Whether you need a wooden high back chair, upholstered armchair or classic wingback chair, we help you explore suitable options for your home.",
         },
         {
           id: 2,
           question: "How much does a custom high back chair cost in Delhi NCR?",
           answer:
-            "The cost of a custom high back chair depends on its design, dimensions, frame material, upholstery fabric, cushioning and finishing requirements. A simple wooden high back chair may have different manufacturing costs from a detailed upholstered or tufted wingback chair. Contact ElaaInteriors with your preferred design and requirements to discuss suitable materials and receive a personalised quotation.",
+            "The cost of a custom high back chair depends on its design, dimensions, frame material, upholstery fabric, cushioning and finishing requirements. A simple wooden high back chair may have different manufacturing costs from a detailed upholstered or tufted wingback chair. Contact Comfortify with your preferred design and requirements to discuss suitable materials and receive a personalised quotation.",
         },
         {
           id: 3,
           question:
             "Can I get a high back chair manufactured according to my preferred design?",
           answer:
-            "Yes. You can discuss your preferred high back chair design with ElaaInteriors before manufacturing. Options such as the backrest shape, armrests, chair dimensions, upholstery, fabric colour and finishing can be considered according to the selected design. This allows you to explore a chair that complements your furniture and available space.",
+            "Yes. You can discuss your preferred high back chair design with Comfortify before manufacturing. Options such as the backrest shape, armrests, chair dimensions, upholstery, fabric colour and finishing can be considered according to the selected design. This allows you to explore a chair that complements your furniture and available space.",
         },
         {
           id: 4,
           question:
-            "What types of high back chairs can ElaaInteriors manufacture?",
+            "What types of high back chairs can Comfortify manufacture?",
           answer:
             "You can explore different residential high back chair designs, including upholstered high back armchairs, wooden high back chairs, classic wingback chairs, tufted designer chairs and high back accent or lounge chairs. Our team can help you discuss suitable frame, cushioning and upholstery options according to your preferences.",
         },
@@ -652,7 +639,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Can I choose the fabric, colour and upholstery for my high back chair?",
           answer:
-            "Yes. ElaaInteriors allows customers to explore available fabric and upholstery options before selecting the final design. You can discuss different colours, textures and fabric styles with our team to find an option that complements your sofa, furniture and overall room interiors.",
+            "Yes. Comfortify allows customers to explore available fabric and upholstery options before selecting the final design. You can discuss different colours, textures and fabric styles with our team to find an option that complements your sofa, furniture and overall room interiors.",
         },
         {
           id: 7,
@@ -678,37 +665,37 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 10,
           question:
-            "Does ElaaInteriors provide on-site and workshop-based high back chair manufacturing?",
+            "Does Comfortify provide on-site and workshop-based high back chair manufacturing?",
           answer:
-            "ElaaInteriors offers manufacturing arrangements that can be discussed according to your project requirements. Depending on the chair design, available working space and site conditions, on-site or workshop-based manufacturing options may be considered. Contact our team to understand which option is suitable for your location and selected design.",
+            "Comfortify offers manufacturing arrangements that can be discussed according to your project requirements. Depending on the chair design, available working space and site conditions, on-site or workshop-based manufacturing options may be considered. Contact our team to understand which option is suitable for your location and selected design.",
         },
         {
           id: 11,
           question:
             "How long does it take to manufacture a custom high back chair?",
           answer:
-            "The manufacturing time depends on the chair design, frame construction, upholstery requirements, material selection and finishing details. A straightforward wooden chair may require a different production schedule from a detailed upholstered or tufted wingback chair. ElaaInteriors can discuss the expected manufacturing timeline after understanding your requirements and confirming the design.",
+            "The manufacturing time depends on the chair design, frame construction, upholstery requirements, material selection and finishing details. A straightforward wooden chair may require a different production schedule from a detailed upholstered or tufted wingback chair. Comfortify can discuss the expected manufacturing timeline after understanding your requirements and confirming the design.",
         },
         {
           id: 12,
           question:
-            "Does ElaaInteriors manufacture high back chairs in Noida, Greater Noida and Ghaziabad?",
+            "Does Comfortify manufacture high back chairs in Noida, Greater Noida and Ghaziabad?",
           answer:
-            "ElaaInteriors caters to furniture requirements across Delhi NCR, including customers looking for high back chair manufacturing in Noida, Greater Noida and Ghaziabad. You can discuss your preferred chair style, frame material, fabric, cushioning and finishing requirements with our team to understand the available manufacturing options for your location.",
+            "Comfortify caters to furniture requirements across Delhi NCR, including customers looking for high back chair manufacturing in Noida, Greater Noida and Ghaziabad. You can discuss your preferred chair style, frame material, fabric, cushioning and finishing requirements with our team to understand the available manufacturing options for your location.",
         },
         {
           id: 13,
           question:
             "Can I get a new high back chair manufactured in Delhi and Gurugram?",
           answer:
-            "Customers in Delhi and Gurugram can contact ElaaInteriors to discuss their new high back chair manufacturing requirements. Whether you prefer a modern upholstered armchair, wooden high back chair, designer wingback chair or a comfortable accent chair, our team can help you explore suitable options according to your home interiors and preferences.",
+            "Customers in Delhi and Gurugram can contact Comfortify to discuss their new high back chair manufacturing requirements. Whether you prefer a modern upholstered armchair, wooden high back chair, designer wingback chair or a comfortable accent chair, our team can help you explore suitable options according to your home interiors and preferences.",
         },
         {
           id: 14,
           question:
             "What should I consider before ordering a new high back chair?",
           answer:
-            "Before ordering a high back chair, consider where you plan to place it, the available floor space, backrest height, seat dimensions, armrest design and cushioning preference. You should also compare upholstery fabrics, colours and frame finishes to ensure that the chair complements your existing furniture. Discussing these details with ElaaInteriors can help you select a design that suits your space and requirements.",
+            "Before ordering a high back chair, consider where you plan to place it, the available floor space, backrest height, seat dimensions, armrest design and cushioning preference. You should also compare upholstery fabrics, colours and frame finishes to ensure that the chair complements your existing furniture. Discussing these details with Comfortify can help you select a design that suits your space and requirements.",
         },
       ],
     },
@@ -719,7 +706,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "Recliner Chair Manufacturer in Delhi NCR – Comfort Designed Around You",
       description:
-        "ElaaInteriors is among the leading manufacturers of custom recliner chairs to make your home cozier. We design, upholster, and cushion new recliners tailored to your comfort and space. Whether you are looking for a manual or motorised recliner, or a single-seater lounge recliner, you can customise the styling, materials, and reclining features with our team to create the perfect recliner for everyday rest.",
+        "Comfortify is among the leading manufacturers of custom recliner chairs to make your home cozier. We design, upholster, and cushion new recliners tailored to your comfort and space. Whether you are looking for a manual or motorised recliner, or a single-seater lounge recliner, you can customise the styling, materials, and reclining features with our team to create the perfect recliner for everyday rest.",
       backgroundImage: "/services/new-recliner/hero-banner.jpg",
       backgroundAlt:
         "Custom-made upholstered recliner chair in a cozy Delhi NCR living room",
@@ -727,43 +714,36 @@ export const servicePageData: ServicePageData[] = [
     Section2: {
       eyebrow: "RECLINERS BY ELAAINTERIORS",
       h2_title: "Comfortable Recliner Chair Designs for Relaxed Living",
-      para: "A recliner can do more than a regular chair because you can lean back and stretch your legs out whenever you want to relax. ElaaInteriors manufactures new models of recliners with options for different types of upholstery, cushioning, and reclining mechanisms. Whether you are picking a comfortable chair to watch TV, read, or unwind after a long day, explore designs tailored to your room, taste, and seating comfort.",
+      para: "A recliner can do more than a regular chair because you can lean back and stretch your legs out whenever you want to relax. Comfortify manufactures new models of recliners with options for different types of upholstery, cushioning, and reclining mechanisms. Whether you are picking a comfortable chair to watch TV, read, or unwind after a long day, explore designs tailored to your room, taste, and seating comfort.",
       cards: [
-        {
-          id: 1,
-          title: "Single-Seater Recliner Chairs",
-          para: "Sit back in a comfortable one-seater recliner with an integrated footrest—perfect for your bedroom, living room, or personal lounge corner. Discuss your preferred dimensions, upholstery, and cushioning to find a layout that fits your home.",
-          imageSrc: "/services/new-recliner/single-seater-recliner.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 2,
-          title: "Manual & Push-Back Recliner Chairs",
-          para: "Enjoy straightforward reclining functionality with a manual recliner chair. Depending on the selected mechanism, the backrest and footrest can be adjusted using a lever or push-back movement without requiring an electrical connection. This option suits people who prefer a simple reclining experience with convenient, easy-to-understand operation.",
-          imageSrc: "/services/new-recliner/manual-recliner.jpg",
-          tag: "Manual",
-        },
-        {
-          id: 3,
-          title: "Motorised Recliner Chairs",
-          para: "Experience convenient reclining with a motorised chair that adjusts through powered controls. Depending on the mechanism, you can change the reclining position with minimal physical effort. Discuss the available motor, control and upholstery options with our team to explore a design that matches your comfort preferences and room requirements.",
-          imageSrc: "/services/new-recliner/motorised-recliner.jpg",
-          tag: "Motorised",
-        },
-        {
-          id: 4,
-          title: "Rocker, Swivel & Upholstered Recliners",
-          para: "Bring added versatility to your seating space with recliners that combine comfortable upholstery with features such as rocking or swivelling movement, where available. Choose from suitable fabric, colour, cushioning and backrest styles to complement your interiors. These designs can make an attractive addition to living rooms and dedicated relaxation corners.",
-          imageSrc: "/services/new-recliner/rocker-swivel-recliner.jpg",
-          tag: "Multi-Motion",
-        },
-      ],
+  {
+    id: 1,
+    title: "Single-Seater Recliner Chairs",
+    para: "Sit back in a comfortable one-seater recliner with an integrated footrest—perfect for your bedroom, living room, or personal lounge corner. Discuss your preferred dimensions, upholstery, and cushioning to find a layout that fits your home.",
+    imageSrc: "/services/recliner/new/single-seater-recliner.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 2,
+    title: "Manual & Push-Back Recliner Chairs",
+    para: "Enjoy straightforward reclining functionality with a manual recliner chair. Depending on the selected mechanism, the backrest and footrest can be adjusted using a lever or push-back movement without requiring an electrical connection. This option suits people who prefer a simple reclining experience with convenient, easy-to-understand operation.",
+    imageSrc: "/services/recliner/new/manual-push-recliner.jpg",
+    tag: "Manual",
+  },
+  {
+    id: 3,
+    title: "Motorised Recliner Chairs",
+    para: "Experience convenient reclining with a motorised chair that adjusts through powered controls. Depending on the mechanism, you can change the reclining position with minimal physical effort. Discuss the available motor, control and upholstery options with our team to explore a design that matches your comfort preferences and room requirements.",
+    imageSrc: "/services/recliner/new/motorised-recliner.jpg",
+    tag: "Motorised",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
       h2_title:
-        "Why Choose ElaaInteriors for Recliner Chair Manufacturing in Delhi NCR?",
-      para: "ElaaInteriors believes in crafting a comfortable, easy-to-use recliner personalised to your chair size, style, upholstery, and padding. Our team offers the flexibility of on-site or workshop-based production depending on your project requirements. Compare our foam, upholstery, and fabric options—because true comfort is in the details, from frames and finishes to the reclining mechanisms you choose.",
+        "Why Choose Comfortify for Recliner Chair Manufacturing in Delhi NCR?",
+      para: "Comfortify believes in crafting a comfortable, easy-to-use recliner personalised to your chair size, style, upholstery, and padding. Our team offers the flexibility of on-site or workshop-based production depending on your project requirements. Compare our foam, upholstery, and fabric options—because true comfort is in the details, from frames and finishes to the reclining mechanisms you choose.",
       imageSrc: "/services/new-recliner/why-choose-us.jpg",
       imageTitleandAlt:
         "Craftsman assembling and upholstering a custom recliner chair mechanism",
@@ -827,18 +807,18 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find a recliner chair manufacturer in Delhi NCR?",
           answer:
-            "ElaaInteriors offers new recliner manufacturing services for customers looking for comfortable and personalised seating furniture in Delhi NCR. You can discuss your preferred chair design, reclining mechanism, dimensions, upholstery and cushioning requirements with our team. Whether you need a single-seater recliner or a design with additional features, we can help you explore suitable options for your home.",
+            "Comfortify offers new recliner manufacturing services for customers looking for comfortable and personalised seating furniture in Delhi NCR. You can discuss your preferred chair design, reclining mechanism, dimensions, upholstery and cushioning requirements with our team. Whether you need a single-seater recliner or a design with additional features, we can help you explore suitable options for your home.",
         },
         {
           id: 2,
           question: "How much does a custom recliner chair cost in Delhi NCR?",
           answer:
-            "The price of a recliner chair depends on its size, frame construction, reclining mechanism, upholstery, cushioning and additional features. A manual single-seater model may have different manufacturing costs from a motorised or rocker recliner. Share your preferred design and requirements with ElaaInteriors to discuss available materials and receive a personalised quotation.",
+            "The price of a recliner chair depends on its size, frame construction, reclining mechanism, upholstery, cushioning and additional features. A manual single-seater model may have different manufacturing costs from a motorised or rocker recliner. Share your preferred design and requirements with Comfortify to discuss available materials and receive a personalised quotation.",
         },
         {
           id: 3,
           question:
-            "What types of recliner chairs can ElaaInteriors manufacture?",
+            "What types of recliner chairs can Comfortify manufacture?",
           answer:
             "You can discuss different residential recliner styles, including single-seater recliners, manual and push-back models, motorised chairs and designs with rocker or swivel functionality, depending on availability. The final configuration can be considered according to your preferred seating experience, room space, upholstery and design requirements.",
         },
@@ -854,7 +834,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Can I get a single-seater recliner designed for my living room?",
           answer:
-            "Yes. You can discuss a single-seater recliner according to your available room space and preferred seating dimensions. Consider the chair's width, backrest height and the extra clearance needed when it is fully reclined. ElaaInteriors can help you explore suitable design, cushioning and upholstery options for your living room.",
+            "Yes. You can discuss a single-seater recliner according to your available room space and preferred seating dimensions. Consider the chair's width, backrest height and the extra clearance needed when it is fully reclined. Comfortify can help you explore suitable design, cushioning and upholstery options for your living room.",
         },
         {
           id: 6,
@@ -886,37 +866,37 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 10,
           question:
-            "Does ElaaInteriors provide on-site and workshop-based recliner manufacturing?",
+            "Does Comfortify provide on-site and workshop-based recliner manufacturing?",
           answer:
-            "ElaaInteriors offers manufacturing arrangements that can be discussed according to your project requirements. The suitable option may depend on the chair design, availability of working space and requirements of the reclining mechanism. Contact our team to understand whether on-site or workshop-based production is appropriate for your selected model.",
+            "Comfortify offers manufacturing arrangements that can be discussed according to your project requirements. The suitable option may depend on the chair design, availability of working space and requirements of the reclining mechanism. Contact our team to understand whether on-site or workshop-based production is appropriate for your selected model.",
         },
         {
           id: 11,
           question:
             "How long does it take to manufacture a new recliner chair?",
           answer:
-            "The manufacturing time depends on the selected design, frame construction, mechanism, upholstery and finishing requirements. A straightforward manual recliner may involve a different production process from a model that includes motorised or additional movement features. ElaaInteriors can discuss the expected timeline after understanding your requirements and confirming the design.",
+            "The manufacturing time depends on the selected design, frame construction, mechanism, upholstery and finishing requirements. A straightforward manual recliner may involve a different production process from a model that includes motorised or additional movement features. Comfortify can discuss the expected timeline after understanding your requirements and confirming the design.",
         },
         {
           id: 12,
           question:
-            "Does ElaaInteriors provide recliner manufacturing in Noida, Greater Noida and Ghaziabad?",
+            "Does Comfortify provide recliner manufacturing in Noida, Greater Noida and Ghaziabad?",
           answer:
-            "ElaaInteriors caters to furniture requirements across Delhi NCR, including customers looking for recliner manufacturing in Noida, Greater Noida and Ghaziabad. You can discuss your preferred seating style, reclining mechanism, upholstery and design requirements with our team to understand the available manufacturing arrangements for your location.",
+            "Comfortify caters to furniture requirements across Delhi NCR, including customers looking for recliner manufacturing in Noida, Greater Noida and Ghaziabad. You can discuss your preferred seating style, reclining mechanism, upholstery and design requirements with our team to understand the available manufacturing arrangements for your location.",
         },
         {
           id: 13,
           question:
             "Can I get a new recliner chair manufactured in Delhi and Gurugram?",
           answer:
-            "Customers in Delhi and Gurugram can contact ElaaInteriors to discuss their recliner manufacturing requirements. Whether you prefer a manual single-seater chair, an upholstered recliner or a motorised design, our team can help you explore suitable options based on your space, comfort preferences and interior style.",
+            "Customers in Delhi and Gurugram can contact Comfortify to discuss their recliner manufacturing requirements. Whether you prefer a manual single-seater chair, an upholstered recliner or a motorised design, our team can help you explore suitable options based on your space, comfort preferences and interior style.",
         },
         {
           id: 14,
           question:
-            "Does ElaaInteriors provide a warranty or guarantee on newly manufactured recliners?",
+            "Does Comfortify provide a warranty or guarantee on newly manufactured recliners?",
           answer:
-            "Warranty or guarantee coverage should be confirmed according to the selected chair, reclining mechanism, frame, upholstery and other components. These parts may have different coverage conditions, particularly when a motorised mechanism is involved. Contact ElaaInteriors before placing your order to understand the applicable terms, coverage period and exclusions.",
+            "Warranty or guarantee coverage should be confirmed according to the selected chair, reclining mechanism, frame, upholstery and other components. These parts may have different coverage conditions, particularly when a motorised mechanism is involved. Contact Comfortify before placing your order to understand the applicable terms, coverage period and exclusions.",
         },
       ],
     },
@@ -927,7 +907,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "Custom Dining Chair Manufacturer in Delhi NCR – Made to Suit Your Dining Space",
       description:
-        "Looking for dining chairs that complement your table and the way your home is designed? ElaaInteriors offers new dining chair manufacturing in Delhi NCR, with options for different frame styles, seating designs, cushioning and finishes. Whether you prefer classic wooden chairs, comfortable upholstered seating, cane-back designs or modern dining armchairs, you can discuss your preferred look and material choices with our team. We focus on creating seating that feels comfortable around the dining table and looks right in your home.",
+        "Looking for dining chairs that complement your table and the way your home is designed? Comfortify offers new dining chair manufacturing in Delhi NCR, with options for different frame styles, seating designs, cushioning and finishes. Whether you prefer classic wooden chairs, comfortable upholstered seating, cane-back designs or modern dining armchairs, you can discuss your preferred look and material choices with our team. We focus on creating seating that feels comfortable around the dining table and looks right in your home.",
       backgroundImage: "/services/new-dining-chair/hero-banner.jpg",
       backgroundAlt:
         "Custom-crafted dining chairs around a modern wooden dining table in Delhi NCR",
@@ -936,49 +916,49 @@ export const servicePageData: ServicePageData[] = [
       eyebrow: "DINING CHAIRS BY ELAAINTERIORS",
       h2_title:
         "Dining Chair Designs That Bring Comfort and Character to Your Home",
-      para: "Dining chairs are used every day, so they should look good, feel comfortable and work well with your dining table. ElaaInteriors offers different styles of dining chairs to suit modern and traditional interiors. Explore wooden frames, upholstered seats, cushioned backrests, cane detailing and different armrest designs. You can discuss the chair dimensions, finish, fabric and required quantity with our team to find a suitable design for your dining area.",
-      cards: [
-        {
-          id: 1,
-          title: "Solid Wooden Dining Chairs",
-          para: "Bring natural warmth and timeless appeal to your dining area with beautifully finished wooden dining chairs. From simple contemporary silhouettes to more traditional designs, wooden chairs can complement a wide range of dining tables and interiors. Discuss your preferred frame style, backrest design and wood finish to create seating that suits your home.",
-          imageSrc: "/services/new-dining-chair/solid-wooden-chair.jpg",
-          tag: "Artisan Wood",
-        },
-        {
-          id: 2,
-          title: "Upholstered & Cushioned Dining Chairs",
-          para: "Make everyday dining more comfortable with chairs featuring cushioned seats and upholstered backrests. Explore different fabric textures, colours and cushioning preferences to create a seating style that feels welcoming and complements your dining room. These designs are particularly suitable for families who enjoy spending more time together around the table.",
-          imageSrc: "/services/new-dining-chair/upholstered-chair.jpg",
-          tag: "Custom Build",
-        },
-        {
-          id: 3,
-          title: "Cane & Rattan-Back Dining Chairs",
-          para: "Add a natural, handcrafted touch to your dining space with cane and rattan-inspired chair designs. Their woven back details bring texture and visual interest while pairing beautifully with wooden frames and natural interior themes. Discuss the available cane, frame and seat-finish options to find a design that complements your dining furniture.",
-          imageSrc: "/services/new-dining-chair/cane-rattan-chair.jpg",
-          tag: "Handwoven",
-        },
-        {
-          id: 4,
-          title: "Dining Armchairs",
-          para: "Give your dining area a more relaxed and distinctive look with dining chairs featuring supportive armrests. These designs can work particularly well at the ends of a dining table or as part of a coordinated seating arrangement. Explore suitable frame styles, seat cushioning and upholstery options according to your table design and available space.",
-          imageSrc: "/services/new-dining-chair/dining-armchair.jpg",
-          tag: "Armchair",
-        },
-        {
-          id: 5,
-          title: "Modern & Contemporary Dining Chairs",
-          para: "For homes with a clean, modern interior, contemporary dining chairs offer a simple way to complete the dining area. Explore streamlined frames, distinctive backrest shapes, subtle detailing and coordinated finishes. Whether you prefer an understated look or a more eye-catching design, discuss the available options to suit your dining table and overall décor.",
-          imageSrc: "/services/new-dining-chair/modern-contemporary-chair.jpg",
-          tag: "Modern",
-        },
-      ],
+      para: "Dining chairs are used every day, so they should look good, feel comfortable and work well with your dining table. Comfortify offers different styles of dining chairs to suit modern and traditional interiors. Explore wooden frames, upholstered seats, cushioned backrests, cane detailing and different armrest designs. You can discuss the chair dimensions, finish, fabric and required quantity with our team to find a suitable design for your dining area.",
+   cards: [
+  {
+    id: 1,
+    title: "Solid Wooden Dining Chairs",
+    para: "Bring natural warmth and timeless appeal to your dining area with beautifully finished wooden dining chairs. From simple contemporary silhouettes to more traditional designs, wooden chairs can complement a wide range of dining tables and interiors. Discuss your preferred frame style, backrest design and wood finish to create seating that suits your home.",
+    imageSrc: "/services/dining/new/wooden-dining-chair.jpg",
+    tag: "Artisan Wood",
+  },
+  {
+    id: 2,
+    title: "Upholstered & Cushioned Dining Chairs",
+    para: "Make everyday dining more comfortable with chairs featuring cushioned seats and upholstered backrests. Explore different fabric textures, colours and cushioning preferences to create a seating style that feels welcoming and complements your dining room. These designs are particularly suitable for families who enjoy spending more time together around the table.",
+    imageSrc: "/services/dining/new/cusioned-chair.jpg",
+    tag: "Custom Build",
+  },
+  {
+    id: 3,
+    title: "Cane & Rattan-Back Dining Chairs",
+    para: "Add a natural, handcrafted touch to your dining space with cane and rattan-inspired chair designs. Their woven back details bring texture and visual interest while pairing beautifully with wooden frames and natural interior themes. Discuss the available cane, frame and seat-finish options to find a design that complements your dining furniture.",
+    imageSrc: "/services/dining/new/rattan-back-chair.jpg",
+    tag: "Handwoven",
+  },
+  {
+    id: 4,
+    title: "Dining Armchairs",
+    para: "Give your dining area a more relaxed and distinctive look with dining chairs featuring supportive armrests. These designs can work particularly well at the ends of a dining table or as part of a coordinated seating arrangement. Explore suitable frame styles, seat cushioning and upholstery options according to your table design and available space.",
+    imageSrc: "/services/dining/new/arm-chair.jpg",
+    tag: "Armchair",
+  },
+  {
+    id: 5,
+    title: "Modern & Contemporary Dining Chairs",
+    para: "For homes with a clean, modern interior, contemporary dining chairs offer a simple way to complete the dining area. Explore streamlined frames, distinctive backrest shapes, subtle detailing and coordinated finishes. Whether you prefer an understated look or a more eye-catching design, discuss the available options to suit your dining table and overall décor.",
+    imageSrc: "/services/dining/new/modren-chair.jpg",
+    tag: "Modern",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
       h2_title:
-        "Why Choose ElaaInteriors for Dining Chair Manufacturing in Delhi NCR?",
+        "Why Choose Comfortify for Dining Chair Manufacturing in Delhi NCR?",
       para: "The right dining chairs should work with your table, fit comfortably into the room and reflect your personal taste. At ElaaInteriors, we take your seating requirements, preferred design and interior style into consideration before manufacturing. You can discuss chair dimensions, frame styles, armrests, cushioning and finishing options with our team. We also help you explore available fabrics, foam and upholstery materials before you make your selection. Depending on the design and project requirements, on-site or workshop-based manufacturing arrangements can also be discussed. Our aim is to create dining chairs that feel at home in your space rather than look like an unrelated addition.",
       imageSrc: "/services/new-dining-chair/why-choose-us.jpg",
       imageTitleandAlt:
@@ -1043,14 +1023,14 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find a custom dining chair manufacturer in Delhi NCR?",
           answer:
-            "ElaaInteriors provides new dining chair manufacturing services for customers looking for personalised furniture in Delhi NCR. You can discuss your preferred chair design, frame material, upholstery, cushioning, dimensions and finish with our team. Whether you need wooden dining chairs, cushioned seating, cane-back designs or dining armchairs, we help you explore options suited to your home.",
+            "Comfortify provides new dining chair manufacturing services for customers looking for personalised furniture in Delhi NCR. You can discuss your preferred chair design, frame material, upholstery, cushioning, dimensions and finish with our team. Whether you need wooden dining chairs, cushioned seating, cane-back designs or dining armchairs, we help you explore options suited to your home.",
         },
         {
           id: 2,
           question:
             "How much does it cost to manufacture dining chairs in Delhi NCR?",
           answer:
-            "The cost depends on the chair design, frame material, dimensions, cushioning, upholstery and finishing requirements. A simple wooden chair may have different manufacturing costs from an upholstered or detailed dining armchair. The number of chairs required can also affect the overall quotation. Share your preferred design and requirements with ElaaInteriors to discuss the available options and receive a personalised estimate.",
+            "The cost depends on the chair design, frame material, dimensions, cushioning, upholstery and finishing requirements. A simple wooden chair may have different manufacturing costs from an upholstered or detailed dining armchair. The number of chairs required can also affect the overall quotation. Share your preferred design and requirements with Comfortify to discuss the available options and receive a personalised estimate.",
         },
         {
           id: 3,
@@ -1062,7 +1042,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 4,
           question:
-            "What types of dining chairs can ElaaInteriors manufacture?",
+            "What types of dining chairs can Comfortify manufacture?",
           answer:
             "You can explore different residential styles, including solid wooden dining chairs, upholstered and cushioned chairs, cane or rattan-back designs, dining armchairs and modern contemporary chairs. The final design can be discussed according to your dining table, interior style, seating preferences and required quantity.",
         },
@@ -1071,7 +1051,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Are wooden dining chairs a good choice for everyday use?",
           answer:
-            "Wooden dining chairs are a popular choice because they complement many interior styles and can be finished in different colours and designs. Their suitability for everyday use depends on the frame construction, joints, finish and overall workmanship. You can discuss the available material and design options with ElaaInteriors according to your requirements.",
+            "Wooden dining chairs are a popular choice because they complement many interior styles and can be finished in different colours and designs. Their suitability for everyday use depends on the frame construction, joints, finish and overall workmanship. You can discuss the available material and design options with Comfortify according to your requirements.",
         },
         {
           id: 6,
@@ -1117,23 +1097,23 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 12,
           question:
-            "Does ElaaInteriors offer on-site and workshop-based dining chair manufacturing?",
+            "Does Comfortify offer on-site and workshop-based dining chair manufacturing?",
           answer:
             "Manufacturing arrangements can be discussed according to your preferred design and project requirements. Depending on the chair's construction, available working space and site conditions, on-site or workshop-based work may be considered. Contact our team to understand which option is suitable for your project.",
         },
         {
           id: 13,
           question:
-            "Does ElaaInteriors provide new dining chair manufacturing in Noida, Greater Noida and Ghaziabad?",
+            "Does Comfortify provide new dining chair manufacturing in Noida, Greater Noida and Ghaziabad?",
           answer:
-            "ElaaInteriors caters to furniture requirements across Delhi NCR, including customers looking for new dining chairs in Noida, Greater Noida and Ghaziabad. You can discuss your preferred style, dimensions, frame material and upholstery requirements with our team to understand the available manufacturing arrangements for your location.",
+            "Comfortify caters to furniture requirements across Delhi NCR, including customers looking for new dining chairs in Noida, Greater Noida and Ghaziabad. You can discuss your preferred style, dimensions, frame material and upholstery requirements with our team to understand the available manufacturing arrangements for your location.",
         },
         {
           id: 14,
           question:
             "Can I get new dining chairs manufactured in Delhi and Gurugram?",
           answer:
-            "Customers in Delhi and Gurugram can contact ElaaInteriors to discuss their dining chair requirements. Whether you prefer wooden seating, cushioned upholstery, cane-back detailing or a contemporary dining armchair, our team can help you explore designs that complement your dining table and home interiors.",
+            "Customers in Delhi and Gurugram can contact Comfortify to discuss their dining chair requirements. Whether you prefer wooden seating, cushioned upholstery, cane-back detailing or a contemporary dining armchair, our team can help you explore designs that complement your dining table and home interiors.",
         },
       ],
     },
@@ -1146,7 +1126,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "Sofa Repair in Delhi NCR – Restore Comfort and Give Your Old Sofa a Fresh Look",
       description:
-        "Has your sofa started losing its comfort, developed torn upholstery or begun showing signs of wear? ElaaInteriors provides sofa repair services in Delhi NCR to help bring tired, damaged furniture back into use. From sagging cushions and worn-out foam to fabric replacement, upholstery work and wooden frame repairs, we look at what your sofa actually needs before recommending the work. Whether it is a family sofa you have used for years or a favourite piece that still suits your home, our aim is to restore its comfort, appearance and everyday usefulness.",
+        "Has your sofa started losing its comfort, developed torn upholstery or begun showing signs of wear? Comfortify provides sofa repair services in Delhi NCR to help bring tired, damaged furniture back into use. From sagging cushions and worn-out foam to fabric replacement, upholstery work and wooden frame repairs, we look at what your sofa actually needs before recommending the work. Whether it is a family sofa you have used for years or a favourite piece that still suits your home, our aim is to restore its comfort, appearance and everyday usefulness.",
       backgroundImage: "/services/sofa-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored comfortable sofa with fresh upholstery in a Delhi NCR living room",
@@ -1155,62 +1135,55 @@ export const servicePageData: ServicePageData[] = [
       eyebrow: "SOFA REPAIR & RESTORATION BY ELAAINTERIORS",
       h2_title:
         "Sofa Repair Services That Bring Back Comfort and Everyday Use",
-      para: "A sofa does not always need replacing when its cushions become flat, the fabric starts wearing out or a part of its frame becomes loose. Often, repairing the damaged section can make a noticeable difference. ElaaInteriors handles different sofa repair requirements, from cushion and foam work to upholstery changes and structural repairs. We first understand the condition of your furniture and the result you are looking for, then discuss suitable repair and material options with you.",
-      cards: [
-        {
-          id: 1,
-          title: "Sofa Foam Replacement & Cushion Repair",
-          para: "When sofa seats become flat, uneven or uncomfortable, worn-out foam may be the reason. We assess the condition of the cushions and discuss suitable foam and filling options according to the seating support you need. Whether one cushion has lost its shape or the entire sofa feels less comfortable than before, the repair can be planned around its actual condition.",
-          imageSrc: "/services/sofa-repair/foam-cushion-repair.jpg",
-          tag: "Repair",
-        },
-        {
-          id: 2,
-          title: "Sofa Fabric Change & Upholstery Repair",
-          para: "Faded fabric, torn corners and worn seating can make an otherwise good sofa look old. A fabric change or upholstery repair can give it a noticeably different appearance without changing the entire piece of furniture. Explore available fabric colours, textures and upholstery options with ElaaInteriors to find a finish that works with your living room.",
-          imageSrc: "/services/sofa-repair/fabric-upholstery-repair.jpg",
-          tag: "Refresh",
-        },
-        {
-          id: 3,
-          title: "Wooden Sofa Frame & Joint Repair",
-          para: "Loose joints, cracked wooden sections and an unstable frame can affect the strength of a sofa as well as the way it feels when you sit down. The damaged areas need to be checked carefully before deciding how they should be repaired. We consider the existing frame and its construction while discussing suitable ways to improve the sofa's stability and support.",
-          imageSrc: "/services/sofa-repair/frame-joint-repair.jpg",
-          tag: "Structural",
-        },
-        {
-          id: 4,
-          title: "Sofa Spring & Seat Support Repair",
-          para: "A sofa seat that dips in the middle or feels uneven may have a problem with its springs or underlying support. Simply adding new foam will not always solve the issue. We consider the seat structure and supporting components to understand what is causing the problem, then discuss the repair required to bring the seating back to a more comfortable condition.",
-          imageSrc: "/services/sofa-repair/spring-support-repair.jpg",
-          tag: "Support",
-        },
-        {
-          id: 5,
-          title: "Sofa Stitching & Upholstery Finishing Repair",
-          para: "Loose stitching, open seams and damaged upholstery around the arms, seats or backrest can spoil the appearance of a sofa. Depending on the extent of the damage, the affected sections may need stitching, refitting or upholstery work. Attention to these smaller details helps give the sofa a neater finish and keeps the repaired areas in line with the rest of the furniture.",
-          imageSrc: "/services/sofa-repair/stitching-finishing-repair.jpg",
-          tag: "Detailing",
-        },
-        {
-          id: 6,
-          title: "Leather & Rexine Sofa Repair",
-          para: "Leather and rexine sofas need an approach that suits their surface material. Cracked, peeling or damaged sections should be assessed before choosing a repair or upholstery solution. Share the sofa's condition and material details with our team so we can discuss the suitable treatment and available options for your furniture.",
-          imageSrc: "/services/sofa-repair/leather-rexine-repair.jpg",
-          tag: "Surface Care",
-        },
-        {
-          id: 7,
-          title: "Complete Sofa Repair & Restoration",
-          para: "Sometimes a sofa needs attention in more than one area. The cushions may have lost their support, the fabric may be worn and the frame may also need repair. In such cases, we consider the sofa as a whole and discuss the work needed across its different components. The aim is to make practical use of the existing furniture wherever its condition allows.",
-          imageSrc: "/services/sofa-repair/complete-restoration.jpg",
-          tag: "Restoration",
-        },
-      ],
+      para: "A sofa does not always need replacing when its cushions become flat, the fabric starts wearing out or a part of its frame becomes loose. Often, repairing the damaged section can make a noticeable difference. Comfortify handles different sofa repair requirements, from cushion and foam work to upholstery changes and structural repairs. We first understand the condition of your furniture and the result you are looking for, then discuss suitable repair and material options with you.",
+    cards: [
+  {
+    id: 1,
+    title: "Sofa Foam Replacement & Cushion Repair",
+    para: "When sofa seats become flat, uneven or uncomfortable, worn-out foam may be the reason. We assess the condition of the cushions and discuss suitable foam and filling options according to the seating support you need. Whether one cushion has lost its shape or the entire sofa feels less comfortable than before, the repair can be planned around its actual condition.",
+    imageSrc: "/services/sofa/repair/sofa-form-cloth-repair.jpg",
+    tag: "Repair",
+  },
+  {
+    id: 3,
+    title: "Wooden Sofa Frame & Joint Repair",
+    para: "Loose joints, cracked wooden sections and an unstable frame can affect the strength of a sofa as well as the way it feels when you sit down. The damaged areas need to be checked carefully before deciding how they should be repaired. We consider the existing frame and its construction while discussing suitable ways to improve the sofa's stability and support.",
+    imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+    tag: "Structural",
+  },
+  {
+    id: 4,
+    title: "Sofa Spring & Seat Support Repair",
+    para: "A sofa seat that dips in the middle or feels uneven may have a problem with its springs or underlying support. Simply adding new foam will not always solve the issue. We consider the seat structure and supporting components to understand what is causing the problem, then discuss the repair required to bring the seating back to a more comfortable condition.",
+    imageSrc: "/services/sofa/repair/spring-repair.jpg",
+    tag: "Support",
+  },
+  {
+    id: 5,
+    title: "Sofa Stitching & Upholstery Finishing Repair",
+    para: "Loose stitching, open seams and damaged upholstery around the arms, seats or backrest can spoil the appearance of a sofa. Depending on the extent of the damage, the affected sections may need stitching, refitting or upholstery work. Attention to these smaller details helps give the sofa a neater finish and keeps the repaired areas in line with the rest of the furniture.",
+    imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+    tag: "Detailing",
+  },
+  {
+    id: 6,
+    title: "Leather & Rexine Sofa Repair",
+    para: "Leather and rexine sofas need an approach that suits their surface material. Cracked, peeling or damaged sections should be assessed before choosing a repair or upholstery solution. Share the sofa's condition and material details with our team so we can discuss the suitable treatment and available options for your furniture.",
+    imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+    tag: "Surface Care",
+  },
+  {
+    id: 7,
+    title: "Complete Sofa Repair & Restoration",
+    para: "Sometimes a sofa needs attention in more than one area. The cushions may have lost their support, the fabric may be worn and the frame may also need repair. In such cases, we consider the sofa as a whole and discuss the work needed across its different components. The aim is to make practical use of the existing furniture wherever its condition allows.",
+    imageSrc: "/services/sofa/repair/complete-sofa-repair.jpg",
+    tag: "Restoration",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
-      h2_title: "Why Choose ElaaInteriors for Sofa Repair in Delhi NCR?",
+      h2_title: "Why Choose Comfortify for Sofa Repair in Delhi NCR?",
       para: "A good sofa repair starts with understanding what has gone wrong, not simply covering up the visible damage. At ElaaInteriors, we consider the condition of your sofa, the materials already used and the kind of finish you want before discussing the repair. You can explore available fabric, foam and upholstery options before making a selection. Depending on the nature of the work and the site requirements, on-site or workshop-based arrangements can also be discussed. We pay attention to the parts that matter in everyday use, from the supporting frame and seat cushioning to upholstery fitting and final finishing. Our focus is to help you get more comfortable and useful years from furniture that is still worth keeping.",
       imageSrc: "/services/sofa-repair/why-choose-us.jpg",
       imageTitleandAlt:
@@ -1251,7 +1224,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: "same-repair-assurance",
           title: "Assurance Against the Same Repair Problem",
-          para: "We stand behind the repair work completed by our team. If the same problem returns in the specific area repaired by ElaaInteriors within its applicable guarantee period, you can contact us to have the issue inspected and addressed under the agreed terms. This assurance applies to the original repair work and does not automatically cover new damage, unrelated faults or problems caused by misuse or accidental damage.",
+          para: "We stand behind the repair work completed by our team. If the same problem returns in the specific area repaired by Comfortify within its applicable guarantee period, you can contact us to have the issue inspected and addressed under the agreed terms. This assurance applies to the original repair work and does not automatically cover new damage, unrelated faults or problems caused by misuse or accidental damage.",
           imageSrc: "/services/sofa-repair/guarantee-assurance.jpg",
           imageAlt: "Quality inspection on a restored sofa after upholstery and frame repair",
           highlights: ["Re-inspection support", "Original repair covered", "Transparent policy"],
@@ -1275,38 +1248,38 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find professional sofa repair services in Delhi NCR?",
           answer:
-            "ElaaInteriors provides sofa repair services for customers across Delhi NCR. We help with common furniture problems such as sagging cushions, worn-out foam, damaged upholstery, loose frame sections and fabric changes. You can discuss your sofa's condition, preferred materials and repair requirements with our team to understand the available options.",
+            "Comfortify provides sofa repair services for customers across Delhi NCR. We help with common furniture problems such as sagging cushions, worn-out foam, damaged upholstery, loose frame sections and fabric changes. You can discuss your sofa's condition, preferred materials and repair requirements with our team to understand the available options.",
         },
         {
           id: 2,
           question: "How much does sofa repair cost in Delhi NCR?",
           answer:
-            "The cost of sofa repair in Delhi NCR depends on the type of damage, sofa size, materials and amount of work involved. Replacing a single cushion is different from changing the upholstery or repairing a damaged wooden frame. The final cost also depends on the fabric and foam options you select. Contact ElaaInteriors with your requirements to discuss a suitable repair estimate.",
+            "The cost of sofa repair in Delhi NCR depends on the type of damage, sofa size, materials and amount of work involved. Replacing a single cushion is different from changing the upholstery or repairing a damaged wooden frame. The final cost also depends on the fabric and foam options you select. Contact Comfortify with your requirements to discuss a suitable repair estimate.",
         },
         {
           id: 3,
-          question: "Does ElaaInteriors provide sofa repair at home?",
+          question: "Does Comfortify provide sofa repair at home?",
           answer:
-            "ElaaInteriors can discuss on-site and workshop-based arrangements for sofa work. The suitable option depends on the type of repair, the condition of the sofa, the work required and the available space at your location. Share the details of your furniture with our team so the appropriate arrangement can be discussed before the work begins.",
+            "Comfortify can discuss on-site and workshop-based arrangements for sofa work. The suitable option depends on the type of repair, the condition of the sofa, the work required and the available space at your location. Share the details of your furniture with our team so the appropriate arrangement can be discussed before the work begins.",
         },
         {
           id: 4,
           question:
             "Do you provide sofa repair services in Noida and Greater Noida?",
           answer:
-            "Customers looking for sofa repair in Noida, Greater Noida and nearby areas can contact ElaaInteriors to discuss their requirements. Whether your sofa has damaged upholstery, flattened cushions, loose joints or a worn-out frame, our team can help you understand the possible repair options. Contact us to confirm availability for your specific locality and discuss the work required.",
+            "Customers looking for sofa repair in Noida, Greater Noida and nearby areas can contact Comfortify to discuss their requirements. Whether your sofa has damaged upholstery, flattened cushions, loose joints or a worn-out frame, our team can help you understand the possible repair options. Contact us to confirm availability for your specific locality and discuss the work required.",
         },
         {
           id: 5,
           question: "Can I get sofa repair services in Delhi and Gurugram?",
           answer:
-            "ElaaInteriors caters to furniture requirements across Delhi NCR, including customers in Delhi and Gurugram. You can contact our team for sofa repair, cushion and foam work, upholstery changes and other restoration requirements. Share your location and a brief description of the damage so we can discuss the available service arrangements.",
+            "Comfortify caters to furniture requirements across Delhi NCR, including customers in Delhi and Gurugram. You can contact our team for sofa repair, cushion and foam work, upholstery changes and other restoration requirements. Share your location and a brief description of the damage so we can discuss the available service arrangements.",
         },
         {
           id: 6,
-          question: "Does ElaaInteriors offer sofa repair in Ghaziabad?",
+          question: "Does Comfortify offer sofa repair in Ghaziabad?",
           answer:
-            "Customers in Ghaziabad can contact ElaaInteriors for sofa repair and upholstery requirements. Whether you need help with damaged fabric, uncomfortable seating or a sofa that requires structural attention, we can discuss the condition of your furniture and the suitable work involved. Service arrangements can be confirmed according to your location and repair requirements.",
+            "Customers in Ghaziabad can contact Comfortify for sofa repair and upholstery requirements. Whether you need help with damaged fabric, uncomfortable seating or a sofa that requires structural attention, we can discuss the condition of your furniture and the suitable work involved. Service arrangements can be confirmed according to your location and repair requirements.",
         },
         {
           id: 7,
@@ -1327,7 +1300,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Can I change the fabric of my old sofa during repair?",
           answer:
-            "Yes. A sofa fabric change can give old furniture a fresh appearance without requiring a completely new sofa. You can explore different upholstery fabrics, colours and textures with ElaaInteriors before choosing a suitable option. The condition of the existing cushions and frame should also be considered when planning the upholstery work.",
+            "Yes. A sofa fabric change can give old furniture a fresh appearance without requiring a completely new sofa. You can explore different upholstery fabrics, colours and textures with Comfortify before choosing a suitable option. The condition of the existing cushions and frame should also be considered when planning the upholstery work.",
         },
         {
           id: 10,
@@ -1347,7 +1320,7 @@ export const servicePageData: ServicePageData[] = [
           id: 12,
           question: "Do you repair leather and rexine sofas?",
           answer:
-            "Leather and rexine sofas need repair solutions suited to their particular surface material. The type of damage, such as peeling, cracking or worn upholstery, affects the work that may be possible. Share the material details and condition of your sofa with ElaaInteriors so the team can discuss suitable treatment and available options.",
+            "Leather and rexine sofas need repair solutions suited to their particular surface material. The type of damage, such as peeling, cracking or worn upholstery, affects the work that may be possible. Share the material details and condition of your sofa with Comfortify so the team can discuss suitable treatment and available options.",
         },
         {
           id: 13,
@@ -1371,7 +1344,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "Sofa Cum Bed Repair in Delhi NCR – Get Your Sofa Bed Working Smoothly Again",
       description:
-        "Is your sofa cum bed becoming difficult to open, refusing to fold properly or losing its comfort when used as a bed? ElaaInteriors provides sofa cum bed repair services across Delhi NCR, helping restore the functionality and comfort of your existing furniture. From damaged folding mechanisms and loose hinges to worn-out foam, mattress support and upholstery problems, we look at the issue before recommending the repair. Whether you use your sofa bed every day or bring it out whenever guests visit, our aim is to make it easier to use and more comfortable for both sitting and sleeping. We cater to furniture repair requirements across Delhi, Noida, Gurugram and Ghaziabad.",
+        "Is your sofa cum bed becoming difficult to open, refusing to fold properly or losing its comfort when used as a bed? Comfortify provides sofa cum bed repair services across Delhi NCR, helping restore the functionality and comfort of your existing furniture. From damaged folding mechanisms and loose hinges to worn-out foam, mattress support and upholstery problems, we look at the issue before recommending the repair. Whether you use your sofa bed every day or bring it out whenever guests visit, our aim is to make it easier to use and more comfortable for both sitting and sleeping. We cater to furniture repair requirements across Delhi, Noida, Gurugram and Ghaziabad.",
       backgroundImage: "/services/sofa-cum-bed-repair/hero-banner.jpg",
       backgroundAlt:
         "Smoothly restored sofa cum bed in a modern Delhi NCR living room",
@@ -1382,57 +1355,37 @@ export const servicePageData: ServicePageData[] = [
         "Sofa Cum Bed Repair for Smooth Folding and Comfortable Everyday Use",
       para: "A sofa cum bed has to do two jobs: provide comfortable seating during the day and turn into a practical sleeping space whenever needed. With regular use, its folding parts may become stiff, the sliding section may get stuck or the mattress may start losing its support. These problems can make the furniture difficult to use, even when the rest of the sofa is still in good condition. At ElaaInteriors, we address different sofa cum bed repair requirements, including mechanism issues, frame damage, cushion problems and upholstery wear. The repair is planned according to the condition and construction of your existing furniture.",
       cards: [
-        {
-          id: 1,
-          title: "Sofa Cum Bed Folding Mechanism & Hinge Repair",
-          para: "Does your sofa cum bed get stuck while folding or refuse to open into a proper sleeping position? The problem may be related to worn hinges, loose connections or a damaged folding mechanism. We assess the affected components and discuss the suitable repair or replacement work required to restore smoother movement. Proper alignment and fitting also help the sofa bed move more comfortably between its seating and sleeping positions.",
-          imageSrc: "/services/sofa-cum-bed-repair/folding-mechanism-repair.jpg",
-          tag: "Mechanism",
-        },
-        {
-          id: 2,
-          title: "Pull-Out Track & Roller Repair",
-          para: "Some sofa cum beds use a pull-out section that slides forward to create additional sleeping space. When the tracks become misaligned or the rollers get damaged, opening and closing the bed can become difficult. We assess the sliding arrangement and discuss the required repair to improve movement and alignment. The work may involve addressing loose fittings, damaged rollers or affected track components, depending on the mechanism used.",
-          imageSrc: "/services/sofa-cum-bed-repair/pull-out-track-repair.jpg",
-          tag: "Sliding",
-        },
-        {
-          id: 3,
-          title: "Sofa Cum Bed Frame & Structural Support Repair",
-          para: "A sofa cum bed needs a stable structure to support its seating and sleeping arrangements. Bent frame sections, loose joints or damaged wooden supports can affect its balance and make it feel unstable during use. We consider the existing frame construction and identify the affected sections before discussing suitable repair work. The aim is to improve the stability of the furniture while retaining the existing design wherever possible.",
-          imageSrc: "/services/sofa-cum-bed-repair/frame-support-repair.jpg",
-          tag: "Structural",
-        },
+  
         {
           id: 4,
           title: "Sofa Cum Bed Mattress & Foam Replacement",
           para: "When the sleeping surface becomes flat, uneven or uncomfortable, the foam or mattress padding may need attention. A sofa cum bed requires suitable cushioning that provides comfort when unfolded and works with its folding arrangement. We discuss available foam and cushioning options according to the mattress dimensions and seating requirements. This can help improve the comfort of both the sofa seats and the sleeping surface.",
-          imageSrc: "/services/sofa-cum-bed-repair/mattress-foam-replacement.jpg",
+imageSrc: "/services/sofa-cumbed/repair/Sofa%20Bed%20Mattress%20Upgrade%20Concept.png",
           tag: "Comfort",
         },
         {
           id: 5,
           title: "Sofa Cum Bed Fabric Change & Upholstery Repair",
           para: "Damaged fabric, loose stitching and worn-out upholstery can make an otherwise functional sofa cum bed look old. A fabric change or targeted upholstery repair can improve its appearance without requiring you to replace the entire furniture piece. Explore available fabric colours, textures and upholstery options with ElaaInteriors. The repair can be planned around the sofa's existing design, cushions and folding sections.",
-          imageSrc: "/services/sofa-cum-bed-repair/fabric-upholstery-repair.jpg",
+imageSrc: "/services/sofa-cumbed/repair/Sofa%20Bed%20Restoration%20Showcase.png",
           tag: "Refresh",
         },
         {
           id: 6,
           title: "Complete Sofa Cum Bed Repair & Restoration",
           para: "Sometimes the problem is not limited to one component. The folding mechanism may need attention, the mattress may have lost its support and the upholstery may also show signs of wear. In such cases, we consider the overall condition of your sofa cum bed and discuss the repairs that may be required across different sections. Our focus is to restore its everyday usefulness while making practical use of the existing furniture wherever possible.",
-          imageSrc: "/services/sofa-cum-bed-repair/complete-restoration.jpg",
+imageSrc: "/services/sofa-cumbed/repair/Sofa%20Bed%20Restoration_%20Before%20and%20After.png",
           tag: "Restoration",
         },
       ],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
-      h2_title: "Why Choose ElaaInteriors for Sofa Cum Bed Repair in Delhi NCR?",
+      h2_title: "Why Choose Comfortify for Sofa Cum Bed Repair in Delhi NCR?",
       para: "Repairing a sofa cum bed requires attention to more than its appearance. The folding mechanism should move properly, the supporting frame should remain stable and the sleeping surface should feel comfortable when opened. At ElaaInteriors, we first understand the problem and consider the condition of the furniture before discussing the repair. We offer on-site and workshop-based arrangements depending on the type of work and project requirements. If foam, fabric or other materials need replacement, you can explore the available options before making your selection. From mechanism fitting and structural repairs to mattress cushioning and upholstery finishing, we focus on the parts that affect how your sofa cum bed works every day. Our aim is to help you get more use from your existing furniture without making unnecessary changes.",
       imageSrc: "/services/sofa-cum-bed-repair/why-choose-us.jpg",
       imageTitleandAlt:
-        "Craftsman repairing the folding mechanism and upholstery of a sofa cum bed at an ElaaInteriors workshop.",
+        "Craftsman repairing the folding mechanism and upholstery of a sofa cum bed at an Comfortify workshop.",
       ctaLabel: "Contact Now",
       ctaHref: "/contact-us",
     },
@@ -1469,7 +1422,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: "same-mechanical-fault-support",
           title: "Support if the Same Mechanical Fault Returns",
-          para: "If the same folding, sliding or support-related problem reappears in a component repaired by ElaaInteriors during its applicable guarantee period, you can contact our team for an inspection. We will review the original repair and address the recurring issue according to the agreed coverage. This applies to the repaired fault, rather than unrelated damage or problems involving components that were not part of the original service.",
+          para: "If the same folding, sliding or support-related problem reappears in a component repaired by Comfortify during its applicable guarantee period, you can contact our team for an inspection. We will review the original repair and address the recurring issue according to the agreed coverage. This applies to the repaired fault, rather than unrelated damage or problems involving components that were not part of the original service.",
           imageSrc: "/services/sofa-cum-bed-repair/guarantee-support.jpg",
           imageAlt: "Technician inspecting folding and sliding mechanism alignment",
           highlights: ["Re-inspection support", "Original fault covered", "Job-sheet backed"],
@@ -1494,13 +1447,13 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find sofa cum bed repair services in Delhi NCR?",
           answer:
-            "ElaaInteriors provides sofa cum bed repair services for customers across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. We help with common problems such as damaged folding mechanisms, loose hinges, stuck sliding sections, frame issues, uncomfortable mattresses and worn upholstery. You can discuss the condition of your furniture with our team to understand the suitable repair options.",
+            "Comfortify provides sofa cum bed repair services for customers across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. We help with common problems such as damaged folding mechanisms, loose hinges, stuck sliding sections, frame issues, uncomfortable mattresses and worn upholstery. You can discuss the condition of your furniture with our team to understand the suitable repair options.",
         },
         {
           id: 2,
           question: "How much does sofa cum bed repair cost in Delhi NCR?",
           answer:
-            "The cost of sofa cum bed repair depends on the type of damage, the mechanism used, the parts that need attention and the materials required. A hinge repair may involve different work from replacing a pull-out track, repairing the frame or changing the mattress foam. Fabric replacement and upholstery work can also affect the overall cost. Contact ElaaInteriors with your requirements to discuss a suitable repair estimate.",
+            "The cost of sofa cum bed repair depends on the type of damage, the mechanism used, the parts that need attention and the materials required. A hinge repair may involve different work from replacing a pull-out track, repairing the frame or changing the mattress foam. Fabric replacement and upholstery work can also affect the overall cost. Contact Comfortify with your requirements to discuss a suitable repair estimate.",
         },
         {
           id: 3,
@@ -1542,20 +1495,20 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Can I change the fabric of my sofa cum bed during repair?",
           answer:
-            "Yes. You can discuss a sofa cum bed fabric change with ElaaInteriors if the existing upholstery has become faded, torn or worn. Different fabric colours, textures and finishes can be explored before selecting a suitable option. The work can be planned around the sofa's cushions, backrest and folding sections.",
+            "Yes. You can discuss a sofa cum bed fabric change with Comfortify if the existing upholstery has become faded, torn or worn. Different fabric colours, textures and finishes can be explored before selecting a suitable option. The work can be planned around the sofa's cushions, backrest and folding sections.",
         },
         {
           id: 9,
-          question: "Does ElaaInteriors provide sofa cum bed repair at home?",
+          question: "Does Comfortify provide sofa cum bed repair at home?",
           answer:
-            "ElaaInteriors can discuss on-site and workshop-based arrangements depending on the type of repair, the furniture's condition and the work involved. Some issues may be suitable for on-site attention, while repairs involving more extensive mechanism or structural work may require a workshop arrangement. Contact our team to understand which option is appropriate for your sofa cum bed.",
+            "Comfortify can discuss on-site and workshop-based arrangements depending on the type of repair, the furniture's condition and the work involved. Some issues may be suitable for on-site attention, while repairs involving more extensive mechanism or structural work may require a workshop arrangement. Contact our team to understand which option is appropriate for your sofa cum bed.",
         },
         {
           id: 10,
           question:
             "Do you provide sofa cum bed repair in Delhi, Noida, Gurugram and Ghaziabad?",
           answer:
-            "ElaaInteriors serves furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need help with a damaged folding mechanism, uncomfortable mattress, loose frame or upholstery replacement, you can contact our team to discuss the repair and confirm the available arrangement for your location.",
+            "Comfortify serves furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need help with a damaged folding mechanism, uncomfortable mattress, loose frame or upholstery replacement, you can contact our team to discuss the repair and confirm the available arrangement for your location.",
         },
         {
           id: 11,
@@ -1580,9 +1533,9 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 14,
           question:
-            "Does ElaaInteriors provide a guarantee after sofa cum bed repair?",
+            "Does Comfortify provide a guarantee after sofa cum bed repair?",
           answer:
-            "Yes. ElaaInteriors provides repair-specific assurance on materials used, fabric replaced and the particular components or areas repaired by our team, according to the agreed terms. If the same issue returns in a repaired area within its applicable guarantee period, you can contact us to have it inspected and addressed. The guarantee period and coverage are specified in the approved repair quotation or job sheet.",
+            "Yes. Comfortify provides repair-specific assurance on materials used, fabric replaced and the particular components or areas repaired by our team, according to the agreed terms. If the same issue returns in a repaired area within its applicable guarantee period, you can contact us to have it inspected and addressed. The guarantee period and coverage are specified in the approved repair quotation or job sheet.",
         },
       ],
     },
@@ -1593,7 +1546,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "Bed Repair in Delhi NCR – Restore Stability, Support and Comfort to Your Bed",
       description:
-        "Is your bed making noise, wobbling when you move or showing signs of damage around its frame? ElaaInteriors provides bed repair services in Delhi NCR to help restore the strength, stability and appearance of your existing furniture. From broken wooden frames and loose joints to damaged hydraulic storage systems, sagging bed bases and worn-out headboards, we look at the actual condition of your bed before recommending the repair. Whether you have a single bed, double bed, king-size bed or a storage bed, we focus on practical repair solutions that help make your bedroom furniture comfortable and dependable again. We cater to repair requirements across Delhi, Noida, Gurugram and Ghaziabad.",
+        "Is your bed making noise, wobbling when you move or showing signs of damage around its frame? Comfortify provides bed repair services in Delhi NCR to help restore the strength, stability and appearance of your existing furniture. From broken wooden frames and loose joints to damaged hydraulic storage systems, sagging bed bases and worn-out headboards, we look at the actual condition of your bed before recommending the repair. Whether you have a single bed, double bed, king-size bed or a storage bed, we focus on practical repair solutions that help make your bedroom furniture comfortable and dependable again. We cater to repair requirements across Delhi, Noida, Gurugram and Ghaziabad.",
       backgroundImage: "/services/bed-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored sturdy wooden bed with reinforced frame in a Delhi NCR bedroom",
@@ -1602,66 +1555,38 @@ export const servicePageData: ServicePageData[] = [
       eyebrow: "BED REPAIR & RESTORATION BY ELAAINTERIORS",
       h2_title:
         "Bed Repair Services That Bring Back Strength and Everyday Comfort",
-      para: "A damaged bed can affect more than the appearance of your bedroom. Loose joints may cause continuous noise, a weak base can make the mattress feel uneven, and a faulty hydraulic system can make storage difficult to access. Replacing the entire bed is not always necessary, especially when the problem is limited to a few repairable components. ElaaInteriors handles different bed repair requirements, including wooden frame restoration, storage mechanism repairs, headboard work and support reinforcement. We consider the construction and condition of your existing bed before discussing the work needed to make it stable and comfortable again.",
-      cards: [
-        {
-          id: 1,
-          title: "Wooden Bed Frame & Joint Repair",
-          para: "A wooden bed should have a firm frame that remains stable during everyday use. Over time, repeated movement, loose fittings or weakened joints can cause the structure to wobble, make noise or develop cracks. We examine the affected sections and discuss suitable repair work for damaged joints, side rails and supporting members. The aim is to strengthen the existing structure wherever possible instead of replacing the entire bed unnecessarily.",
-          imageSrc: "/services/bed-repair/wooden-frame-joint-repair.jpg",
-          tag: "Structural",
-        },
-        {
-          id: 2,
-          title: "Hydraulic Storage Bed Repair",
-          para: "When the hydraulic lift of a storage bed becomes difficult to operate, refuses to stay open or starts lowering unexpectedly, accessing the storage compartment can become inconvenient. The issue may involve the gas lift, hinges, mounting brackets or alignment of the lifting platform. We assess the mechanism and discuss the required repair or component replacement according to the bed's design. Proper fitting and alignment are important for the smooth operation of a hydraulic storage bed.",
-          imageSrc: "/services/bed-repair/hydraulic-storage-repair.jpg",
-          tag: "Mechanism",
-        },
-        {
-          id: 3,
-          title: "Bed Base, Slat & Support Repair",
-          para: "A mattress that dips in the middle or feels uneven may indicate a problem with the bed's underlying support. Broken wooden slats, a damaged plywood base or an inadequate centre support can affect how the mattress distributes weight. We inspect the support structure and identify the sections that need attention. Depending on the existing construction, the work may involve repairing the base, replacing damaged slats or improving the centre support.",
-          imageSrc: "/services/bed-repair/base-slat-support-repair.jpg",
-          tag: "Support",
-        },
-        {
-          id: 4,
-          title: "Bed Headboard & Footboard Repair",
-          para: "A loose headboard, cracked wooden panel or damaged footboard can make the bed look untidy and affect its stability. The problem may be caused by loose mounting points, damaged joints or worn-out fixing hardware. We consider the design and attachment of the existing panels before discussing suitable repairs. Whether the headboard needs reinforcement, refitting or attention to its upholstered section, the work is planned around the original bed structure.",
-          imageSrc: "/services/bed-repair/headboard-footboard-repair.jpg",
-          tag: "Restoration",
-        },
-        {
-          id: 5,
-          title: "Bed Legs, Fittings & Squeaking Repair",
-          para: "If your bed shakes, makes creaking sounds or feels uneven on the floor, the cause may be loose legs, fittings, bolts or frame connections. These problems should be checked rather than simply tightening random screws, because the noise may come from a different part of the structure. We look at the affected connections and discuss the adjustments or repairs required to improve the bed's stability and reduce unwanted movement.",
-          imageSrc: "/services/bed-repair/legs-fittings-squeaking-repair.jpg",
-          tag: "Stability",
-        },
-        {
-          id: 6,
-          title: "Bed Upholstery & Fabric Repair",
-          para: "Upholstered beds can develop torn fabric, loose stitching, worn padding or damaged sections around the headboard and side panels. These issues can make otherwise usable furniture look old and neglected. ElaaInteriors can discuss suitable upholstery repair and fabric replacement options according to the existing design. You can explore available material choices before deciding how you would like the repaired bed to look.",
-          imageSrc: "/services/bed-repair/upholstery-fabric-repair.jpg",
-          tag: "Refresh",
-        },
-        {
-          id: 7,
-          title: "Metal Bed Frame & Fitting Repair",
-          para: "Metal beds can develop loose bolt connections, unstable joints or damaged supporting sections after regular use. A frame that shifts or makes noise may need its fittings checked and affected components repaired. We consider the existing metal construction and the nature of the damage before discussing suitable work. The objective is to restore a stable connection between the frame components and make the bed more reliable for everyday use.",
-          imageSrc: "/services/bed-repair/metal-frame-fitting-repair.jpg",
-          tag: "Hardware",
-        },
-      ],
+      para: "A damaged bed can affect more than the appearance of your bedroom. Loose joints may cause continuous noise, a weak base can make the mattress feel uneven, and a faulty hydraulic system can make storage difficult to access. Replacing the entire bed is not always necessary, especially when the problem is limited to a few repairable components. Comfortify handles different bed repair requirements, including wooden frame restoration, storage mechanism repairs, headboard work and support reinforcement. We consider the construction and condition of your existing bed before discussing the work needed to make it stable and comfortable again.",
+     cards: [
+  {
+    id: 4,
+    title: "Bed Headboard & Footboard Repair",
+    para: "A loose headboard, cracked wooden panel or damaged footboard can make the bed look untidy and affect its stability. The problem may be caused by loose mounting points, damaged joints or worn-out fixing hardware. We consider the design and attachment of the existing panels before discussing suitable repairs. Whether the headboard needs reinforcement, refitting or attention to its upholstered section, the work is planned around the original bed structure.",
+    imageSrc: "/services/bed/repair/Bed%20Headboard%20&%20Footboard%20Repair.png",
+    tag: "Restoration",
+  },
+  {
+    id: 6,
+    title: "Bed Upholstery & Fabric Repair",
+    para: "Upholstered beds can develop torn fabric, loose stitching, worn padding or damaged sections around the headboard and side panels. These issues can make otherwise usable furniture look old and neglected. Comfortify can discuss suitable upholstery repair and fabric replacement options according to the existing design. You can explore available material choices before deciding how you would like the repaired bed to look.",
+    imageSrc: "/services/bed/repair/Upholstered%20and%20fabric%20Bed%20Repair%20Showcase.png",
+    tag: "Refresh",
+  },
+  {
+    id: 8,
+    title: "Complete Bed Repair & Restoration in Delhi NCR",
+    para: "Looking for reliable bed repair services in Delhi NCR? Whether your wooden bed frame wobbles, hydraulic storage lifts fail, or upholstery and polish look worn out, Comfortify provides end-to-end bed restoration across Delhi, Noida, Gurgaon, Ghaziabad, and Faridabad. From structural joint reinforcement and slat replacement to fabric reupholstery and wood polishing, we restore your existing bed's strength, comfort, and finish at your doorstep.",
+    imageSrc: "/services/bed/repair/complete%20bed%20repair.png",
+    tag: "Restoration",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
-      h2_title: "Why Choose ElaaInteriors for Bed Repair in Delhi NCR?",
+      h2_title: "Why Choose Comfortify for Bed Repair in Delhi NCR?",
       para: "A bed needs to remain stable night after night, so a repair should address the actual reason behind the problem rather than just hide its symptoms. At ElaaInteriors, we look at the condition of the frame, joints, base and supporting components before discussing the work. You can understand which parts need attention and explore available material options when replacement components or upholstery are required. Depending on the repair and site conditions, work can be arranged on-site or through our workshop. We pay attention to proper fitting, structural support and finishing so that the repaired sections work with the rest of your bed. Whether you are dealing with a noisy wooden bed, a damaged storage bed or a loose headboard, our focus is on making your existing furniture useful and dependable again.",
       imageSrc: "/services/bed-repair/why-choose-us.jpg",
       imageTitleandAlt:
-        "Craftsman inspecting and repairing the wooden frame and support joints of a bed at an ElaaInteriors workshop.",
+        "Craftsman inspecting and repairing the wooden frame and support joints of a bed at an Comfortify workshop.",
       ctaLabel: "Contact Now",
       ctaHref: "/contact-us",
     },
@@ -1706,7 +1631,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: "same-bed-repair-issue",
           title: "Support if the Same Bed Repair Issue Returns",
-          para: "If the same fault develops again in a particular area repaired by ElaaInteriors during its applicable guarantee period, contact our team for an inspection. We will review the original repair and address the recurring issue according to the coverage agreed in your repair quotation or job sheet. This applies to the original repaired fault and does not automatically include unrelated damage, newly affected components or problems caused by accidental damage or misuse.",
+          para: "If the same fault develops again in a particular area repaired by Comfortify during its applicable guarantee period, contact our team for an inspection. We will review the original repair and address the recurring issue according to the coverage agreed in your repair quotation or job sheet. This applies to the original repaired fault and does not automatically include unrelated damage, newly affected components or problems caused by accidental damage or misuse.",
           imageSrc: "/services/bed-repair/guarantee-support.jpg",
           imageAlt: "Technician inspecting repaired bed joints and platform alignment",
           highlights: ["Re-inspection support", "Original fault covered", "Job-sheet backed"],
@@ -1730,13 +1655,13 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find reliable bed repair services in Delhi NCR?",
           answer:
-            "ElaaInteriors provides bed repair services for customers across Delhi NCR. We help with common problems such as broken wooden frames, loose joints, damaged bed supports, faulty hydraulic storage mechanisms and worn-out headboards. Whether you have a single bed, double bed or king-size bed, you can discuss its condition and repair requirements with our team to explore suitable solutions.",
+            "Comfortify provides bed repair services for customers across Delhi NCR. We help with common problems such as broken wooden frames, loose joints, damaged bed supports, faulty hydraulic storage mechanisms and worn-out headboards. Whether you have a single bed, double bed or king-size bed, you can discuss its condition and repair requirements with our team to explore suitable solutions.",
         },
         {
           id: 2,
           question: "How much does bed repair cost in Delhi NCR?",
           answer:
-            "The cost of bed repair in Delhi NCR depends on the type of bed, the extent of the damage and the materials or components required. Repairing a loose joint may involve different work from replacing a hydraulic lift, reinforcing the frame or changing the headboard upholstery. The overall cost also depends on the amount of labour and replacement material involved. Contact ElaaInteriors with your requirements to discuss a suitable repair estimate.",
+            "The cost of bed repair in Delhi NCR depends on the type of bed, the extent of the damage and the materials or components required. Repairing a loose joint may involve different work from replacing a hydraulic lift, reinforcing the frame or changing the headboard upholstery. The overall cost also depends on the amount of labour and replacement material involved. Contact Comfortify with your requirements to discuss a suitable repair estimate.",
         },
         {
           id: 3,
@@ -1748,7 +1673,7 @@ export const servicePageData: ServicePageData[] = [
           id: 4,
           question: "Do you provide hydraulic storage bed repair in Delhi NCR?",
           answer:
-            "Yes. ElaaInteriors can discuss hydraulic storage bed repair requirements involving faulty lifting components, damaged hinges, loose mounting points and alignment problems. If your storage bed is difficult to open, refuses to stay raised or does not close properly, the lifting arrangement should be checked to identify the cause before deciding on the repair.",
+            "Yes. Comfortify can discuss hydraulic storage bed repair requirements involving faulty lifting components, damaged hinges, loose mounting points and alignment problems. If your storage bed is difficult to open, refuses to stay raised or does not close properly, the lifting arrangement should be checked to identify the cause before deciding on the repair.",
         },
         {
           id: 5,
@@ -1777,16 +1702,16 @@ export const servicePageData: ServicePageData[] = [
         },
         {
           id: 9,
-          question: "Does ElaaInteriors provide bed repair at home?",
+          question: "Does Comfortify provide bed repair at home?",
           answer:
-            "ElaaInteriors can discuss on-site and workshop-based arrangements depending on the type of damage and the work involved. Some repairs may be suitable for completion at your location, while more extensive structural or finishing work may require a workshop arrangement. Share the problem and your location with our team to understand the suitable option.",
+            "Comfortify can discuss on-site and workshop-based arrangements depending on the type of damage and the work involved. Some repairs may be suitable for completion at your location, while more extensive structural or finishing work may require a workshop arrangement. Share the problem and your location with our team to understand the suitable option.",
         },
         {
           id: 10,
           question:
             "Do you provide wooden bed repair for single, double, queen and king-size beds?",
           answer:
-            "Yes. You can contact ElaaInteriors regarding repair requirements for different bed sizes, including single, double, queen-size and king-size beds. The repair approach depends on the design, construction and damaged components rather than the size alone. We can discuss the frame, base, headboard and support issues according to your existing furniture.",
+            "Yes. You can contact Comfortify regarding repair requirements for different bed sizes, including single, double, queen-size and king-size beds. The repair approach depends on the design, construction and damaged components rather than the size alone. We can discuss the frame, base, headboard and support issues according to your existing furniture.",
         },
         {
           id: 11,
@@ -1806,13 +1731,13 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Do you provide bed repair services in Delhi, Noida, Gurugram and Ghaziabad?",
           answer:
-            "ElaaInteriors caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need wooden bed frame repair, hydraulic storage bed repair, headboard work or support reinforcement, you can contact our team to discuss your requirements and confirm the available service arrangement for your location.",
+            "Comfortify caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need wooden bed frame repair, hydraulic storage bed repair, headboard work or support reinforcement, you can contact our team to discuss your requirements and confirm the available service arrangement for your location.",
         },
         {
           id: 14,
-          question: "Does ElaaInteriors provide a guarantee after bed repair?",
+          question: "Does Comfortify provide a guarantee after bed repair?",
           answer:
-            "Yes. ElaaInteriors provides repair-specific assurance on materials supplied, replacement fittings and the particular sections repaired by our team, according to the agreed terms. If the same issue returns in a repaired area within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered components are specified in the approved repair quotation or job sheet.",
+            "Yes. Comfortify provides repair-specific assurance on materials supplied, replacement fittings and the particular sections repaired by our team, according to the agreed terms. If the same issue returns in a repaired area within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered components are specified in the approved repair quotation or job sheet.",
         },
       ],
     },
@@ -1823,7 +1748,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "High Back Chair Repair in Delhi NCR – Restore Comfort, Support and a Fresh Look",
       description:
-        "Has your high back chair become uncomfortable, lost its cushioning or started showing signs of wear? ElaaInteriors provides high back chair repair services in Delhi NCR, helping restore chairs that deserve more use rather than unnecessary replacement. From flattened seat and backrest foam to torn upholstery, loose armrests and damaged wooden frames, we look at the condition of your chair before recommending the repair. Whether it is a high-back upholstered chair for your living space or an executive-style chair used every day, we focus on bringing back its comfort, appearance and proper support. Our services cater to customers across Delhi, Noida, Gurugram and Ghaziabad.",
+        "Has your high back chair become uncomfortable, lost its cushioning or started showing signs of wear? Comfortify provides high back chair repair services in Delhi NCR, helping restore chairs that deserve more use rather than unnecessary replacement. From flattened seat and backrest foam to torn upholstery, loose armrests and damaged wooden frames, we look at the condition of your chair before recommending the repair. Whether it is a high-back upholstered chair for your living space or an executive-style chair used every day, we focus on bringing back its comfort, appearance and proper support. Our services cater to customers across Delhi, Noida, Gurugram and Ghaziabad.",
       backgroundImage: "/services/highback-chair-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored upholstered high back chair in a modern Delhi NCR living space",
@@ -1832,72 +1757,39 @@ export const servicePageData: ServicePageData[] = [
       eyebrow: "HIGH BACK CHAIR REPAIR & RESTORATION BY ELAAINTERIORS",
       h2_title:
         "High Back Chair Repair That Brings Back Comfort and Proper Support",
-      para: "A high back chair should provide comfortable seating with proper support for both your back and shoulders. With regular use, its cushioning can become flat, the upholstery may start wearing out and the frame or armrests can develop loose connections. These problems affect how the chair feels as well as its overall appearance. ElaaInteriors handles different high back chair repair requirements, including backrest restoration, foam replacement, upholstery changes and structural repairs. We consider the chair's design and existing condition before discussing the work and materials needed.",
+      para: "A high back chair should provide comfortable seating with proper support for both your back and shoulders. With regular use, its cushioning can become flat, the upholstery may start wearing out and the frame or armrests can develop loose connections. These problems affect how the chair feels as well as its overall appearance. Comfortify handles different high back chair repair requirements, including backrest restoration, foam replacement, upholstery changes and structural repairs. We consider the chair's design and existing condition before discussing the work and materials needed.",
       cards: [
-        {
-          id: 1,
-          title: "High Back Chair Backrest Repair & Cushion Replacement",
-          para: "The backrest is one of the most important parts of a high-back chair, providing support across a larger seating area. If its padding becomes flat, uneven or uncomfortable, the chair may no longer feel the way it used to. We assess the existing cushioning and discuss suitable foam and padding options for the backrest. The repair is planned around the chair's original shape so that its appearance and seating support remain properly balanced.",
-          imageSrc:
-            "/services/highback-chair-repair/backrest-cushion-repair.jpg",
-          tag: "Back Support",
-        },
-        {
-          id: 2,
-          title: "High Back Chair Seat Foam & Padding Replacement",
-          para: "A seat that has become hard, sagging or uncomfortable can make even a well-designed high-back chair difficult to use. This often happens when the original foam loses its shape after prolonged use. We examine the seat padding and discuss suitable replacement foam according to the chair's construction and desired seating feel. Properly fitted cushioning can help bring back a more comfortable sitting experience.",
-          imageSrc: "/services/highback-chair-repair/seat-foam-replacement.jpg",
-          tag: "Comfort",
-        },
-        {
-          id: 3,
-          title: "High Back Chair Fabric Change & Upholstery Repair",
-          para: "Faded fabric, torn corners and worn-out upholstery can make a chair look older than the rest of your furniture. A fabric change is a practical way to refresh its appearance while retaining the existing frame. ElaaInteriors offers upholstery repair and fabric replacement options that can be discussed according to your preferred colours, textures and finishes. The work can include the seat, backrest, sides and other upholstered sections as required.",
-          imageSrc:
-            "/services/highback-chair-repair/fabric-upholstery-repair.jpg",
-          tag: "Refresh",
-        },
-        {
-          id: 4,
-          title: "Wooden High Back Chair Frame & Joint Repair",
-          para: "A high-back chair depends on a stable frame to support its seat, backrest and armrests. Loose joints, cracked wooden sections or damaged connections can make it wobble and affect its overall strength. We inspect the affected parts and discuss appropriate repair work according to the existing construction. Wherever practical, the focus is on restoring the original structure rather than changing the entire chair.",
-          imageSrc:
-            "/services/highback-chair-repair/wooden-frame-joint-repair.jpg",
-          tag: "Structural",
-        },
-        {
-          id: 5,
-          title: "High Back Chair Armrest & Side Support Repair",
-          para: "Armrests and side supports contribute to the overall comfort and stability of a high-back chair. With everyday use, their joints can loosen, wooden sections may develop damage or the padding and upholstery can start wearing out. We look at the affected areas and discuss suitable repairs, including tightening, reinforcement, cushioning work or upholstery replacement where required.",
-          imageSrc:
-            "/services/highback-chair-repair/armrest-side-support-repair.jpg",
-          tag: "Stability",
-        },
-        {
-          id: 6,
-          title: "Executive High Back Chair Mechanism & Base Repair",
-          para: "Executive-style high-back chairs may include adjustable height, reclining support, tilt mechanisms and revolving bases. Problems with these components can make the chair difficult to adjust, unstable or uncomfortable during use. Depending on the chair model and repair requirements, we can discuss suitable attention to the affected mechanism, fittings or supporting components. The specific repair is determined by the chair's construction and the availability of compatible parts.",
-          imageSrc:
-            "/services/highback-chair-repair/executive-mechanism-base-repair.jpg",
-          tag: "Mechanism",
-        },
-        {
-          id: 7,
-          title: "Complete High Back Chair Restoration",
-          para: "Sometimes a chair requires more than one type of repair. The backrest may have lost its padding, the seat fabric may be torn and the wooden frame may also need attention. Instead of treating each visible issue separately, we consider the overall condition of the chair and discuss the work required across its different sections. This helps plan a more complete restoration while retaining the existing design wherever possible.",
-          imageSrc: "/services/highback-chair-repair/complete-restoration.jpg",
-          tag: "Restoration",
-        },
-      ],
+  {
+    id: 2,
+    title: "High Back Chair Seat Foam & Padding Replacement",
+    para: "A seat that has become hard, sagging or uncomfortable can make even a well-designed high-back chair difficult to use. This often happens when the original foam loses its shape after prolonged use. We examine the seat padding and discuss suitable replacement foam according to the chair's construction and desired seating feel. Properly fitted cushioning can help bring back a more comfortable sitting experience.",
+    imageSrc: "/services/highback-chairs/repair/Wingback%20Chair%20Restoration.png",
+    tag: "Comfort",
+  },
+  {
+    id: 3,
+    title: "High Back Chair Fabric Change & Upholstery Repair",
+    para: "Faded fabric, torn corners and worn-out upholstery can make a chair look older than the rest of your furniture. A fabric change is a practical way to refresh its appearance while retaining the existing frame. Comfortify offers upholstery repair and fabric replacement options that can be discussed according to your preferred colours, textures and finishes. The work can include the seat, backrest, sides and other upholstered sections as required.",
+    imageSrc: "/services/highback-chairs/repair/Wingback%20Chair%20Restoration%20fabric_change.png",
+    tag: "Refresh",
+  },
+  {
+    id: 7,
+    title: "Complete High Back Chair Restoration",
+    para: "Sometimes a chair requires more than one type of repair. The backrest may have lost its padding, the seat fabric may be torn and the wooden frame may also need attention. Instead of treating each visible issue separately, we consider the overall condition of the chair and discuss the work required across its different sections. This helps plan a more complete restoration while retaining the existing design wherever possible.",
+    imageSrc: "/services/highback-chairs/repair/Vintage%20Chair%20Restoration_%20Before%20and%20After.png",
+    tag: "Restoration",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
       h2_title:
-        "Why Choose ElaaInteriors for High Back Chair Repair in Delhi NCR?",
+        "Why Choose Comfortify for High Back Chair Repair in Delhi NCR?",
       para: "A high-back chair needs careful attention because its comfort depends on how the seat, backrest, frame and armrests work together. At ElaaInteriors, we consider these parts before recommending a repair, so the work addresses the actual condition of your chair rather than only its visible wear. You can explore available fabrics, foam and upholstery materials before choosing what suits your requirements. Depending on the chair's construction and the work involved, on-site or workshop-based repair arrangements can also be discussed. From refreshing old upholstery to restoring damaged cushioning and strengthening loose frame connections, our focus is to make your existing chair comfortable, presentable and suitable for continued use.",
       imageSrc: "/services/highback-chair-repair/why-choose-us.jpg",
       imageTitleandAlt:
-        "Craftsman restoring the backrest cushioning and upholstery of a high-back chair at an ElaaInteriors workshop.",
+        "Craftsman restoring the backrest cushioning and upholstery of a high-back chair at an Comfortify workshop.",
       ctaLabel: "Contact Now",
       ctaHref: "/contact-us",
     },
@@ -1924,7 +1816,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: "fabric-replacement-upholstery",
           title: "Guarantee on Fabric Replacement & Upholstery Fitting",
-          para: "A fabric change involves more than selecting a new colour. The material needs to be measured, cut, stitched and fitted around the chair's backrest, seat and other upholstered sections. When ElaaInteriors supplies new fabric and completes the upholstery work, the applicable guarantee covers the replacement material and fitting carried out by our team, subject to the agreed terms.",
+          para: "A fabric change involves more than selecting a new colour. The material needs to be measured, cut, stitched and fitted around the chair's backrest, seat and other upholstered sections. When Comfortify supplies new fabric and completes the upholstery work, the applicable guarantee covers the replacement material and fitting carried out by our team, subject to the agreed terms.",
           imageSrc:
             "/services/highback-chair-repair/guarantee-fabric-upholstery.jpg",
           imageAlt:
@@ -1952,7 +1844,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: "executive-chair-mechanism",
           title: "Assurance on Executive Chair Mechanism Repairs",
-          para: "Where an executive high-back chair includes adjustable or reclining components, problems may occur with the mechanism, fittings or supporting base. If ElaaInteriors repairs or replaces any of these components, the applicable guarantee relates to the specific parts supplied and work completed by our team. Coverage depends on the chair model and the components included in the approved repair.",
+          para: "Where an executive high-back chair includes adjustable or reclining components, problems may occur with the mechanism, fittings or supporting base. If Comfortify repairs or replaces any of these components, the applicable guarantee relates to the specific parts supplied and work completed by our team. Coverage depends on the chair model and the components included in the approved repair.",
           imageSrc:
             "/services/highback-chair-repair/guarantee-executive-mechanism.jpg",
           imageAlt:
@@ -1966,7 +1858,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: "same-chair-repair-issue",
           title: "Support if the Same Chair Repair Issue Returns",
-          para: "If the same problem develops again in a particular section repaired by ElaaInteriors during its applicable guarantee period, you can contact us for an inspection. We will review the original work and address the recurring issue according to the coverage recorded in your repair quotation or job sheet. This applies to the original repaired fault and does not automatically include new damage, unrelated components or problems caused by accidental damage or misuse.",
+          para: "If the same problem develops again in a particular section repaired by Comfortify during its applicable guarantee period, you can contact us for an inspection. We will review the original work and address the recurring issue according to the coverage recorded in your repair quotation or job sheet. This applies to the original repaired fault and does not automatically include new damage, unrelated components or problems caused by accidental damage or misuse.",
           imageSrc: "/services/highback-chair-repair/guarantee-support.jpg",
           imageAlt:
             "Craftsman inspecting repaired backrest and frame alignment on a high back chair",
@@ -1996,14 +1888,14 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find high back chair repair services in Delhi NCR?",
           answer:
-            "ElaaInteriors provides high back chair repair services for customers across Delhi NCR. We help with problems such as damaged backrest cushioning, worn-out seat foam, torn upholstery, loose armrests and wooden frame damage. Whether you have an upholstered high-back chair or an executive-style chair, you can discuss its condition and repair requirements with our team.",
+            "Comfortify provides high back chair repair services for customers across Delhi NCR. We help with problems such as damaged backrest cushioning, worn-out seat foam, torn upholstery, loose armrests and wooden frame damage. Whether you have an upholstered high-back chair or an executive-style chair, you can discuss its condition and repair requirements with our team.",
         },
         {
           id: 2,
           question:
             "How much does high back chair repair cost in Delhi NCR?",
           answer:
-            "The cost of high back chair repair depends on the chair's construction, the extent of damage and the materials required. Replacing seat foam may involve different work from changing the backrest upholstery or repairing a damaged wooden frame. The fabric selected, quantity of foam and labour involved can also affect the quotation. Contact ElaaInteriors with your chair's requirements to discuss a suitable repair estimate.",
+            "The cost of high back chair repair depends on the chair's construction, the extent of damage and the materials required. Replacing seat foam may involve different work from changing the backrest upholstery or repairing a damaged wooden frame. The fabric selected, quantity of foam and labour involved can also affect the quotation. Contact Comfortify with your chair's requirements to discuss a suitable repair estimate.",
         },
         {
           id: 3,
@@ -2041,7 +1933,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Do you repair high back executive and revolving chairs?",
           answer:
-            "ElaaInteriors can discuss executive high-back chair repairs according to their construction and the type of issue. This may include upholstery, seat and backrest foam, armrests and certain structural components. Chairs with hydraulic lifts, tilt mechanisms or revolving bases require compatible replacement parts and should be assessed before confirming the repair.",
+            "Comfortify can discuss executive high-back chair repairs according to their construction and the type of issue. This may include upholstery, seat and backrest foam, armrests and certain structural components. Chairs with hydraulic lifts, tilt mechanisms or revolving bases require compatible replacement parts and should be assessed before confirming the repair.",
         },
         {
           id: 9,
@@ -2053,9 +1945,9 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 10,
           question:
-            "Does ElaaInteriors provide high back chair repair in Delhi, Noida, Gurugram and Ghaziabad?",
+            "Does Comfortify provide high back chair repair in Delhi, Noida, Gurugram and Ghaziabad?",
           answer:
-            "ElaaInteriors caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need backrest cushioning, upholstery replacement, wooden frame work or other chair repairs, contact our team to discuss your location and confirm the available service arrangement.",
+            "Comfortify caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need backrest cushioning, upholstery replacement, wooden frame work or other chair repairs, contact our team to discuss your location and confirm the available service arrangement.",
         },
         {
           id: 11,
@@ -2068,7 +1960,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Do you repair leather and leatherette high back chairs?",
           answer:
-            "Leather and leatherette chairs can be assessed for peeling, cracking, torn surfaces and damaged upholstery sections. Depending on the material's condition and the extent of wear, suitable repair or replacement options can be discussed. You can share the chair's condition with ElaaInteriors to understand the available upholstery solutions.",
+            "Leather and leatherette chairs can be assessed for peeling, cracking, torn surfaces and damaged upholstery sections. Depending on the material's condition and the extent of wear, suitable repair or replacement options can be discussed. You can share the chair's condition with Comfortify to understand the available upholstery solutions.",
         },
         {
           id: 13,
@@ -2079,9 +1971,9 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 14,
           question:
-            "Does ElaaInteriors provide a guarantee after high back chair repair?",
+            "Does Comfortify provide a guarantee after high back chair repair?",
           answer:
-            "Yes. ElaaInteriors provides repair-specific assurance on replacement materials, upholstery work and the particular components repaired by our team, according to the agreed terms. If the same problem returns in a repaired section within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered work are specified in the approved repair quotation or job sheet.",
+            "Yes. Comfortify provides repair-specific assurance on replacement materials, upholstery work and the particular components repaired by our team, according to the agreed terms. If the same problem returns in a repaired section within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered work are specified in the approved repair quotation or job sheet.",
         },
       ],
     },
@@ -2092,7 +1984,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "Dining Chair Repair in Delhi NCR – Restore Comfort, Strength and a Better Finish",
       description:
-        "Are your dining chairs becoming wobbly, showing signs of damaged upholstery or losing their original comfort? ElaaInteriors provides dining chair repair services in Delhi NCR, helping restore the furniture you use every day. From loose wooden legs and damaged joints to worn-out seat foam, torn fabric, broken backrests and surface scratches, we address different repair requirements according to the condition of your chairs. Whether you need attention for one damaged chair or want to refresh an entire dining set, we focus on practical repairs that bring back stability, comfortable seating and a neat appearance. Our services cater to customers across Delhi, Noida, Gurugram and Ghaziabad.",
+        "Are your dining chairs becoming wobbly, showing signs of damaged upholstery or losing their original comfort? Comfortify provides dining chair repair services in Delhi NCR, helping restore the furniture you use every day. From loose wooden legs and damaged joints to worn-out seat foam, torn fabric, broken backrests and surface scratches, we address different repair requirements according to the condition of your chairs. Whether you need attention for one damaged chair or want to refresh an entire dining set, we focus on practical repairs that bring back stability, comfortable seating and a neat appearance. Our services cater to customers across Delhi, Noida, Gurugram and Ghaziabad.",
       backgroundImage: "/services/dining-chair-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored wooden and upholstered dining chairs around a dining table in Delhi NCR",
@@ -2101,82 +1993,39 @@ export const servicePageData: ServicePageData[] = [
       eyebrow: "DINING CHAIR REPAIR & RESTORATION BY ELAAINTERIORS",
       h2_title:
         "Dining Chair Repair That Makes Your Seating Comfortable and Dependable Again",
-      para: "Dining chairs go through regular use, from everyday family meals to long conversations around the table. Over time, their joints can loosen, wooden legs may become unstable and upholstered seats can lose their cushioning. A chair that rocks on the floor or feels uncomfortable does not always need to be replaced. ElaaInteriors looks at the individual parts of your dining chairs to understand whether they need structural work, cushioning replacement, upholstery attention or a fresh finish. We also consider how the chairs look together, especially when several pieces from the same dining set need repair.",
+      para: "Dining chairs go through regular use, from everyday family meals to long conversations around the table. Over time, their joints can loosen, wooden legs may become unstable and upholstered seats can lose their cushioning. A chair that rocks on the floor or feels uncomfortable does not always need to be replaced. Comfortify looks at the individual parts of your dining chairs to understand whether they need structural work, cushioning replacement, upholstery attention or a fresh finish. We also consider how the chairs look together, especially when several pieces from the same dining set need repair.",
       cards: [
-        {
-          id: 1,
-          title: "Wooden Dining Chair Leg & Frame Repair",
-          para: "A dining chair should stand firmly on the floor without rocking or shifting whenever someone sits down. Broken legs, cracked wooden sections and damaged frame connections can affect its stability and make everyday use uncomfortable. We examine the affected parts and discuss suitable repair or replacement work according to the chair's construction. The focus is on restoring its balance and strength while retaining the original shape and design wherever practical.",
-          imageSrc:
-            "/services/dining-chair-repair/wooden-leg-frame-repair.jpg",
-          tag: "Structural",
-        },
-        {
-          id: 2,
-          title: "Loose Dining Chair Joint & Backrest Repair",
-          para: "Repeated movement can loosen the connections between a chair's legs, seat and backrest. You may notice creaking sounds, movement in the backrest or a chair that feels less sturdy than the others around your dining table. We assess the affected joints and discuss the necessary tightening, rejoining or structural reinforcement. The repair is planned around the existing construction so that the chair feels more stable during everyday seating.",
-          imageSrc:
-            "/services/dining-chair-repair/loose-joint-backrest-repair.jpg",
-          tag: "Stability",
-        },
-        {
-          id: 3,
-          title: "Dining Chair Seat Foam & Cushion Replacement",
-          para: "A dining chair seat that feels hard, flat or uneven can make even a short meal uncomfortable. The original padding may have compressed after prolonged use or the seat cushion may have lost its shape. We examine the existing cushioning and discuss suitable foam and padding options according to the chair's design. Properly fitted replacement foam can improve the seating feel without changing the overall appearance of the chair.",
-          imageSrc:
-            "/services/dining-chair-repair/seat-foam-cushion-replacement.jpg",
-          tag: "Comfort",
-        },
-        {
-          id: 4,
-          title: "Dining Chair Fabric Change & Upholstery Repair",
-          para: "Stained, faded or torn upholstery can make a complete dining set look worn, even when its wooden frames are still in good condition. A fabric change offers a way to refresh the seating while retaining the existing chairs. ElaaInteriors can discuss available upholstery materials, colours and textures according to your dining room and furniture style. The work may include removing the old covering, preparing the seat and fitting the selected fabric with neat stitching and finishing.",
-          imageSrc:
-            "/services/dining-chair-repair/fabric-upholstery-repair.jpg",
-          tag: "Refresh",
-        },
-        {
-          id: 5,
-          title: "Cane & Rattan Dining Chair Seat Repair",
-          para: "Cane and rattan detailing can give dining chairs a distinctive appearance, but woven sections may loosen, break or lose their original shape with regular use. Depending on the chair design and the extent of damage, we can discuss repair or replacement of the affected woven sections. The aim is to restore the seat or backrest while maintaining the natural look and character of the original furniture.",
-          imageSrc:
-            "/services/dining-chair-repair/cane-rattan-seat-repair.jpg",
-          tag: "Handwoven",
-        },
-        {
-          id: 6,
-          title: "Dining Chair Backrest & Armrest Restoration",
-          para: "A damaged backrest or loose armrest can affect both the appearance and usability of a dining chair. Wooden panels, decorative spindles and supporting connections may become loose, while upholstered sections can develop worn padding or torn covers. We consider the chair's design and discuss the required structural, cushioning or upholstery work to bring the affected areas back into better condition.",
-          imageSrc:
-            "/services/dining-chair-repair/backrest-armrest-restoration.jpg",
-          tag: "Restoration",
-        },
-        {
-          id: 7,
-          title: "Dining Chair Wood Polishing & Surface Refinishing",
-          para: "Scratches, faded polish, dull patches and surface marks can take away from the appearance of wooden dining chairs. Refinishing can help improve the look of the existing wood without changing the entire furniture piece. Depending on the current finish and surface condition, we can discuss suitable polishing and touch-up options to bring the chairs closer to the appearance of the rest of your dining furniture.",
-          imageSrc:
-            "/services/dining-chair-repair/wood-polishing-refinishing.jpg",
-          tag: "Refinishing",
-        },
-        {
-          id: 8,
-          title: "Complete Dining Chair Set Repair & Restoration",
-          para: "When several chairs around the same dining table start showing signs of wear, repairing them together can help maintain a consistent appearance. Some may need joint tightening, others may require new seat padding or fabric replacement, while a few may need attention to their wooden finish. We consider the requirements of the complete set and discuss the work needed for each chair. This helps create a more coordinated result instead of leaving one repaired chair looking noticeably different from the rest.",
-          imageSrc:
-            "/services/dining-chair-repair/complete-set-restoration.jpg",
-          tag: "Full Set",
-        },
-      ],
+  {
+    id: 3,
+    title: "Dining Chair Seat Foam & Cushion Replacement",
+    para: "A dining chair seat that feels hard, flat or uneven can make even a short meal uncomfortable. The original padding may have compressed after prolonged use or the seat cushion may have lost its shape. We examine the existing cushioning and discuss suitable foam and padding options according to the chair's design. Properly fitted replacement foam can improve the seating feel without changing the overall appearance of the chair.",
+    imageSrc: "/services/dining/repair/Chair%20Cushion%20Restoration%20Guide.png",
+    tag: "Comfort",
+  },
+  {
+    id: 4,
+    title: "Dining Chair Fabric Change & Upholstery Repair",
+    para: "Stained, faded or torn upholstery can make a complete dining set look worn, even when its wooden frames are still in good condition. A fabric change offers a way to refresh the seating while retaining the existing chairs. Comfortify can discuss available upholstery materials, colours and textures according to your dining room and furniture style. The work may include removing the old covering, preparing the seat and fitting the selected fabric with neat stitching and finishing.",
+    imageSrc: "/services/dining/repair/Chair%20Upholstery%20Transformation%20Guide.png",
+    tag: "Refresh",
+  },
+  {
+    id: 8,
+    title: "Complete Dining Chair Set Repair & Restoration",
+    para: "When several chairs around the same dining table start showing signs of wear, repairing them together can help maintain a consistent appearance. Some may need joint tightening, others may require new seat padding or fabric replacement, while a few may need attention to their wooden finish. We consider the requirements of the complete set and discuss the work needed for each chair. This helps create a more coordinated result instead of leaving one repaired chair looking noticeably different from the rest.",
+    imageSrc: "/services/dining/repair/Dining%20Chair%20Restoration_%20Before%20&%20After.png",
+    tag: "Full Set",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
       h2_title:
-        "Why Choose ElaaInteriors for Dining Chair Repair in Delhi NCR?",
+        "Why Choose Comfortify for Dining Chair Repair in Delhi NCR?",
       para: "Dining chairs are usually used as a set, so their repair should consider both individual comfort and the overall appearance of your dining area. At ElaaInteriors, we look beyond the visible damage and consider the frame, joints, seat padding, backrest and upholstery before discussing suitable work. You can explore available foam and fabric options when materials need replacement, while the repair can be planned around the existing chair design. We also take the number of chairs and their individual condition into account, which is especially useful when an entire dining set needs attention. Depending on the type of repair and site requirements, on-site or workshop-based arrangements can be discussed. Our aim is to help you continue using your existing dining furniture with better stability, comfort and finishing.",
       imageSrc: "/services/dining-chair-repair/why-choose-us.jpg",
       imageTitleandAlt:
-        "Craftsman repairing a wooden dining chair joint and restoring its upholstered seat at an ElaaInteriors workshop.",
+        "Craftsman repairing a wooden dining chair joint and restoring its upholstered seat at an Comfortify workshop.",
       ctaLabel: "Contact Now",
       ctaHref: "/contact-us",
     },
@@ -2244,7 +2093,7 @@ export const servicePageData: ServicePageData[] = [
         {
           id: "same-chair-repair-fault",
           title: "Assistance if the Same Chair Repair Fault Returns",
-          para: "If a repaired joint becomes loose again, the same structural issue reappears or another fault develops in the specific section worked on by ElaaInteriors within its applicable guarantee period, you can contact us for an inspection. We will review the original repair and address the recurring issue according to the coverage recorded in your quotation or job sheet. This applies to the original repaired problem and does not automatically cover unrelated damage, newly affected components or accidental damage.",
+          para: "If a repaired joint becomes loose again, the same structural issue reappears or another fault develops in the specific section worked on by Comfortify within its applicable guarantee period, you can contact us for an inspection. We will review the original repair and address the recurring issue according to the coverage recorded in your quotation or job sheet. This applies to the original repaired problem and does not automatically cover unrelated damage, newly affected components or accidental damage.",
           imageSrc: "/services/dining-chair-repair/guarantee-assistance.jpg",
           imageAlt:
             "Technician inspecting restored dining chair set stability and finish",
@@ -2274,13 +2123,13 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find dining chair repair services in Delhi NCR?",
           answer:
-            "ElaaInteriors provides dining chair repair services for customers across Delhi NCR. We help with wooden chair frame damage, loose joints, broken legs, damaged backrests, worn-out seat padding and upholstery replacement. Whether you need to repair one dining chair or restore a complete set, you can discuss your requirements with our team to explore suitable repair options.",
+            "Comfortify provides dining chair repair services for customers across Delhi NCR. We help with wooden chair frame damage, loose joints, broken legs, damaged backrests, worn-out seat padding and upholstery replacement. Whether you need to repair one dining chair or restore a complete set, you can discuss your requirements with our team to explore suitable repair options.",
         },
         {
           id: 2,
           question: "How much does dining chair repair cost in Delhi NCR?",
           answer:
-            "The cost of dining chair repair depends on the type of chair, the damage involved and the materials required. Fixing a loose wooden joint may involve different work from replacing the seat foam, changing the fabric or restoring a cane seat. The number of chairs being repaired can also affect the overall quotation. Contact ElaaInteriors with your chair details to discuss an estimate based on the actual work needed.",
+            "The cost of dining chair repair depends on the type of chair, the damage involved and the materials required. Fixing a loose wooden joint may involve different work from replacing the seat foam, changing the fabric or restoring a cane seat. The number of chairs being repaired can also affect the overall quotation. Contact Comfortify with your chair details to discuss an estimate based on the actual work needed.",
         },
         {
           id: 3,
@@ -2337,7 +2186,7 @@ export const servicePageData: ServicePageData[] = [
         },
         {
           id: 11,
-          question: "Does ElaaInteriors provide dining chair repair at home?",
+          question: "Does Comfortify provide dining chair repair at home?",
           answer:
             "On-site and workshop-based arrangements can be discussed depending on the type of chair and the work required. Some joint adjustments and minor repairs may be suitable for on-site attention, while extensive upholstery, cane work or structural restoration may require a workshop arrangement. Contact our team to understand the suitable option for your furniture.",
         },
@@ -2353,14 +2202,14 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Do you provide dining chair repair in Delhi, Noida, Gurugram and Ghaziabad?",
           answer:
-            "ElaaInteriors caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need wooden dining chair repair, fabric replacement, foam cushioning, cane work or joint restoration, you can contact our team to discuss your location and confirm the available service arrangement.",
+            "Comfortify caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Whether you need wooden dining chair repair, fabric replacement, foam cushioning, cane work or joint restoration, you can contact our team to discuss your location and confirm the available service arrangement.",
         },
         {
           id: 14,
           question:
-            "Does ElaaInteriors provide a guarantee after dining chair repair?",
+            "Does Comfortify provide a guarantee after dining chair repair?",
           answer:
-            "Yes. ElaaInteriors provides repair-specific assurance on materials supplied, replacement upholstery, cushioning and the particular structural sections repaired by our team, according to the agreed terms. If the same fault returns in a repaired section within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered work are specified in the approved repair quotation or job sheet.",
+            "Yes. Comfortify provides repair-specific assurance on materials supplied, replacement upholstery, cushioning and the particular structural sections repaired by our team, according to the agreed terms. If the same fault returns in a repaired section within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered work are specified in the approved repair quotation or job sheet.",
         },
       ],
     },
@@ -2371,7 +2220,7 @@ export const servicePageData: ServicePageData[] = [
       title:
         "Recliner Repair in Delhi NCR – Get Your Recliner Moving and Feeling Right Again",
       description:
-        "Is your recliner stuck in one position, struggling to extend its footrest or no longer providing the comfort you expect? ElaaInteriors offers recliner repair services in Delhi NCR for furniture that needs attention to its mechanism, cushioning or upholstery. We work with different repair requirements, from damaged reclining handles and loose mechanism connections to worn-out foam, torn fabric and damaged seating components. Whether you have a manual recliner, an electric recliner or a recliner sofa, we first understand what is causing the problem before discussing suitable repair options. Our service coverage includes customers in Delhi, Noida, Gurugram and Ghaziabad.",
+        "Is your recliner stuck in one position, struggling to extend its footrest or no longer providing the comfort you expect? Comfortify offers recliner repair services in Delhi NCR for furniture that needs attention to its mechanism, cushioning or upholstery. We work with different repair requirements, from damaged reclining handles and loose mechanism connections to worn-out foam, torn fabric and damaged seating components. Whether you have a manual recliner, an electric recliner or a recliner sofa, we first understand what is causing the problem before discussing suitable repair options. Our service coverage includes customers in Delhi, Noida, Gurugram and Ghaziabad.",
       backgroundImage: "/services/recliner-repair/hero-banner.jpg",
       backgroundAlt:
         "Restored comfortable recliner chair with smoothly operating footrest in Delhi NCR",
@@ -2380,69 +2229,38 @@ export const servicePageData: ServicePageData[] = [
       eyebrow: "RECLINER REPAIR & RESTORATION BY ELAAINTERIORS",
       h2_title:
         "Recliner Repair for Stuck Mechanisms, Worn Cushions and Damaged Upholstery",
-      para: "A recliner is designed to adjust with your body, allowing you to change your seating position and put your feet up whenever you want to relax. But when the handle stops responding, the footrest refuses to move or the seat starts losing its cushioning, using it can become frustrating. Different recliners have different mechanisms, so the repair depends on whether the problem is mechanical, electrical or related to the furniture itself. ElaaInteriors handles a range of recliner repair requirements, helping identify the affected parts and work out an appropriate solution for your particular model.",
-      cards: [
-        {
-          id: 1,
-          title: "Manual Recliner Handle, Lever & Cable Repair",
-          para: "If pulling the recliner handle no longer releases the footrest, the problem could be a damaged handle, disconnected cable or faulty release connection. These components control the movement of many manual recliners, and even a small failure can stop the entire reclining function. We examine the handle assembly and its connecting mechanism before discussing the necessary repair or replacement. The aim is to bring back proper control without unnecessarily changing other working parts.",
-          imageSrc: "/services/recliner-repair/handle-lever-cable-repair.jpg",
-          tag: "Manual",
-        },
-        {
-          id: 2,
-          title: "Recliner Footrest & Folding Mechanism Repair",
-          para: "A footrest that gets stuck halfway, refuses to close or feels uneven during movement can indicate a problem with the reclining linkage. The connecting brackets, pivot points and spring-loaded components all contribute to the movement of the footrest. We check the affected mechanism and discuss the required adjustments or component repairs according to its construction. Proper alignment is important for the footrest to extend and return without unwanted resistance.",
-          imageSrc:
-            "/services/recliner-repair/footrest-folding-mechanism-repair.jpg",
-          tag: "Mechanism",
-        },
-        {
-          id: 3,
-          title: "Electric Recliner Motor & Remote Control Repair",
-          para: "Powered recliners depend on electrical components to adjust the backrest and footrest. When the motor stops responding, the remote fails to operate or the recliner suddenly loses power, the issue may involve the actuator, handset, wiring or power supply. ElaaInteriors can discuss suitable repair options according to the recliner model and availability of compatible components. The electrical system should be checked before replacing parts so that the actual source of the problem can be identified.",
-          imageSrc: "/services/recliner-repair/motor-remote-control-repair.jpg",
-          tag: "Motorised",
-        },
-        {
-          id: 4,
-          title: "Recliner Frame, Springs & Supporting Mechanism Repair",
-          para: "The reclining mechanism needs a properly supported frame to work as intended. Loose connections, worn springs, damaged brackets or bent supporting sections can affect the recliner's balance and movement. We examine the structural components and discuss the necessary work to restore the affected areas. Addressing these issues is important when the recliner feels unstable, shifts during use or makes unusual sounds while changing positions.",
-          imageSrc: "/services/recliner-repair/frame-springs-support-repair.jpg",
-          tag: "Structural",
-        },
-        {
-          id: 5,
-          title: "Recliner Foam, Seat & Backrest Cushion Replacement",
-          para: "A recliner should remain comfortable whether you are sitting upright or leaning back. If its seat feels sunken, the backrest has become flat or the headrest padding no longer provides enough support, the original foam may have lost its shape. We assess the cushioning and discuss suitable replacement foam and padding options according to the recliner's design. The intention is to improve the seating feel while keeping the original contours of the furniture.",
-          imageSrc:
-            "/services/recliner-repair/foam-seat-backrest-replacement.jpg",
-          tag: "Comfort",
-        },
-        {
-          id: 6,
-          title: "Recliner Fabric Change, Leather & Rexine Upholstery Repair",
-          para: "Recliners experience regular movement, which can put extra wear on the upholstery around the seat, armrests, footrest and backrest. Fabric may tear, stitching can loosen and leather or rexine surfaces may begin to peel or crack. ElaaInteriors offers upholstery repair and replacement options according to the material and condition of your recliner. You can explore available fabrics, colours and finishes when planning to refresh its appearance.",
-          imageSrc:
-            "/services/recliner-repair/fabric-leather-upholstery-repair.jpg",
-          tag: "Refresh",
-        },
-        {
-          id: 7,
-          title: "Complete Recliner Repair & Restoration",
-          para: "Sometimes a recliner needs attention in several areas at once. Its handle may have stopped working, the footrest mechanism may be loose and the cushioning may have become uncomfortable after years of use. Rather than looking at each issue in isolation, we consider the overall condition of the furniture and discuss the work needed across its different components. This helps plan a more complete restoration while retaining the existing recliner wherever practical.",
-          imageSrc: "/services/recliner-repair/complete-restoration.jpg",
-          tag: "Restoration",
-        },
-      ],
+      para: "A recliner is designed to adjust with your body, allowing you to change your seating position and put your feet up whenever you want to relax. But when the handle stops responding, the footrest refuses to move or the seat starts losing its cushioning, using it can become frustrating. Different recliners have different mechanisms, so the repair depends on whether the problem is mechanical, electrical or related to the furniture itself. Comfortify handles a range of recliner repair requirements, helping identify the affected parts and work out an appropriate solution for your particular model.",
+    cards: [
+  {
+    id: 5,
+    title: "Recliner Foam, Seat & Backrest Cushion Replacement",
+    para: "A recliner should remain comfortable whether you are sitting upright or leaning back. If its seat feels sunken, the backrest has become flat or the headrest padding no longer provides enough support, the original foam may have lost its shape. We assess the cushioning and discuss suitable replacement foam and padding options according to the recliner's design. The intention is to improve the seating feel while keeping the original contours of the furniture.",
+    imageSrc: "/services/recliner/repair/Recliner%20Foam%2C%20Seat%20%26%20Backrest%20Cushion%20Replacement.png",
+    tag: "Comfort",
+  },
+  {
+    id: 6,
+    title: "Recliner Fabric Change, Leather & Rexine Upholstery Repair",
+    para: "Recliners experience regular movement, which can put extra wear on the upholstery around the seat, armrests, footrest and backrest. Fabric may tear, stitching can loosen and leather or rexine surfaces may begin to peel or crack. Comfortify offers upholstery repair and replacement options according to the material and condition of your recliner. You can explore available fabrics, colours and finishes when planning to refresh its appearance.",
+    imageSrc: "/services/recliner/repair/Recliner%20Fabric%20Change%2C%20Leather%20%26%20Rexine%20Upholstery%20Repair.png",
+    tag: "Refresh",
+  },
+  {
+    id: 7,
+    title: "Complete Recliner Repair & Restoration",
+    para: "Sometimes a recliner needs attention in several areas at once. Its handle may have stopped working, the footrest mechanism may be loose and the cushioning may have become uncomfortable after years of use. Rather than looking at each issue in isolation, we consider the overall condition of the furniture and discuss the work needed across its different components. This helps plan a more complete restoration while retaining the existing recliner wherever practical.",
+    imageSrc: "/services/recliner/repair/Complete%20Recliner%20Repair%20%26%20Restoration.png",
+    tag: "Restoration",
+  },
+],
     },
     Section3: {
       eyebrow: "WHY CHOOSE US?",
-      h2_title: "Why Choose ElaaInteriors for Recliner Repair in Delhi NCR?",
+      h2_title: "Why Choose Comfortify for Recliner Repair in Delhi NCR?",
       para: "Recliner repairs require an understanding of how the moving parts work together with the seat, backrest and supporting frame. Simply replacing a handle or adding fresh foam may not solve the problem if another component is causing the difficulty. At ElaaInteriors, we take the time to understand how your recliner is behaving and which areas need attention before discussing the repair. You can explore available upholstery and cushioning materials when replacement is required. Depending on the recliner model and the nature of the work, on-site or workshop-based arrangements can also be discussed. Whether the issue involves a stiff footrest, damaged upholstery or uncomfortable seating, we focus on the specific work needed to make the furniture useful again.",
       imageSrc: "/services/recliner-repair/why-choose-us.jpg",
       imageTitleandAlt:
-        "Technician inspecting and restoring a recliner footrest mechanism and seating components at an ElaaInteriors workshop.",
+        "Technician inspecting and restoring a recliner footrest mechanism and seating components at an Comfortify workshop.",
       ctaLabel: "Contact Now",
       ctaHref: "/contact-us",
     },
@@ -2507,20 +2325,7 @@ export const servicePageData: ServicePageData[] = [
             "Agreed terms",
           ],
         },
-        {
-          id: "reclining-function-same-fault",
-          title:
-            "Assistance if the Repaired Reclining Function Develops the Same Fault",
-          para: "If the same issue returns in a handle, cable, footrest connection or other component repaired by ElaaInteriors during its applicable guarantee period, you can contact our team for an inspection. We will review the original work and address the recurring fault according to the coverage mentioned in your repair quotation or job sheet. This assurance applies to the original repaired issue and does not automatically cover fresh damage, unrelated components or problems caused by accidental damage or misuse.",
-          imageSrc: "/services/recliner-repair/guarantee-assistance.jpg",
-          imageAlt:
-            "Technician testing smooth reclining and footrest operation after repair",
-          highlights: [
-            "Re-inspection support",
-            "Original fault covered",
-            "Job-sheet backed",
-          ],
-        },
+       
       ],
       guarantee: {
         value: "5",
@@ -2540,13 +2345,13 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Where can I find professional recliner repair services in Delhi NCR?",
           answer:
-            "ElaaInteriors provides recliner repair services for customers across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. We handle different repair requirements involving manual reclining mechanisms, footrests, upholstery, foam cushioning and supporting components. You can share the type of recliner you own and describe the problem so our team can discuss the available repair options.",
+            "Comfortify provides recliner repair services for customers across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. We handle different repair requirements involving manual reclining mechanisms, footrests, upholstery, foam cushioning and supporting components. You can share the type of recliner you own and describe the problem so our team can discuss the available repair options.",
         },
         {
           id: 2,
           question: "How much does recliner repair cost in Delhi NCR?",
           answer:
-            "The cost of recliner repair depends on the type of recliner, the damaged component and whether any replacement parts or upholstery materials are required. Repairing a manual handle or release cable involves different work from replacing an electric motor or changing the entire upholstery. The recliner's construction and availability of compatible parts can also affect the quotation. Contact ElaaInteriors with your repair requirements to discuss the estimated cost.",
+            "The cost of recliner repair depends on the type of recliner, the damaged component and whether any replacement parts or upholstery materials are required. Repairing a manual handle or release cable involves different work from replacing an electric motor or changing the entire upholstery. The recliner's construction and availability of compatible parts can also affect the quotation. Contact Comfortify with your repair requirements to discuss the estimated cost.",
         },
         {
           id: 3,
@@ -2572,7 +2377,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Can you repair an electric recliner if its motor stops working?",
           answer:
-            "Electric recliner problems can involve the motor, actuator, power adapter, wiring or control handset. A recliner that does not respond to its controls should be checked to identify whether the fault is electrical or mechanical. ElaaInteriors can discuss the available repair options according to the recliner model and availability of compatible components.",
+            "Electric recliner problems can involve the motor, actuator, power adapter, wiring or control handset. A recliner that does not respond to its controls should be checked to identify whether the fault is electrical or mechanical. Comfortify can discuss the available repair options according to the recliner model and availability of compatible components.",
         },
         {
           id: 7,
@@ -2592,7 +2397,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Do you provide recliner sofa fabric change and leather upholstery repair?",
           answer:
-            "Yes. You can discuss fabric replacement and upholstery repair for recliners with faded covers, torn seating sections, loose stitching or damaged leather and rexine surfaces. The available options depend on the existing material and extent of wear. ElaaInteriors can help you explore suitable fabrics and finishes for your recliner.",
+            "Yes. You can discuss fabric replacement and upholstery repair for recliners with faded covers, torn seating sections, loose stitching or damaged leather and rexine surfaces. The available options depend on the existing material and extent of wear. Comfortify can help you explore suitable fabrics and finishes for your recliner.",
         },
         {
           id: 10,
@@ -2603,7 +2408,7 @@ export const servicePageData: ServicePageData[] = [
         },
         {
           id: 11,
-          question: "Does ElaaInteriors provide recliner repair at home?",
+          question: "Does Comfortify provide recliner repair at home?",
           answer:
             "On-site and workshop-based repair arrangements can be discussed according to the recliner model and the work required. Some adjustments and upholstery-related jobs may be suitable for on-site attention, while certain mechanical or electrical repairs may need a workshop arrangement. Contact our team to understand the appropriate option for your recliner.",
         },
@@ -2612,7 +2417,7 @@ export const servicePageData: ServicePageData[] = [
           question:
             "Do you provide recliner repair in Delhi, Noida, Gurugram and Ghaziabad?",
           answer:
-            "ElaaInteriors caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Customers can discuss manual recliner problems, electric recliner issues, footrest repairs, foam replacement and upholstery work with our team. Contact us with your locality and repair requirements to confirm the available service arrangement.",
+            "Comfortify caters to furniture repair requirements across Delhi NCR, including Delhi, Noida, Gurugram and Ghaziabad. Customers can discuss manual recliner problems, electric recliner issues, footrest repairs, foam replacement and upholstery work with our team. Contact us with your locality and repair requirements to confirm the available service arrangement.",
         },
         {
           id: 13,
@@ -2624,9 +2429,9 @@ export const servicePageData: ServicePageData[] = [
         {
           id: 14,
           question:
-            "Does ElaaInteriors provide a guarantee after recliner repair?",
+            "Does Comfortify provide a guarantee after recliner repair?",
           answer:
-            "Yes. ElaaInteriors provides repair-specific assurance on replacement materials, mechanism components, electrical parts where supplied, upholstery and the work completed by our team, according to the agreed terms. If the same fault returns in a component repaired by us within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered parts are specified in the approved repair quotation or job sheet.",
+            "Yes. Comfortify provides repair-specific assurance on replacement materials, mechanism components, electrical parts where supplied, upholstery and the work completed by our team, according to the agreed terms. If the same fault returns in a component repaired by us within its applicable guarantee period, you can contact us for an inspection and assistance under the original repair coverage. The guarantee period and covered parts are specified in the approved repair quotation or job sheet.",
         },
       ],
     },
