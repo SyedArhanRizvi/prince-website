@@ -15,8 +15,8 @@ const EASE = [0.22, 1, 0.36, 1];
 
 /* TODO: replace with the client's real number (country code, digits only for WhatsApp) */
 const PHONE_DISPLAY = "+91 00000 00000";
-const PHONE_TEL = "+910000000000";
-const WHATSAPP_NUMBER = "910000000000";
+const PHONE_TEL = "+916398555038";
+const WHATSAPP_NUMBER = "916398555038";
 const WHATSAPP_TEXT = "Hi, I'd like to talk about an interior project.";
 
 const CHAPTERS = [

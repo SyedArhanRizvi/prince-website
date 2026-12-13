@@ -6,173 +6,146 @@ import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { FiArrowUpRight, FiPhone, FiTool } from "react-icons/fi";
+import { FiArrowUpRight, FiPhone } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-/* ---------- Static data (outside the component, so nothing is recreated on render) ---------- */
-// Replace with your real details
-const PHONE_HREF = "tel:+919398555038";
+const PHONE_HREF = "tel:+916398555038";
 const WHATSAPP_HREF =
-  "https://wa.me/9163985 55038?text=Hi%2C%20I%20need%20help%20choosing%20a%20service.";
+  "https://wa.me/916398555038?text=Hi%2C%20I%20would%20like%20a%20photo%20check%20to%20decide%20between%20repair%20or%20building%20new%20in%20Delhi%20NCR.";
 
 const pad = (n) => String(n).padStart(2, "0");
 
-/* span = card width on desktop (12 columns), img = image height. Full class strings on purpose. */
-const CATEGORIES = [
+/* 9 services. href = slug from servicePageData, image = a card image from that page's data. */
+const SERVICES = [
   {
-    title: "Sofa",
-    desc: "Fresh new sofas or full restoration of your old one.",
-    image: "/photo-gallery/gallery_image2.jpeg",
-    alt: "Sofa from our completed work",
-    newLabel: "New Sofa",
-    newHref: "/new-sofa",
-    repairLabel: "Sofa Repair",
-    repairHref: "/sofa-repair",
-    span: "lg:col-span-7",
-    img: "h-60 sm:h-64 lg:h-80",
-    theme: "cream",
+    title: "Custom Sofas",
+    desc: "L-shaped, Chesterfield, leather and sectional sofas made to your size and fabric.",
+    image: "/services/sofa/new/chester-filed-sofa.jpg",
+    alt: "Custom Chesterfield sofa made in Delhi NCR",
+    type: "New",
+    href: "/new-sofa",
   },
   {
-    title: "Sofa Cum Bed",
-    desc: "Two-in-one comfort, built new or repaired.",
-    image: "/photo-gallery/gallery_image6.jpeg",
-    alt: "Sofa cum bed from our completed work",
-    newLabel: "New Sofa Cum Bed",
-    newHref: "/new-sofa-cum-bed",
-    repairLabel: "Sofa Cum Bed Repair",
-    repairHref: "/sofa-cum-bed-repair",
-    span: "lg:col-span-5",
-    img: "h-60 sm:h-64 lg:h-80",
-    theme: "light",
+    title: "Custom Beds",
+    desc: "King, queen and hydraulic storage beds with designer headboards.",
+    image: "/services/bed/new/king-size-wooden-bed.jpg",
+    alt: "Custom king size wooden bed made in Delhi NCR",
+    type: "New",
+    href: "/new-bed",
   },
   {
-    title: "Bed",
-    desc: "Frames, headboards and bases, made or mended.",
-    image: "/photo-gallery/gallery_image10.jpeg",
-    alt: "Bed from our completed work",
-    newLabel: "New Bed",
-    newHref: "/new-bed",
-    repairLabel: "Bed Repair",
-    repairHref: "/bed-repair",
-    span: "lg:col-span-4",
-    img: "h-60 sm:h-64 lg:h-60",
-    theme: "light",
+    title: "Highback Chairs",
+    desc: "Upholstered, wooden and classic wingback chairs built for your room.",
+    image: "/services/highback-chairs/new/highback-arm-chair.jpg",
+    alt: "Custom upholstered highback armchair made in Delhi NCR",
+    type: "New",
+    href: "/new-highback-chair",
   },
   {
-    title: "Highback Chair",
-    desc: "Statement chairs made new or restored to their best.",
-    image: "/photo-gallery/gallery_image14.jpeg",
-    alt: "Highback chair from our completed work",
-    newLabel: "New Highback Chair",
-    newHref: "/new-highback-chair",
-    repairLabel: "Highback Chair Repair",
-    repairHref: "/highback-chair-repair",
-    span: "lg:col-span-4",
-    img: "h-60 sm:h-64 lg:h-60",
-    theme: "olive",
+    title: "Recliner Chairs",
+    desc: "Single-seater, manual and motorised recliners with custom upholstery.",
+    image: "/services/recliner/new/single-seater-recliner.jpg",
+    alt: "Custom single-seater recliner chair made in Delhi NCR",
+    type: "New",
+    href: "/new-recliner",
   },
   {
-    title: "Dining Chair",
-    desc: "Matching sets built to order, or steady, polished repairs.",
-    image: "/photo-gallery/gallery_image20.jpeg",
-    alt: "Dining chairs from our completed work",
-    newLabel: "New Dining Chair",
-    newHref: "/new-dining-chair",
-    repairLabel: "Dining Chair Repair",
-    repairHref: "/dining-chair-repair",
-    span: "sm:col-span-2 lg:col-span-4",
-    img: "h-60 sm:h-72 lg:h-60",
-    theme: "cream",
+    title: "Dining Chairs",
+    desc: "Wooden, cushioned, cane-back and armchair styles to match your table.",
+    image: "/services/dining/new/wooden-dining-chair.jpg",
+    alt: "Custom solid wooden dining chair made in Delhi NCR",
+    type: "New",
+    href: "/new-dining-chair",
+  },
+  {
+    title: "Sofa Repair",
+    desc: "Foam, springs, frame and fabric restoration for your existing sofa.",
+    image: "/services/sofa/repair/complete-sofa-repair.jpg",
+    alt: "Complete sofa repair and restoration in Delhi NCR",
+    type: "Repair",
+    href: "/sofa-repair",
+  },
+  {
+    title: "Bed Repair",
+    desc: "Frame, joint, hydraulic lift and headboard repair at your home.",
+    image: "/services/bed/repair/complete%20bed%20repair.png",
+    alt: "Complete bed repair and restoration in Delhi NCR",
+    type: "Repair",
+    href: "/bed-repair",
+  },
+  {
+    title: "Recliner Repair",
+    desc: "Stuck mechanisms, motors, worn foam and damaged upholstery fixed.",
+    image:
+      "/services/recliner/repair/Complete%20Recliner%20Repair%20%26%20Restoration.png",
+    alt: "Complete recliner repair and restoration in Delhi NCR",
+    type: "Repair",
+    href: "/recliner-repair",
+  },
+  {
+    title: "Dining Chair Repair",
+    desc: "Wobbly legs, loose joints, seat foam and fabric changes for chairs.",
+    image:
+      "/services/dining/repair/Dining%20Chair%20Restoration_%20Before%20%26%20After.png",
+    alt: "Dining chair restoration before and after in Delhi NCR",
+    type: "Repair",
+    href: "/dining-chair-repair",
   },
 ];
 
-/* ---------- Card themes: your colours and your button styles ---------- */
-const THEMES = {
-  cream: {
-    wrapper: "bg-[var(--color-background)]",
-    heading: "",
-    text: "text-[var(--color-paragraph)]",
-    primary: "bg-[var(--color-button)] text-[var(--color-button-text)] hover:bg-[var(--color-button-hover)]",
-    secondary:
-      "border-[var(--color-heading)]/25 text-[var(--color-heading)] hover:bg-[var(--color-heading)] hover:text-[var(--color-background)]",
-  },
-  light: {
-    wrapper: "bg-[#FAF8F4]",
-    heading: "",
-    text: "text-[var(--color-paragraph)]",
-    primary: "bg-[var(--color-button)] text-[var(--color-button-text)] hover:bg-[var(--color-button-hover)]",
-    secondary:
-      "border-[var(--color-heading)]/25 text-[var(--color-heading)] hover:bg-[var(--color-heading)] hover:text-[var(--color-background)]",
-  },
-  olive: {
-    wrapper: "bg-[var(--color-olive)]",
-    heading: "!text-[var(--color-background)]",
-    text: "text-[var(--color-background)]/90",
-    primary:
-      "bg-[var(--color-background)] text-[var(--color-heading)] hover:bg-[var(--color-heading)] hover:text-[var(--color-background)]",
-    secondary:
-      "border-white/30 text-[var(--color-background)] hover:bg-[var(--color-background)] hover:text-[var(--color-heading)]",
-  },
-};
-
-/* ---------- Category card ---------- */
-function CategoryCard({ cat, index }) {
-  const t = THEMES[cat.theme];
+/* ---------- Service card (compact) ---------- */
+function ServiceCard({ item, index }) {
+  const isNew = item.type === "New";
 
   return (
-    <li
-      className={`reveal group flex flex-col rounded-[1.75rem] p-3 shadow-[0_18px_40px_-28px_rgba(51,45,39,0.35)] transition-[translate,box-shadow] duration-500 hover:-translate-y-1 hover:shadow-[0_28px_60px_-28px_rgba(51,45,39,0.45)] sm:rounded-[2rem] ${cat.span} ${t.wrapper}`}
-    >
-      {/* Image: inset with its own rounded corners, no overlay, so the photo stays clear */}
-      <div className={`relative w-full overflow-hidden rounded-[1.25rem] sm:rounded-3xl ${cat.img}`}>
-        <Image
-          src={cat.image}
-          alt={cat.alt}
-          fill
-          quality={85}
-          sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 700px"
-          className="object-cover object-center transition-transform duration-[1200ms] ease-out group-hover:scale-105"
-        />
-        <span className="absolute left-3 top-3 rounded-full bg-[var(--color-background)] px-3 py-1 font-[family-name:var(--font-heading)] text-base tabular-nums text-[var(--color-heading)] shadow-sm">
-          {pad(index + 1)}
-        </span>
-        <span className="absolute right-3 top-3 rounded-full bg-[var(--color-background)] px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-heading)] shadow-sm">
-          New &amp; Repair
-        </span>
-      </div>
-
-      {/* Content */}
-      <div className="flex flex-1 flex-col px-3 pb-3 pt-5 sm:px-4 sm:pb-4">
-        <h3 className={`text-2xl leading-tight tracking-tight sm:text-[1.75rem] ${t.heading}`}>
-          {cat.title}
-        </h3>
-        <p className={`mt-2 text-sm leading-relaxed ${t.text}`}>{cat.desc}</p>
-
-        {/* Your button style, two equal columns, pinned to the bottom so they line up */}
-        <div className="mt-auto grid grid-cols-2 gap-2.5 pt-5">
-          <Link
-            href={cat.newHref}
-            aria-label={cat.newLabel}
-            className={`inline-flex items-center justify-center gap-1.5 rounded-full px-4 py-2.5 text-xs font-medium transition-colors duration-300 sm:text-sm ${t.primary}`}
+    <li className="reveal">
+      <Link
+        href={item.href}
+        title={item.title}
+        aria-label={`${item.title} in Delhi NCR`}
+        className="group flex h-full flex-col rounded-2xl border border-[var(--color-heading)]/12 bg-[var(--color-background)] p-2.5 shadow-[0_14px_32px_-26px_rgba(51,45,39,0.4)] transition-[translate,box-shadow,border-color] duration-500 hover:-translate-y-1 hover:border-[var(--color-bronze)]/50 hover:shadow-[0_22px_44px_-26px_rgba(51,45,39,0.5)]"
+      >
+        {/* 33% taller than 4:3 (aspect-square) across phones, tablets, and desktops */}
+        <div className="relative aspect-square w-full overflow-hidden rounded-xl bg-[var(--color-surface)]">
+          <Image
+            src={item.image}
+            alt={item.alt}
+            title={item.title}
+            fill
+            quality={85}
+            sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 380px"
+            className="object-cover object-center"
+          />
+          <span className="absolute left-2.5 top-2.5 rounded-full bg-[var(--color-background)] px-2.5 py-0.5 font-[family-name:var(--font-heading)] text-sm tabular-nums text-[var(--color-heading)] shadow-sm">
+            {pad(index + 1)}
+          </span>
+          <span
+            className={`absolute right-2.5 top-2.5 rounded-full px-2.5 py-1 text-[0.6rem] font-semibold uppercase tracking-[0.16em] shadow-sm ${
+              isNew
+                ? "bg-[var(--color-bronze)] text-[var(--color-background)]"
+                : "bg-[var(--color-background)] text-[var(--color-heading)]"
+            }`}
           >
-            New
-            <FiArrowUpRight
-              aria-hidden="true"
-              className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-            />
-          </Link>
-          <Link
-            href={cat.repairHref}
-            aria-label={cat.repairLabel}
-            className={`inline-flex items-center justify-center gap-1.5 rounded-full border px-4 py-2.5 text-xs font-medium transition-colors duration-300 sm:text-sm ${t.secondary}`}
-          >
-            <FiTool aria-hidden="true" className="h-3.5 w-3.5" />
-            Repair
-          </Link>
+            {item.type}
+          </span>
         </div>
-      </div>
+
+        <div className="flex flex-1 flex-col px-1.5 pb-1.5 pt-3.5">
+          <div className="flex items-start justify-between gap-3">
+            <h3 className="text-lg leading-tight tracking-tight sm:text-xl">
+              {item.title}
+            </h3>
+            <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[var(--color-heading)]/20 text-[var(--color-heading)] transition-colors duration-300 group-hover:border-[var(--color-bronze)] group-hover:bg-[var(--color-bronze)] group-hover:text-[var(--color-background)]">
+              <FiArrowUpRight aria-hidden="true" className="h-4 w-4" />
+            </span>
+          </div>
+          <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-[var(--color-paragraph)]">
+            {item.desc}
+          </p>
+        </div>
+      </Link>
     </li>
   );
 }
@@ -207,7 +180,7 @@ function Navigation() {
               autoAlpha: 1,
               duration: 0.9,
               ease: "power3.out",
-              stagger: 0.12,
+              stagger: 0.1,
               clearProps: "transform,opacity,visibility",
             }),
         });
@@ -220,77 +193,85 @@ function Navigation() {
     <section
       ref={root}
       aria-labelledby="quick-links-heading"
-      // Light-dark: a mid sand tone between --color-surface and --color-border
-      className="relative w-full overflow-hidden bg-[color-mix(in_srgb,var(--color-surface),var(--color-border))] py-16 sm:py-24 lg:py-28"
+      className="relative w-full overflow-hidden bg-[color-mix(in_srgb,var(--color-surface),var(--color-border))] py-14 sm:py-20 lg:py-24"
     >
-      {/* Soft decorative glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-32 top-20 h-72 w-72 rounded-full bg-[var(--color-bronze)]/15 blur-3xl sm:h-[26rem] sm:w-[26rem]"
       />
 
-      <div className="relative mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12">
+      <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-8 lg:px-10 xl:px-12">
         {/* ---------- Heading ---------- */}
         <div className="head flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <span className="head-item inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.3em] text-[var(--color-bronze)]">
+            <span className="head-item inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.22em] text-[var(--color-bronze)]">
               <span className="h-px w-8 bg-[var(--color-bronze)]" />
-              Our Services
+              Furniture Manufacturing &amp; Restoration &bull; Delhi NCR
             </span>
             <h2
               id="quick-links-heading"
-              className="head-item mt-4 text-4xl leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl"
+              className="head-item mt-4 text-3xl leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl"
             >
-              Liked our work? <span className="italic text-[var(--color-bronze)]">Explore</span> what we offer
+              Custom Furniture Built New or Restored at Your Home
             </h2>
           </div>
-          <p className="head-item max-w-sm text-base leading-relaxed text-[var(--color-paragraph)] lg:text-right">
-            Pick a category, then choose a brand new piece or a repair.
+          <p className="head-item max-w-md text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-base lg:text-right">
+            Choose whether you need a made-to-measure piece built from scratch
+            at our workshop or full structural repair and re-upholstery for
+            furniture you already own across Noida, Ghaziabad, Gurugram, and
+            Delhi.
           </p>
         </div>
 
-        {/* ---------- Quick links ---------- */}
-        <nav aria-label="Service quick links" className="mt-10 sm:mt-14">
-          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-12">
-            {CATEGORIES.map((cat, i) => (
-              <CategoryCard key={cat.title} cat={cat} index={i} />
+        {/* ---------- 3 x 3 services ---------- */}
+        <nav aria-label="Service quick links" className="mt-8 sm:mt-12">
+          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+            {SERVICES.map((item, i) => (
+              <ServiceCard key={item.href} item={item} index={i} />
             ))}
-
-            {/* Help banner: solid bronze, full width, closes the grid */}
-            <li className="reveal rounded-[1.75rem] bg-[var(--color-bronze)] p-6 sm:col-span-2 sm:rounded-[2rem] sm:p-8 lg:col-span-12 lg:flex lg:items-center lg:justify-between lg:gap-10 lg:px-10 lg:py-8">
-              <div className="max-w-2xl">
-                <span className="text-[0.68rem] font-semibold uppercase tracking-[0.25em] text-[var(--color-background)]/80">
-                  Need help choosing?
-                </span>
-                <h3 className="mt-2 text-3xl leading-[1.1] tracking-tight !text-[var(--color-background)] sm:text-4xl">
-                  Not sure whether to <span className="italic text-[#F4E3C8]">repair</span> or build new?
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[var(--color-background)]/90 sm:text-base">
-                  Send us a photo or call us. We&rsquo;ll tell you honestly which option makes more sense.
-                </p>
-              </div>
-
-              <div className="mt-6 flex flex-wrap items-center gap-3 lg:mt-0 lg:shrink-0">
-                <a
-                  href={PHONE_HREF}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--color-background)] px-6 py-3 text-xs font-medium text-[var(--color-heading)] transition-colors duration-300 hover:bg-[var(--color-heading)] hover:text-[var(--color-background)] sm:text-sm"
-                >
-                  <FiPhone aria-hidden="true" className="h-4 w-4" />
-                  Call Us
-                </a>
-                <a
-                  href={WHATSAPP_HREF}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-white/40 px-6 py-3 text-xs font-medium text-[var(--color-background)] transition-colors duration-300 hover:bg-[var(--color-background)] hover:text-[var(--color-heading)] sm:text-sm"
-                >
-                  <FaWhatsapp aria-hidden="true" className="h-4 w-4" />
-                  WhatsApp
-                </a>
-              </div>
-            </li>
           </ul>
         </nav>
+
+        {/* ---------- Help banner ---------- */}
+        <div className="reveal mt-5 rounded-2xl bg-[var(--color-bronze)] p-5 sm:mt-6 sm:p-8 lg:flex lg:items-center lg:justify-between lg:gap-10 lg:px-10 lg:py-7">
+          <div className="max-w-2xl">
+            <span className="text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-[var(--color-background)]/85">
+              Honest Assessment &bull; Free Photo Check
+            </span>
+            <h3 className="mt-2 text-2xl leading-[1.12] tracking-tight !text-[var(--color-background)] sm:text-3xl lg:text-4xl">
+              Not sure whether to repair your furniture or build new?
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-[var(--color-background)]/90 sm:text-base">
+              Send us a photo of your sofa, bed, or chair on WhatsApp or call us
+              directly. Our master craftsmen will inspect the frame condition
+              and tell you honestly which option saves you more money and lasts
+              longer.
+            </p>
+          </div>
+
+          <div className="mt-5 grid grid-cols-1 gap-3 sm:flex sm:flex-wrap sm:items-center lg:mt-0 lg:shrink-0">
+            <a
+              href={PHONE_HREF}
+              title="Call +91 63985 55038 for a free furniture assessment"
+              aria-label="Call +91 63985 55038"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[var(--color-background)] px-6 py-3 text-xs font-medium text-[var(--color-heading)] transition-colors duration-300 hover:bg-[var(--color-heading)] hover:text-[var(--color-background)] sm:text-sm"
+            >
+              <FiPhone aria-hidden="true" className="h-4 w-4" />
+              Call +91 63985 55038
+            </a>
+            <a
+              href={WHATSAPP_HREF}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Send a photo on WhatsApp for a free repair or new build check"
+              aria-label="WhatsApp Photo for furniture assessment"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-white/40 px-6 py-3 text-xs font-medium text-[var(--color-background)] transition-colors duration-300 hover:bg-[var(--color-background)] hover:text-[var(--color-heading)] sm:text-sm"
+            >
+              <FaWhatsapp aria-hidden="true" className="h-4 w-4" />
+              WhatsApp Photo
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );

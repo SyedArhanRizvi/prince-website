@@ -7,7 +7,7 @@ import Image from "next/image";
 
 const PHONE_LABEL = "+91 63985 55038";
 const PHONE_HREF = "tel:+919398555038";
-const EMAIL = "hello@atelierworkshop.com";
+const EMAIL = "contact.comfortify@gmail.com";
 
 const SERVICES = [
   { title: "Sofa Repair", desc: "Restore comfort and shape", href: "/sofa-repair" },
@@ -45,13 +45,13 @@ function Footer() {
            <div>
               <Link
                 href="/"
-                aria-label="Craftify Interiors Home"
+                aria-label="Comfotify  Home"
                 className="inline-block transition-opacity duration-300 hover:opacity-90"
               >
                 <Image
                   src="/logo2/craftify-white-logo.png"
-                  alt="Craftify Interiors White Logo"
-                  title="Craftify Interiors"
+                  alt="Comfotify  White Logo"
+                  title="Comfotify "
                   width={170}
                   height={48}
                   className="h-10 w-auto object-contain sm:h-12"

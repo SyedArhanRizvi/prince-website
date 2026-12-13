@@ -15,7 +15,7 @@ import Image from "next/image";
 
 const EASE = [0.22, 1, 0.36, 1];
 
-const BRAND = "Elara";
+const BRAND = "Comfotify ";
 const PHONE_LABEL = "+91 63985 55038";
 const PHONE_HREF = "tel:+916398555038";
 

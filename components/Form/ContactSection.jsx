@@ -21,7 +21,7 @@ const EASE = [0.22, 1, 0.36, 1];
 
 const PHONE_LABEL = "+91 63985 55038";
 const PHONE_HREF = "tel:+919398555038";
-const EMAIL = "craftify.connect@gmail.com";
+const EMAIL = "contact.comfortify@gmail.com";
 const ADDRESS = "Sector 62, Noida, Uttar Pradesh 201301";
 const MAP_HREF = "https://maps.google.com/?q=Sector+62+Noida";
 
