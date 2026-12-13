@@ -19,8 +19,8 @@ const BRAND = "Elara";
 const PHONE_LABEL = "+91 63985 55038";
 const PHONE_HREF = "tel:+916398555038";
 
-const LOGO_DARK_SURFACE = "/logo/craftify-white-logo.png";
-const LOGO_LIGHT_SURFACE = "/logo/craftify-logo.png";
+const LOGO_DARK_SURFACE = "/logo2/craftify-white-logo.png";
+const LOGO_LIGHT_SURFACE = "/logo2/craftify-logo.png";
 
 /* Scroll behaviour */
 const SHOW_ALWAYS_BELOW = 80; // px from top where the navbar is always visible

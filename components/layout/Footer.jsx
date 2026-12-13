@@ -49,7 +49,7 @@ function Footer() {
                 className="inline-block transition-opacity duration-300 hover:opacity-90"
               >
                 <Image
-                  src="/logo/craftify-white-logo.png"
+                  src="/logo2/craftify-white-logo.png"
                   alt="Craftify Interiors White Logo"
                   title="Craftify Interiors"
                   width={170}
