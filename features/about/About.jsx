@@ -27,23 +27,25 @@ import {
   FiShield,
   FiThumbsUp,
   FiTool,
-  FiTruck,
-  FiX,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import ContactSection from "@/components/Form/ContactSection";
 import Faqs from "../services/components/Faqs";
+import Navigation from "../work/Navigation";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-/* ---------- Static data (outside the components, so nothing is recreated on render) ---------- */
+/* ---------- Static data (Comfortify) ---------- */
 const EASE = [0.22, 1, 0.36, 1];
 
-// Replace with your real details
+const BRAND_NAME = "Comfortify";
 const PHONE_LABEL = "+91 63985 55038";
-const PHONE_HREF = "tel:+919398555038";
+const PHONE_HREF = "tel:+916398555038";
+const EMAIL = "connect.comfortify@gmail.com";
 const WHATSAPP_HREF =
-  "https://wa.me/9163985 55038?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services.";
+  "https://wa.me/916398555038?text=Hi%20Comfortify%2C%20I%20would%20like%20to%20enquire%20about%20furniture%20repair%20or%20custom%20furniture.";
+
+const ADDRESS_SHORT = "Near Sikandarpur Metro Station, Sikandarpur, Gurugram";
 
 const HERO_IMAGE = "/photo-gallery/gallery_image3.jpeg";
 const DIFFERENT_IMAGE = "/photo-gallery/gallery_image8.jpeg";
@@ -55,6 +57,8 @@ const SERVICES = [
   "New Sofa Cum Bed",
   "Bed Repair",
   "New Bed",
+  "Recliner Repair",
+  "New Recliner",
   "Highback Chair Repair",
   "New Highback Chair",
   "Dining Chair Repair",
@@ -67,57 +71,34 @@ const STATS = [
     value: 15,
     suffix: "+",
     title: "Years of Experience",
-    desc: "Shaping timeless interiors with unmatched creative expertise.",
+    desc: "Hands-on upholstery, carpentry, and custom furniture making from our Gurugram workshop.",
   },
   {
     value: 400,
     suffix: "+",
     title: "Satisfied Clients",
-    desc: "Built on exceptional client trust and lasting relationships.",
+    desc: "Homeowners in Sikandarpur, DLF, Gurugram, and Delhi NCR who trust our workmanship.",
   },
   {
     value: 250,
     suffix: "+",
     title: "Projects Completed",
-    desc: "Delivering thoughtfully designed spaces for every kind of home.",
+    desc: "Sofa makeovers, hydraulic bed repairs, recliner restorations, and bespoke furniture sets.",
   },
   {
     value: 5,
     suffix: "",
     title: "Cities Covered",
-    desc: "Serving homes across Delhi NCR with the same care and quality.",
+    desc: "Doorstep inspection, pickup, and delivery across Gurugram, Delhi, Noida, Ghaziabad, and Greater Noida.",
   },
 ];
 
-const CITIES = ["Noida", "Ghaziabad", "Greater Noida", "Delhi", "Gurugram"];
-
-// "What makes us different": typical shop vs us (edit to match your real strengths)
-const DIFFERENCES = [
-  {
-    label: "Quotes",
-    others: "A rough estimate over the phone that changes later.",
-    us: "A free home inspection and a clear, fixed quote.",
-  },
-  {
-    label: "Workmanship",
-    others: "Work sent out to unknown third parties.",
-    us: "Every piece made or restored in our own workshop.",
-  },
-  {
-    label: "Advice",
-    others: "Pushes you to buy new even when repair is enough.",
-    us: "Honest advice on whether to repair or build new.",
-  },
-  {
-    label: "Warranty",
-    others: "Little or no guarantee on the work.",
-    us: "A written warranty on every job.",
-  },
-  {
-    label: "Convenience",
-    others: "You arrange transport and wait for updates.",
-    us: "Free pickup and delivery, with regular updates.",
-  },
+const CITIES = [
+  "Gurugram (Sikandarpur)",
+  "Delhi",
+  "Noida",
+  "Ghaziabad",
+  "Greater Noida",
 ];
 
 // "Why choose us"
@@ -125,86 +106,32 @@ const REASONS = [
   {
     icon: FiAward,
     title: "15+ Years of Craft",
-    desc: "Skilled hands that have handled every kind of sofa, bed and chair.",
+    desc: "Experienced craftsmen skilled in sofa repair, recliner mechanisms, wooden bed frames, and custom upholstery.",
   },
   {
     icon: FiTool,
-    title: "Own Workshop",
-    desc: "Quality is controlled start to finish, with no middlemen.",
+    title: "Own Sikandarpur Workshop",
+    desc: "Located near Sikandarpur Metro Station, Gurugram—direct quality control with zero middlemen.",
   },
   {
     icon: FiShield,
     title: "Written Warranty",
-    desc: "Every repair and new build is backed by a clear warranty.",
+    desc: "Every restoration, foam replacement, and new custom piece comes with a clear written warranty.",
   },
   {
     icon: FiHome,
     title: "Free Home Inspection",
-    desc: "We visit, measure and quote at your doorstep, at no cost.",
+    desc: "Our team visits your home anywhere in Gurugram or Delhi NCR to check fabric, foam, and frame condition for free.",
   },
   {
     icon: FiClock,
     title: "On-Time Delivery",
-    desc: "Clear timelines that we stick to, so you are never left waiting.",
+    desc: "Realistic timelines agreed upfront so your living room or bedroom isn't left waiting.",
   },
   {
     icon: FiThumbsUp,
     title: "400+ Happy Clients",
-    desc: "Homes across Delhi NCR trust us, and most come back or refer a friend.",
-  },
-];
-
-// "Services we provide"
-const OFFERINGS = [
-  {
-    title: "Sofa",
-    desc: "Brand new made-to-measure sofas, or a full restoration of the one you love.",
-    image: "/photo-gallery/gallery_image2.jpeg",
-    alt: "Sofa from our completed work",
-    newLabel: "New Sofa",
-    newHref: "/new-sofa",
-    repairLabel: "Sofa Repair",
-    repairHref: "/sofa-repair",
-  },
-  {
-    title: "Sofa Cum Bed",
-    desc: "Two-in-one comfort, built new or repaired to work smoothly again.",
-    image: "/photo-gallery/gallery_image6.jpeg",
-    alt: "Sofa cum bed from our completed work",
-    newLabel: "New Sofa Cum Bed",
-    newHref: "/new-sofa-cum-bed",
-    repairLabel: "Sofa Cum Bed Repair",
-    repairHref: "/sofa-cum-bed-repair",
-  },
-  {
-    title: "Bed",
-    desc: "Custom beds, plus repairs for frames, headboards and bases.",
-    image: "/photo-gallery/gallery_image10.jpeg",
-    alt: "Bed from our completed work",
-    newLabel: "New Bed",
-    newHref: "/new-bed",
-    repairLabel: "Bed Repair",
-    repairHref: "/bed-repair",
-  },
-  {
-    title: "Highback Chair",
-    desc: "Statement chairs, made new or restored to their best.",
-    image: "/photo-gallery/gallery_image14.jpeg",
-    alt: "Highback chair from our completed work",
-    newLabel: "New Highback Chair",
-    newHref: "/new-highback-chair",
-    repairLabel: "Highback Chair Repair",
-    repairHref: "/highback-chair-repair",
-  },
-  {
-    title: "Dining Chair",
-    desc: "Matching sets built to order, or steady, polished repairs.",
-    image: "/photo-gallery/gallery_image20.jpeg",
-    alt: "Dining chairs from our completed work",
-    newLabel: "New Dining Chair",
-    newHref: "/new-dining-chair",
-    repairLabel: "Dining Chair Repair",
-    repairHref: "/dining-chair-repair",
+    desc: "Trusted by families across Sikandarpur, DLF Phase 1–3, MG Road, Golf Course Road, and Delhi NCR.",
   },
 ];
 
@@ -253,11 +180,10 @@ const inputState = (error) =>
     ? "border-red-400 focus:border-red-400 focus:ring-red-400/15"
     : "border-[var(--color-border)]";
 
-// Styled like a heading but NOT a heading tag, so the page keeps one clean h1 > h2 > h3 outline for SEO
 const formTitle =
   "font-[family-name:var(--font-heading)] font-medium text-[var(--color-heading)]";
 
-/* ---------- Enquiry form (own state, so typing never re-renders the page) ---------- */
+/* ---------- Enquiry form ---------- */
 function EnquiryForm() {
   const [values, setValues] = useState(INITIAL);
   const [errors, setErrors] = useState({});
@@ -267,7 +193,9 @@ function EnquiryForm() {
   const handleChange = (e) => {
     const { name, value } = e.target;
     setValues((p) => ({ ...p, [name]: value }));
-    if (errors[name]) setErrors((p) => ({ ...p, [name]: undefined }));
+    if (errors[name]) {
+      setErrors((p) => ({ ...p, [name]: undefined }));
+    }
   };
 
   const handleSubmit = async (e) => {
@@ -334,7 +262,7 @@ function EnquiryForm() {
             <span className="font-medium text-[var(--color-heading)]">
               {values.service}
             </span>
-            . Our team will call you within 24 hours.
+            . Our team from {BRAND_NAME} will call you within 24 hours.
           </p>
           <button
             type="button"
@@ -362,7 +290,13 @@ function EnquiryForm() {
               Get a free quote
             </p>
             <p className="mt-1.5 text-sm text-[var(--color-muted)]">
-              Tell us what you need. We reply within 24 hours.
+              Tell us what you need. Or email{" "}
+              <a
+                href={`mailto:${EMAIL}`}
+                className="underline decoration-[var(--color-bronze)]/50 underline-offset-2 hover:text-[var(--color-heading)]"
+              >
+                {EMAIL}
+              </a>
             </p>
           </div>
 
@@ -423,7 +357,7 @@ function EnquiryForm() {
                 type="tel"
                 inputMode="tel"
                 autoComplete="tel"
-                placeholder="+91 63985 55038"
+                placeholder={PHONE_LABEL}
                 value={values.phone}
                 onChange={handleChange}
                 disabled={loading}
@@ -514,7 +448,7 @@ function EnquiryForm() {
               value={values.message}
               onChange={handleChange}
               disabled={loading}
-              className={`${inputBase} ${inputState(false)} resize-none`}
+              className={`${inputBase} ${inputState()} resize-none`}
             />
           </div>
 
@@ -564,7 +498,6 @@ function EnquiryForm() {
 function Hero() {
   const root = useRef(null);
 
-  // Slow parallax on the background (skipped for reduced motion)
   useGSAP(
     () => {
       const mm = gsap.matchMedia();
@@ -581,7 +514,7 @@ function Hero() {
         });
       });
     },
-    { scope: root },
+    { scope: root }
   );
 
   return (
@@ -593,7 +526,8 @@ function Hero() {
       <div className="hero-bg absolute inset-x-0 -top-[15%] -z-20 h-[130%] will-change-transform">
         <Image
           src={HERO_IMAGE}
-          alt=""
+          alt="Comfortify furniture repair and custom upholstery workshop in Sikandarpur, Gurugram"
+          title="About Comfortify — Near Sikandarpur Metro Station, Gurugram"
           fill
           priority
           quality={80}
@@ -607,11 +541,11 @@ function Hero() {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-[var(--color-heading)]/80 via-[var(--color-heading)]/30 to-transparent"
+        className="absolute inset-0 -z-10 bg-gradient-to-r from-[var(--color-heading)]/85 via-[var(--color-heading)]/35 to-transparent"
       />
 
       <div className="mx-auto grid min-h-[100svh] w-full max-w-7xl items-center gap-10 px-5 pb-14 pt-28 sm:px-8 sm:pt-32 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:px-12 lg:pb-20">
-        {/* LEFT: title, paragraph, 2 CTAs */}
+        {/* LEFT: title, paragraph, location badge, 2 CTAs */}
         <motion.div
           variants={container}
           initial="hidden"
@@ -623,7 +557,7 @@ function Hero() {
             className="inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.3em] text-[color-mix(in_srgb,var(--color-bronze),white_35%)]"
           >
             <span className="h-px w-8 bg-current" />
-            About Us
+            About Comfortify
           </motion.span>
 
           <motion.h1
@@ -631,9 +565,9 @@ function Hero() {
             variants={rise}
             className="mt-5 text-4xl leading-[1.05] tracking-tight !text-[var(--color-background)] sm:text-5xl lg:text-6xl xl:text-[4.25rem]"
           >
-            Crafting furniture and interiors with{" "}
+            Crafting &amp; restoring furniture with{" "}
             <span className="italic text-[color-mix(in_srgb,var(--color-bronze),white_35%)]">
-              heart
+              honest care
             </span>
           </motion.h1>
 
@@ -641,9 +575,21 @@ function Hero() {
             variants={rise}
             className="mt-5 max-w-xl text-base leading-relaxed text-[var(--color-border)] sm:text-lg"
           >
-            For over 15 years we have been repairing and building sofas, beds
-            and chairs for homes across Delhi NCR. Talk to our team and get a
-            free quote.
+            Based in Sikandarpur, Gurugram—right near Sikandarpur Metro
+            Station—Comfortify has spent over 15 years repairing and building
+            custom sofas, beds, recliners, and dining chairs for homes across
+            Delhi NCR. Call us for a free home inspection and clear quote.
+          </motion.p>
+
+          <motion.p
+            variants={rise}
+            className="mt-4 inline-flex items-center gap-2 text-xs font-medium text-[var(--color-background)]/85 sm:text-sm"
+          >
+            <FiMapPin
+              aria-hidden="true"
+              className="h-4 w-4 shrink-0 text-[color-mix(in_srgb,var(--color-bronze),white_35%)]"
+            />
+            {ADDRESS_SHORT}
           </motion.p>
 
           <motion.div
@@ -683,7 +629,7 @@ function Hero() {
   );
 }
 
-/* ---------- Count-up: writes straight to the DOM, so zero re-renders ---------- */
+/* ---------- Count-up counter ---------- */
 function Counter({ to, suffix }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "0px 0px -10% 0px" });
@@ -694,7 +640,7 @@ function Counter({ to, suffix }) {
     const node = ref.current;
 
     if (reduceMotion) {
-      node.textContent = to;
+      node.textContent = String(to);
       return;
     }
 
@@ -702,7 +648,7 @@ function Counter({ to, suffix }) {
       duration: 2,
       ease: EASE,
       onUpdate: (v) => {
-        node.textContent = Math.round(v);
+        node.textContent = String(Math.round(v));
       },
     });
     return () => controls.stop();
@@ -716,7 +662,7 @@ function Counter({ to, suffix }) {
   );
 }
 
-/* ---------- Shared section heading (eyebrow + h2 + optional paragraph) ---------- */
+/* ---------- Shared section heading ---------- */
 function SectionHead({ id, eyebrow, children, text, center = true }) {
   return (
     <motion.div
@@ -766,14 +712,14 @@ function Experience() {
         <SectionHead
           id="experience-heading"
           eyebrow="Our Experience"
-          text="Our numbers come from years of honest work and happy homes."
+          text="Our numbers come from years of honest work and happy homes across Sikandarpur, Gurugram, and Delhi NCR."
         >
           Built on trust,{" "}
           <span className="italic text-[var(--color-bronze)]">crafted</span>{" "}
           with care
         </SectionHead>
 
-        {/* Stats: each title is an h3 */}
+        {/* Stats */}
         <motion.ul
           variants={container}
           initial="hidden"
@@ -834,7 +780,7 @@ function Experience() {
   );
 }
 
-/* ---------- SECTION 3: What makes us different (fits one screen) ---------- */
+/* ---------- SECTION 3: What makes us different ---------- */
 function Different() {
   return (
     <section
@@ -842,7 +788,7 @@ function Different() {
       className="relative flex w-full items-center overflow-hidden bg-[var(--color-surface)]/60 py-12 sm:py-16 md:min-h-[100svh] md:py-10 lg:h-[100svh] lg:min-h-[34rem] lg:py-0"
     >
       <div className="mx-auto grid w-full max-w-7xl items-center gap-8 px-5 sm:px-8 md:gap-6 lg:grid-cols-12 lg:gap-14 lg:px-12">
-        {/* LEFT: image (height shrinks from md and up, based on screen height) */}
+        {/* LEFT: image */}
         <motion.div
           initial={{ opacity: 0, y: 36 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -857,7 +803,8 @@ function Different() {
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1.75rem] bg-[var(--color-surface)] sm:rounded-[2rem] md:aspect-auto md:h-[34svh] lg:h-[68svh] lg:max-h-[38rem]">
             <Image
               src={DIFFERENT_IMAGE}
-              alt="A finished sofa from our own workshop"
+              alt="Finished sofa from Comfortify's workshop near Sikandarpur Metro Station, Gurugram"
+              title="Comfortify Workshop — Sikandarpur, Gurugram"
               fill
               quality={85}
               sizes="(max-width: 1023px) 100vw, 50vw"
@@ -865,7 +812,7 @@ function Different() {
             />
             <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-[var(--color-background)] px-4 py-2 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[var(--color-heading)] shadow-sm sm:bottom-5 sm:left-5 sm:text-xs">
               <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-bronze)]" />
-              Made in our workshop
+              Workshop in Sikandarpur, Gurugram
             </span>
           </div>
         </motion.div>
@@ -900,11 +847,12 @@ function Different() {
             variants={rise}
             className="mt-4 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] lg:text-[1.05rem]"
           >
-            Plenty of shops repair and sell furniture. We do it differently:
-            every piece is made or restored in our own workshop, you get a free
-            home inspection with a clear fixed quote, and we give honest advice
-            on whether to repair or build new. Every job comes with a written
-            warranty and free pickup and delivery.
+            Most local shops just take a rough guess over the phone or outsource
+            your furniture to someone else. At Comfortify, everything happens in
+            our own workshop near Sikandarpur Metro Station, Gurugram. We visit
+            your home for a free inspection, give you a clear fixed quote, and
+            tell you honestly whether a repair makes more sense than buying
+            new—backed by a written warranty and free pickup and delivery.
           </motion.p>
 
           <motion.div
@@ -945,7 +893,7 @@ function WhyChoose() {
         <SectionHead
           id="why-heading"
           eyebrow="Why Choose Us"
-          text="Six reasons homes across Delhi NCR trust us with their furniture."
+          text="Six reasons homes across Sikandarpur, Gurugram, and Delhi NCR trust Comfortify with their furniture."
         >
           Why you should{" "}
           <span className="italic text-[var(--color-bronze)]">choose</span> us
@@ -981,127 +929,6 @@ function WhyChoose() {
   );
 }
 
-/* ---------- SECTION 5: Services we provide (h2 > h3) ---------- */
-function ServicesProvided() {
-  return (
-    <section
-      aria-labelledby="services-heading"
-      className="relative w-full overflow-hidden bg-[color-mix(in_srgb,var(--color-surface),var(--color-border))] py-16 sm:py-24 lg:py-28"
-    >
-      <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12">
-        <SectionHead
-          id="services-heading"
-          eyebrow="What We Do"
-          text="Choose a category, then pick a brand new piece or a repair. Every job comes with a free quote."
-        >
-          Services we{" "}
-          <span className="italic text-[var(--color-bronze)]">provide</span>
-        </SectionHead>
-
-        <motion.nav
-          aria-label="Services we provide"
-          variants={container}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, amount: 0.05 }}
-          className="mt-12 sm:mt-14"
-        >
-          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
-            {OFFERINGS.map((o) => (
-              <motion.li
-                key={o.title}
-                variants={rise}
-                className="group flex flex-col rounded-[1.75rem] bg-[var(--color-background)] p-3 shadow-[0_18px_40px_-28px_rgba(51,45,39,0.35)] transition-[translate,box-shadow] duration-500 hover:-translate-y-1 hover:shadow-[0_28px_60px_-28px_rgba(51,45,39,0.45)] sm:rounded-[2rem]"
-              >
-                <div className="relative h-52 w-full overflow-hidden rounded-[1.25rem] sm:h-56 sm:rounded-3xl">
-                  <Image
-                    src={o.image}
-                    alt={o.alt}
-                    fill
-                    quality={80}
-                    sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
-                    className="object-cover object-center transition-transform duration-[1200ms] ease-out group-hover:scale-105"
-                  />
-                </div>
-
-                <div className="flex flex-1 flex-col px-3 pb-3 pt-5 sm:px-4 sm:pb-4">
-                  <h3 className="text-2xl leading-tight tracking-tight sm:text-[1.75rem]">
-                    {o.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--color-paragraph)]">
-                    {o.desc}
-                  </p>
-
-                  <div className="mt-auto grid grid-cols-2 gap-2.5 pt-5">
-                    <Link
-                      href={o.newHref}
-                      aria-label={o.newLabel}
-                      className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[var(--color-button)] px-4 py-2.5 text-xs font-medium text-[var(--color-button-text)] transition-colors duration-300 hover:bg-[var(--color-button-hover)] sm:text-sm"
-                    >
-                      New
-                      <FiArrowUpRight
-                        aria-hidden="true"
-                        className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                      />
-                    </Link>
-                    <Link
-                      href={o.repairHref}
-                      aria-label={o.repairLabel}
-                      className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[var(--color-heading)]/25 px-4 py-2.5 text-xs font-medium text-[var(--color-heading)] transition-colors duration-300 hover:bg-[var(--color-heading)] hover:text-[var(--color-background)] sm:text-sm"
-                    >
-                      <FiTool aria-hidden="true" className="h-3.5 w-3.5" />
-                      Repair
-                    </Link>
-                  </div>
-                </div>
-              </motion.li>
-            ))}
-
-            {/* 6th tile: call / WhatsApp, so the grid ends evenly */}
-            <motion.li
-              variants={rise}
-              className="flex flex-col justify-between rounded-[1.75rem] bg-[var(--color-bronze)] p-6 sm:rounded-[2rem] sm:p-8"
-            >
-              <div>
-                <span className="text-[0.68rem] font-semibold uppercase tracking-[0.25em] text-[var(--color-background)]/80">
-                  Need help choosing?
-                </span>
-                <h3 className="mt-3 text-3xl leading-[1.1] tracking-tight !text-[var(--color-background)] sm:text-4xl">
-                  Not sure what you{" "}
-                  <span className="italic text-[#F4E3C8]">need</span>?
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[var(--color-background)]/90">
-                  Send us a photo or call us. We will tell you honestly whether
-                  to repair or build new.
-                </p>
-              </div>
-
-              <div className="mt-6 flex flex-wrap items-center gap-2.5">
-                <a
-                  href={PHONE_HREF}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--color-background)] px-5 py-2.5 text-xs font-medium text-[var(--color-heading)] transition-colors duration-300 hover:bg-[var(--color-heading)] hover:text-[var(--color-background)] sm:text-sm"
-                >
-                  <FiPhone aria-hidden="true" className="h-4 w-4" />
-                  Call Us
-                </a>
-                <a
-                  href={WHATSAPP_HREF}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-white/40 px-5 py-2.5 text-xs font-medium text-[var(--color-background)] transition-colors duration-300 hover:bg-[var(--color-background)] hover:text-[var(--color-heading)] sm:text-sm"
-                >
-                  <FaWhatsapp aria-hidden="true" className="h-4 w-4" />
-                  WhatsApp
-                </a>
-              </div>
-            </motion.li>
-          </ul>
-        </motion.nav>
-      </div>
-    </section>
-  );
-}
-
 /* ---------- Page ---------- */
 function About() {
   return (
@@ -1111,7 +938,7 @@ function About() {
         <Experience />
         <Different />
         <WhyChoose />
-        <ServicesProvided />
+        <Navigation />
         <ContactSection />
         <Faqs />
       </main>
