@@ -6,6 +6,7 @@ import WhoWeAre from "../components/WhoWeAre";
 import Section4 from "../components/Section4";
 import Faqs from "../components/Faqs";
 import ContactSection from "@/components/Form/ContactSection";
+import RelatedServices from "../components/RelatedServices";
 function ServicePage({ data }) {
 
   return (
@@ -16,6 +17,7 @@ function ServicePage({ data }) {
       <WhoWeAre></WhoWeAre>
       <Section4 data={data.section4}></Section4> 
       <ContactSection></ContactSection>
+      <RelatedServices slug={data.slug} />
       <Faqs faqs={data.faq.faqs} />
     </>
   );

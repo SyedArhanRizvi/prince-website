@@ -366,8 +366,8 @@ function ContactSection({ headingAsH1 = false } = {}) {
                   variants={rise}
                   className="cf-heading-exempt mt-3 text-[30px] leading-[1.12] tracking-tight text-[var(--color-heading)] sm:text-[38px] lg:text-[44px] xl:text-[50px]"
                 >
-                  Let&rsquo;s bring your furniture{" "}
-                  <span className="italic text-[var(--color-bronze)]">back to life</span>
+                  Sofa &amp; furniture repair in{" "}
+                  <span className="italic text-[var(--color-bronze)]">Gurugram, Delhi NCR</span>
                 </motion.h1>
               ) : (
                 <motion.h2

@@ -23,7 +23,7 @@ const dmSans = DM_Sans({
    Not exported on purpose: Next.js only allows specific exports
    (metadata, viewport, default...) from a layout file. */
 const SITE_URL = "https://www.comfortify.in"; // canonical host the live site serves on
-const LOGO_PATH = "/logo2/craftify-white-logo.png"; // same logo as the footer
+const SCHEMA_LOGO_PATH = "/logo2/craftify-white-logo.png"; // footer logo, for schema
 const INSTAGRAM_URL = "https://www.instagram.com/visit_comfortify.in/";
 const FACEBOOK_URL = "https://www.facebook.com/share/1KmrvdWeNB/";
 
@@ -64,21 +64,12 @@ export const metadata = {
     title: "Comfortify | Sofas, Beds, Recliners & High-Back Chairs in Gurugram",
     description:
       "Dedicated to sofas, beds, recliners, and high-back chairs across Gurugram and Delhi NCR. Call +91 63985 55038 or chat on WhatsApp.",
-    images: [
-      {
-        url: LOGO_PATH,
-        width: 2172,
-        height: 724,
-        alt: "Comfortify logo",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Comfortify | Sofas, Beds, Recliners & High-Back Chairs — Gurugram & Delhi NCR",
     description:
       "Repair and custom builds for sofas, beds, recliners, and high-back chairs. Call +91 63985 55038.",
-    images: [LOGO_PATH],
   },
   other: {
     "contact:phone_number": "+916398555038",
@@ -94,7 +85,7 @@ const businessSchema = {
   "@id": `${SITE_URL}/#business`,
   name: "Comfortify",
   url: `${SITE_URL}/`,
-  logo: `${SITE_URL}${LOGO_PATH}`,
+  logo: `${SITE_URL}${SCHEMA_LOGO_PATH}`,
   telephone: "+916398555038",
   email: HOME_CONTACT.email,
   priceRange: "₹₹",

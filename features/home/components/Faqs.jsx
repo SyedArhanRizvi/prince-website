@@ -38,7 +38,7 @@ const default_faqs = [
   {
     id: 7,
     quetion: "What warranty do you provide on custom builds and repairs?",
-    ans: "We offer a 5 to 10-year structural warranty on wooden frames and 2 to 5 years on foam resilience and mechanisms.",
+    ans: "We offer a 5-year warranty on custom builds and repairs, covering the wooden frame, foam, fabric and workmanship as per the approved quotation.",
   },
   {
     id: 8,
