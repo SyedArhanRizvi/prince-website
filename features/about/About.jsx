@@ -41,7 +41,7 @@ const EASE = [0.22, 1, 0.36, 1];
 const BRAND_NAME = "Comfortify";
 const PHONE_LABEL = "+91 63985 55038";
 const PHONE_HREF = "tel:+916398555038";
-const EMAIL = "connect.comfortify@gmail.com";
+const EMAIL = "contact.comfortify@gmail.com";
 const WHATSAPP_HREF =
   "https://wa.me/916398555038?text=Hi%20Comfortify%2C%20I%20would%20like%20to%20enquire%20about%20furniture%20repair%20or%20custom%20furniture.";
 

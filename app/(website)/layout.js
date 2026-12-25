@@ -23,13 +23,16 @@ const dmSans = DM_Sans({
    Not exported on purpose: Next.js only allows specific exports
    (metadata, viewport, default...) from a layout file. */
 const SITE_URL = "https://comfortify.in";
+const LOGO_PATH = "/logo2/craftify-white-logo.png"; // same logo as the footer
+const INSTAGRAM_URL = "https://www.instagram.com/visit_comfortify.in/";
+const FACEBOOK_URL = "https://www.facebook.com/share/1KmrvdWeNB/";
 
 const HOME_CONTACT = {
   phoneLabel: "+91 63985 55038",
   callHref: "tel:+916398555038",
   whatsappHref:
     "https://wa.me/916398555038?text=Hi%20Comfortify%2C%20I%20need%20help%20with%20a%20sofa%2C%20bed%2C%20recliner%2C%20or%20high-back%20chair%20in%20Gurugram.",
-  email: "connect.comfortify@gmail.com",
+  email: "contact.comfortify@gmail.com",
 };
 
 /* ---------- Metadata (applies to every page) ---------- */
@@ -63,10 +66,10 @@ export const metadata = {
       "Dedicated to sofas, beds, recliners, and high-back chairs across Gurugram and Delhi NCR. Call +91 63985 55038 or chat on WhatsApp.",
     images: [
       {
-        url: "/services/new-sofa/why-choose-us.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Comfortify sofas, beds, recliners, and high-back chairs in Gurugram",
+        url: LOGO_PATH,
+        width: 2172,
+        height: 724,
+        alt: "Comfortify logo",
       },
     ],
   },
@@ -75,7 +78,7 @@ export const metadata = {
     title: "Comfortify | Sofas, Beds, Recliners & High-Back Chairs — Gurugram & Delhi NCR",
     description:
       "Repair and custom builds for sofas, beds, recliners, and high-back chairs. Call +91 63985 55038.",
-    images: ["/services/new-sofa/why-choose-us.jpg"],
+    images: [LOGO_PATH],
   },
   other: {
     "contact:phone_number": "+916398555038",
@@ -91,6 +94,7 @@ const businessSchema = {
   "@id": `${SITE_URL}/#business`,
   name: "Comfortify",
   url: `${SITE_URL}/`,
+  logo: `${SITE_URL}${LOGO_PATH}`,
   telephone: "+916398555038",
   email: HOME_CONTACT.email,
   priceRange: "₹₹",
@@ -103,7 +107,7 @@ const businessSchema = {
     addressCountry: "IN",
   },
   areaServed: ["Gurugram", "Delhi NCR", "New Delhi", "Noida", "Ghaziabad"],
-  sameAs: ["https://wa.me/916398555038"],
+  sameAs: [INSTAGRAM_URL, FACEBOOK_URL, "https://wa.me/916398555038"],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Sofas, Beds, Recliners & High-Back Chairs",
