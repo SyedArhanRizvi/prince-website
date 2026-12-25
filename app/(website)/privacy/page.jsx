@@ -127,7 +127,7 @@ export default function PrivacyPolicyPage() {
           <h1 className="mt-4 max-w-3xl text-4xl leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
             Privacy <span className="italic text-[var(--color-bronze)]">Policy</span>
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg">
+          <p className="cf-supporting-para mt-5 max-w-2xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg">
             Your trust matters to us. We keep your details private and we never share them with anyone.
           </p>
           <p className="mt-4 text-sm text-[var(--color-muted)]">Last updated: {UPDATED}</p>
@@ -225,7 +225,7 @@ export default function PrivacyPolicyPage() {
                 >
                   Questions about this <span className="italic text-[#F4E3C8]">policy</span>?
                 </h2>
-                <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--color-background)]/90 sm:text-base">
+                <p className="cf-supporting-para mt-3 max-w-xl text-sm leading-relaxed text-[var(--color-background)]/90 sm:text-base">
                   If you have any question about your data or about this policy, or if you want your information
                   deleted, please get in touch.
                 </p>

@@ -65,7 +65,7 @@ export default function NotFound() {
 
           <motion.p
             variants={rise}
-            className="mt-5 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
+            className="cf-supporting-para mt-5 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
           >
             The page you are looking for may have moved or no longer exists. Go back home, or contact us and
             we will help you find what you need.

@@ -573,7 +573,7 @@ function Hero() {
 
           <motion.p
             variants={rise}
-            className="mt-5 max-w-xl text-base leading-relaxed text-[var(--color-border)] sm:text-lg"
+            className="cf-supporting-para mt-5 max-w-xl text-base leading-relaxed text-[var(--color-border)] sm:text-lg"
           >
             Based in Sikandarpur, Gurugram—right near Sikandarpur Metro
             Station—Comfortify has spent over 15 years repairing and building
@@ -692,7 +692,7 @@ function SectionHead({ id, eyebrow, children, text, center = true }) {
       {text && (
         <motion.p
           variants={rise}
-          className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
+          className="cf-supporting-para mt-5 max-w-2xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
         >
           {text}
         </motion.p>
@@ -845,7 +845,7 @@ function Different() {
 
           <motion.p
             variants={rise}
-            className="mt-4 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] lg:text-[1.05rem]"
+            className="cf-supporting-para mt-4 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] lg:text-[1.05rem]"
           >
             Most local shops just take a rough guess over the phone or outsource
             your furniture to someone else. At Comfortify, everything happens in

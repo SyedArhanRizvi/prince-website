@@ -201,7 +201,7 @@ function Section4({ data }: Section4Props) {
                 transition: { duration: 0.9, ease: EASE, delay: 0.25 },
               }}
               viewport={{ once: true, amount: 0.25 }}
-              className="mt-3 max-w-3xl text-xs leading-relaxed text-[var(--color-background)]/75 sm:text-sm lg:max-w-4xl lg:text-[15px]"
+              className="cf-supporting-para mt-3 max-w-3xl text-xs leading-relaxed text-[var(--color-background)]/75 sm:text-sm lg:max-w-4xl lg:text-[15px]"
             >
               {data.para}
             </motion.p>

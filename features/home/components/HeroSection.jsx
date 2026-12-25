@@ -90,7 +90,7 @@ function HeroSection() {
 
         <motion.p
           variants={fadeUp}
-          className="mt-5 max-w-md text-sm leading-relaxed text-[var(--color-border)] sm:mt-6 sm:max-w-xl sm:text-base md:max-w-2xl md:text-lg"
+          className="cf-supporting-para mt-5 max-w-md text-sm leading-relaxed text-[var(--color-border)] sm:mt-6 sm:max-w-xl sm:text-base md:max-w-2xl md:text-lg"
         >
           Bespoke furniture building and on-site upholstery restoration across
           Delhi NCR tailored to your space for lasting comfort.

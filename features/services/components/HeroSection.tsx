@@ -399,7 +399,7 @@ function EnquiryForm({
       {(formTitle || formDescription) && (
         <div className="sm:col-span-2">
           {formTitle && (
-            <h2 className="text-2xl leading-tight tracking-tight sm:text-3xl xl:text-4xl">
+            <h2 className="cf-heading-exempt text-2xl leading-tight tracking-tight sm:text-3xl xl:text-4xl">
               {formTitle}
             </h2>
           )}
@@ -640,7 +640,7 @@ function HeroSection({ dynamicData, config, onSubmit }: HeroSectionProps) {
               {description && (
                 <motion.p
                   variants={fade}
-                  className="mt-5 max-w-2xl text-[clamp(1rem,1.35vw,1.25rem)] leading-relaxed text-[var(--color-background)]/80 sm:mt-6"
+                  className="cf-supporting-para mt-5 max-w-2xl text-[clamp(1rem,1.35vw,1.25rem)] leading-relaxed text-[var(--color-background)]/80 sm:mt-6"
                 >
                   {description}
                 </motion.p>

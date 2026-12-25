@@ -437,7 +437,7 @@ function Section3({ data }: Section3Props) {
           {data?.para && (
             <motion.p
               variants={fade}
-              className="mx-auto mt-3 max-w-3xl text-center text-sm leading-relaxed text-[var(--color-paragraph)] sm:mt-4 sm:text-base lg:text-lg"
+              className="cf-supporting-para mx-auto mt-3 max-w-3xl text-center text-sm leading-relaxed text-[var(--color-paragraph)] sm:mt-4 sm:text-base lg:text-lg"
             >
               {data.para}
             </motion.p>

@@ -44,3 +44,67 @@ h6 {
   font-weight: 500;
   color: var(--color-heading);
 }
+
+/* ---------- Typography consistency lock (all pages) ----------
+   Section H1 = 56px, section H2 = 50px, supporting paragraph = 19px
+   on xl screens and above, stepping down responsively below xl so
+   headings never overflow on mobile. This lock wins over per-component
+   Tailwind text-size classes; card/form titles opt out with
+   .cf-heading-exempt, and section intro paragraphs opt in with
+   .cf-supporting-para. */
+h1:not(.cf-heading-exempt) {
+  font-size: 34px !important;
+  line-height: 1.1 !important;
+}
+
+h2:not(.cf-heading-exempt):not(.sr-only) {
+  font-size: 30px !important;
+  line-height: 1.12 !important;
+}
+
+.cf-supporting-para {
+  font-size: 16px !important;
+  line-height: 1.65 !important;
+}
+
+@media (min-width: 640px) {
+  h1:not(.cf-heading-exempt) {
+    font-size: 42px !important;
+  }
+
+  h2:not(.cf-heading-exempt):not(.sr-only) {
+    font-size: 38px !important;
+  }
+
+  .cf-supporting-para {
+    font-size: 17px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  h1:not(.cf-heading-exempt) {
+    font-size: 50px !important;
+  }
+
+  h2:not(.cf-heading-exempt):not(.sr-only) {
+    font-size: 44px !important;
+  }
+
+  .cf-supporting-para {
+    font-size: 18px !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  h1:not(.cf-heading-exempt) {
+    font-size: 56px !important;
+  }
+
+  h2:not(.cf-heading-exempt):not(.sr-only) {
+    font-size: 50px !important;
+  }
+
+  .cf-supporting-para {
+    font-size: 19px !important;
+  }
+}

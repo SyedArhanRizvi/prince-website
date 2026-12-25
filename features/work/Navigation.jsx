@@ -215,7 +215,7 @@ function Navigation() {
               Custom Furniture Built New or Restored at Your Home
             </h2>
           </div>
-          <p className="head-item max-w-md text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-base lg:text-right">
+          <p className="cf-supporting-para head-item max-w-md text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-base lg:text-right">
             Choose whether you need a made-to-measure piece built from scratch
             at our workshop or full structural repair and re-upholstery for
             furniture you already own across Noida, Ghaziabad, Gurugram, and
