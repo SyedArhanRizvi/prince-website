@@ -275,7 +275,7 @@ function DetailRow({ icon: Icon, label, value, href, title }) {
 }
 
 /* ---------- Section ---------- */
-function ContactSection() {
+function ContactSection({ headingAsH1 = false } = {}) {
   const router = useRouter();
   const [values, setValues] = useState(INITIAL);
   const [errors, setErrors] = useState({});
@@ -360,14 +360,25 @@ function ContactSection() {
                 Get In Touch
               </motion.span>
 
-              <motion.h2
-                id="contact-heading"
-                variants={rise}
-                className="mt-3 text-3xl leading-[1.08] tracking-tight text-[var(--color-heading)] sm:text-4xl lg:text-5xl"
-              >
-                Let&rsquo;s bring your furniture{" "}
-                <span className="italic text-[var(--color-bronze)]">back to life</span>
-              </motion.h2>
+              {headingAsH1 ? (
+                <motion.h1
+                  id="contact-heading"
+                  variants={rise}
+                  className="cf-heading-exempt mt-3 text-[30px] leading-[1.12] tracking-tight text-[var(--color-heading)] sm:text-[38px] lg:text-[44px] xl:text-[50px]"
+                >
+                  Let&rsquo;s bring your furniture{" "}
+                  <span className="italic text-[var(--color-bronze)]">back to life</span>
+                </motion.h1>
+              ) : (
+                <motion.h2
+                  id="contact-heading"
+                  variants={rise}
+                  className="mt-3 text-3xl leading-[1.08] tracking-tight text-[var(--color-heading)] sm:text-4xl lg:text-5xl"
+                >
+                  Let&rsquo;s bring your furniture{" "}
+                  <span className="italic text-[var(--color-bronze)]">back to life</span>
+                </motion.h2>
+              )}
 
               <motion.p
                 variants={rise}

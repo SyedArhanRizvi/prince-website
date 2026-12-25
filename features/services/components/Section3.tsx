@@ -38,7 +38,7 @@ type Section3Props = {
 };
 
 /* ---------- Constants ---------- */
-const BRAND = "Sophisticate Decor";
+const BRAND = "Comfortify";
 const DEFAULT_PHONE = "916398555038";
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
