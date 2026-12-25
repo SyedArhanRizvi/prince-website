@@ -225,7 +225,7 @@ function ChapterPanel({ chapter, className = "" }) {
 
       <motion.p
         variants={fade}
-        className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-paragraph)] sm:mt-5 sm:text-base"
+        className="cf-supporting-para mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-paragraph)] sm:mt-5 sm:text-base"
       >
         {chapter.text}
       </motion.p>

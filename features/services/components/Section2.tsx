@@ -153,7 +153,7 @@ function Section2({ data }: Section2Props) {
               {data?.para && (
                 <motion.p
                   variants={fade}
-                  className="mt-4 max-w-2xl text-[clamp(0.95rem,1.2vw,1.125rem)] leading-relaxed text-[var(--color-paragraph)] sm:mt-5"
+                  className="cf-supporting-para mt-4 max-w-2xl text-[clamp(0.95rem,1.2vw,1.125rem)] leading-relaxed text-[var(--color-paragraph)] sm:mt-5"
                 >
                   {data.para}
                 </motion.p>

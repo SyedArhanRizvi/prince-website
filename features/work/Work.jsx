@@ -223,7 +223,7 @@ function EnquiryForm() {
           >
             <FiCheck aria-hidden="true" className="h-7 w-7 sm:h-8 sm:w-8" />
           </motion.span>
-          <h2 ref={successRef} tabIndex={-1} className="mt-5 text-2xl outline-none sm:text-3xl">
+          <h2 ref={successRef} tabIndex={-1} className="cf-heading-exempt mt-5 text-2xl outline-none sm:text-3xl">
             Thank you, {values.name.trim().split(" ")[0]}!
           </h2>
           <p className="mt-2.5 max-w-xs text-xs leading-relaxed text-[var(--color-paragraph)] sm:text-sm">
@@ -252,7 +252,7 @@ function EnquiryForm() {
           className="flex flex-col gap-3.5 sm:gap-4"
         >
           <div>
-            <h2 className="text-2xl sm:text-[1.9rem]">Get a free quote</h2>
+            <h2 className="cf-heading-exempt text-2xl sm:text-[1.9rem]">Get a free quote</h2>
             <p className="mt-1 text-xs text-[var(--color-muted)] sm:text-sm">
               Tell us what you need. We reply within 24 hours.
             </p>
@@ -495,7 +495,7 @@ function Hero() {
 
           <motion.p
             variants={rise}
-            className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-border)] sm:text-base lg:text-lg"
+            className="cf-supporting-para mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-border)] sm:text-base lg:text-lg"
           >
             Browse real sofa repair, bed restoration, recliner, and custom furniture
             projects across Delhi, Noida, Gurgaon, Ghaziabad, and Faridabad. Call us

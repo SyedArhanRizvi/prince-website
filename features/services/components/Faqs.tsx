@@ -227,7 +227,7 @@ function Faqs({
 
             <motion.p
               variants={fade}
-              className="mt-6 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
+              className="cf-supporting-para mt-6 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
             >
               {description}
             </motion.p>

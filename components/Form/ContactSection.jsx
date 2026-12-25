@@ -371,7 +371,7 @@ function ContactSection() {
 
               <motion.p
                 variants={rise}
-                className="mt-3.5 max-w-md text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-base"
+                className="cf-supporting-para mt-3.5 max-w-md text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-base"
               >
                 Tell us what you need: a repair, a custom build, or expert advice. We&rsquo;ll get
                 back to you within 24 hours with a free quote.
