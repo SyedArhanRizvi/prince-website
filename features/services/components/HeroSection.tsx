@@ -394,7 +394,7 @@ function EnquiryForm({
       noValidate
       aria-label="Enquiry form"
       aria-busy={loading}
-      className="relative grid grid-cols-1 gap-4 rounded-3xl border border-[var(--color-border)] bg-[var(--color-background)] p-5 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.55)] sm:grid-cols-2 sm:gap-4 sm:p-7 lg:gap-4 lg:p-7 xl:p-9"
+      className="relative grid grid-cols-1 gap-4 rounded-3xl border border-[var(--color-border)] bg-[var(--color-background)] p-5 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.55)] sm:grid-cols-2 sm:gap-4 sm:p-7 lg:gap-3.5 lg:p-6 xl:p-7"
     >
       {(formTitle || formDescription) && (
         <div className="sm:col-span-2">
@@ -527,7 +527,7 @@ function EnquiryForm({
           value={values.details}
           onChange={handleChange}
           disabled={locked}
-          className={`${inputClass} ${inputState()} h-24 resize-none sm:h-28 lg:h-24`}
+          className={`${inputClass} ${inputState()} h-24 resize-none sm:h-28 lg:h-20 xl:h-24`}
         />
       </Field>
 
@@ -593,7 +593,7 @@ function HeroSection({ dynamicData, config, onSubmit }: HeroSectionProps) {
     <MotionConfig reducedMotion="user">
       <section
         aria-label="Services"
-        className="relative isolate flex min-h-[100svh] w-full items-center bg-[var(--color-heading)] px-0 pb-20 pt-28 sm:pb-24 sm:pt-32 lg:min-h-[max(100svh,920px)] lg:pb-24 lg:pt-36"
+        className="relative isolate flex min-h-[100svh] w-full items-center bg-[var(--color-heading)] px-0 pb-20 pt-28 sm:pb-24 sm:pt-32 lg:min-h-[100svh] lg:pb-12 lg:pt-28 xl:pb-16 xl:pt-32"
       >
         {/* Dynamic background image */}
         {backgroundImage && (
