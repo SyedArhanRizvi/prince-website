@@ -22,7 +22,7 @@ const dmSans = DM_Sans({
 /* ---------- Site constants ----------
    Not exported on purpose: Next.js only allows specific exports
    (metadata, viewport, default...) from a layout file. */
-const SITE_URL = "https://comfortify.in";
+const SITE_URL = "https://www.comfortify.in"; // canonical host the live site serves on
 const LOGO_PATH = "/logo2/craftify-white-logo.png"; // same logo as the footer
 const INSTAGRAM_URL = "https://www.instagram.com/visit_comfortify.in/";
 const FACEBOOK_URL = "https://www.facebook.com/share/1KmrvdWeNB/";
@@ -106,7 +106,7 @@ const businessSchema = {
     postalCode: "122004",
     addressCountry: "IN",
   },
-  areaServed: ["Gurugram", "Delhi NCR", "New Delhi", "Noida", "Ghaziabad"],
+  areaServed: ["Gurugram", "Delhi NCR", "New Delhi", "Noida", "Greater Noida", "Ghaziabad"],
   sameAs: [INSTAGRAM_URL, FACEBOOK_URL, "https://wa.me/916398555038"],
   hasOfferCatalog: {
     "@type": "OfferCatalog",

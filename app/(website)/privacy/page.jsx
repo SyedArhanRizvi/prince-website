@@ -3,10 +3,10 @@ import { FiArrowUpRight, FiMail, FiMapPin, FiPhone } from "react-icons/fi";
 
 /* ---------- SEO ---------- */
 export const metadata = {
-  title: "Privacy Policy | Comfortify",
+  title: "Privacy Policy",
   description:
     "Read how Comfortify collects, uses and protects your personal information. We never sell or share your details with third parties.",
-  alternates: { canonical: "/privacy-policy" },
+  alternates: { canonical: "/privacy" },
 };
 
 /* ---------- Replace with your real details ---------- */
@@ -14,7 +14,7 @@ const BRAND = "Comfortify";
 const EMAIL = "contact.comfortify@gmail.com";
 const PHONE_LABEL = "+91 63985 55038";
 const PHONE_HREF = "tel:+916398555038";
-const ADDRESS = "Sector 62, Noida, Uttar Pradesh 201301";
+const ADDRESS = "Near Sikandarpur Metro Station, Gurugram, Haryana 122004";
 const UPDATED = "22 November 2026";
 
 /* ---------- Content (edit freely) ---------- */
