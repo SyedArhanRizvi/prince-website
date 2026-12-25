@@ -486,11 +486,10 @@ function Hero() {
             variants={rise}
             className="mt-4 text-3xl leading-[1.08] tracking-tight !text-[var(--color-background)] sm:text-5xl lg:text-6xl"
           >
-            Furniture and interiors we&rsquo;ve{" "}
+            Sofa repair &amp; custom furniture{" "}
             <span className="italic text-[color-mix(in_srgb,var(--color-bronze),white_35%)]">
-              crafted
-            </span>{" "}
-            with care
+              crafted in Delhi NCR
+            </span>
           </motion.h1>
 
           <motion.p

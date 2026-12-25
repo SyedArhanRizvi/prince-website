@@ -565,9 +565,9 @@ function Hero() {
             variants={rise}
             className="mt-5 text-4xl leading-[1.05] tracking-tight !text-[var(--color-background)] sm:text-5xl lg:text-6xl xl:text-[4.25rem]"
           >
-            Crafting &amp; restoring furniture with{" "}
+            Crafting &amp; restoring furniture in{" "}
             <span className="italic text-[color-mix(in_srgb,var(--color-bronze),white_35%)]">
-              honest care
+              Gurugram, Delhi NCR
             </span>
           </motion.h1>
 

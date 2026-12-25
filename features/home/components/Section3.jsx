@@ -31,7 +31,7 @@ const CHAPTERS = [
     ],
     image: {
       src: "/home/s3/Luxe Interior Design Showroom.jpg",
-      alt: "Spacious minimal living room with natural light and warm neutral tones",
+      alt: "Custom sofa made to order by Comfortify in Gurugram, Delhi NCR",
       caption: "Space with intention",
     },
     flip: false,
@@ -48,7 +48,7 @@ const CHAPTERS = [
     ],
     image: {
       src: "/home/s3/Living Room Sofa Upholstery Repair.jpg",
-      alt: "Luxury sofa with fine upholstery and handcrafted detailing",
+      alt: "Luxury custom sofa upholstery by Comfortify in Delhi NCR",
       caption: "Crafted to last",
     },
     flip: true,

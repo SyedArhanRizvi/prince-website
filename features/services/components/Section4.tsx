@@ -354,7 +354,7 @@ function Section4({ data }: Section4Props) {
                         className="absolute inset-0"
                       >
                         <Image
-                          src={'/services/Comfortify 5–10 Years Warranty.png'}
+                          src={m.imageSrc}
                           alt={m.imageAlt ?? m.title}
                           fill
                           quality={80}

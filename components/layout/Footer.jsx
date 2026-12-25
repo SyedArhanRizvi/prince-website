@@ -16,6 +16,11 @@ const SERVICES = [
   { title: "New Recliner", desc: "Plush, smooth-reclining designs", href: "/new-recliner" },
   { title: "Dining Chair Repair", desc: "Joints, seats and finishes", href: "/dining-chair-repair" },
   { title: "New Dining Chair", desc: "Elegant sets for every table", href: "/new-dining-chair" },
+  { title: "Bed Repair", desc: "Headboard, foam and fabric", href: "/bed-repair" },
+  { title: "New Bed", desc: "Upholstered, made to order", href: "/new-bed" },
+  { title: "High-Back Chair Repair", desc: "Foam refill and new cover", href: "/highback-chair-repair" },
+  { title: "New High-Back Chair", desc: "Wingback comfort, custom-made", href: "/new-highback-chair" },
+  { title: "Sofa Cum Bed Repair", desc: "Hinge and mechanism fix", href: "/sofa-cum-bed-repair" },
 ];
 
 const LINKS = [
@@ -84,9 +89,9 @@ function Footer() {
 
           {/* Services Links (Col 5-8) */}
           <div className="lg:col-span-5">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
               Our Craft & Services
-            </h3>
+            </p>
             <ul className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               {SERVICES.map((service) => (
                 <li key={service.href}>
@@ -110,9 +115,9 @@ function Footer() {
           {/* Quick Navigation & Direct Email (Col 9-12) */}
           <div className="lg:col-span-3 flex flex-col justify-between">
             <div>
-              <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
                 Navigation & Legal
-              </h3>
+              </p>
               <ul className="mt-5 flex flex-col gap-2.5">
                 {LINKS.map((link) => (
                   <li key={link.href}>
