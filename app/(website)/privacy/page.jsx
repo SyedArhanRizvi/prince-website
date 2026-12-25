@@ -3,17 +3,17 @@ import { FiArrowUpRight, FiMail, FiMapPin, FiPhone } from "react-icons/fi";
 
 /* ---------- SEO ---------- */
 export const metadata = {
-  title: "Privacy Policy | Your Brand Name",
+  title: "Privacy Policy | Comfortify",
   description:
-    "Read how Your Brand Name collects, uses and protects your personal information. We never sell or share your details with third parties.",
+    "Read how Comfortify collects, uses and protects your personal information. We never sell or share your details with third parties.",
   alternates: { canonical: "/privacy-policy" },
 };
 
 /* ---------- Replace with your real details ---------- */
-const BRAND = "Your Brand Name";
+const BRAND = "Comfortify";
 const EMAIL = "contact.comfortify@gmail.com";
 const PHONE_LABEL = "+91 63985 55038";
-const PHONE_HREF = "tel:+919398555038";
+const PHONE_HREF = "tel:+916398555038";
 const ADDRESS = "Sector 62, Noida, Uttar Pradesh 201301";
 const UPDATED = "22 November 2026";
 
@@ -97,7 +97,7 @@ const SECTIONS = [
     id: "third-party-links",
     title: "Third-Party Links",
     paras: [
-      "Our website may link to other services such as WhatsApp, Instagram, Facebook, LinkedIn or Google Maps. These services have their own privacy policies, and we are not responsible for how they handle your data.",
+      "Our website may link to other services such as WhatsApp, Instagram, Facebook or Google Maps. These services have their own privacy policies, and we are not responsible for how they handle your data.",
     ],
   },
   {

@@ -9,7 +9,6 @@ import {
   FiChevronDown,
   FiFacebook,
   FiInstagram,
-  FiLinkedin,
   FiMail,
   FiMapPin,
   FiPhone,
@@ -54,10 +53,9 @@ const DETAILS = [
 ];
 
 const SOCIALS = [
-  { icon: FiInstagram, label: "Instagram", href: "https://instagram.com/yourbrand" },
-  { icon: FiFacebook, label: "Facebook", href: "https://facebook.com/yourbrand" },
+  { icon: FiInstagram, label: "Instagram", href: "https://www.instagram.com/visit_comfortify.in/" },
+  { icon: FiFacebook, label: "Facebook", href: "https://www.facebook.com/share/1KmrvdWeNB/" },
   { icon: FaWhatsapp, label: "WhatsApp", href: WHATSAPP_HREF },
-  { icon: FiLinkedin, label: "LinkedIn", href: "https://linkedin.com/company/yourbrand" },
 ];
 
 const SERVICE_CATEGORIES = [
