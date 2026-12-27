@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Link from "next/link";
 import BlogCard from "@/components/blog/BlogCard";
 import BlogSidebar from "@/components/blog/BlogSidebar";
@@ -50,7 +51,23 @@ export async function generateMetadata({
   };
 }
 
-export default async function BlogsPage({ searchParams }: Props) {
+export default function BlogsPage({ searchParams }: Props) {
+  return (
+    <Suspense
+      fallback={
+        <main className="min-h-screen bg-(--color-background) py-20">
+          <div className="mx-auto max-w-7xl px-4 py-12">
+            <p className="text-sm">Loading blogs...</p>
+          </div>
+        </main>
+      }
+    >
+      <BlogsContent searchParams={searchParams} />
+    </Suspense>
+  );
+}
+
+async function BlogsContent({ searchParams }: Props) {
   const { selected, sort, q, page: requestedPage } = await readParams(searchParams);
   const category = selected.length === 1 ? selected[0] : undefined;
   const isFiltered = selected.length > 0 || q !== "";
