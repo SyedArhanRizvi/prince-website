@@ -2,11 +2,11 @@
 
 import Link from "next/link";
 import { FiArrowUpRight, FiPhone } from "react-icons/fi";
-import { FaInstagram, FaFacebookF, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
+import { FaInstagram, FaFacebookF, FaWhatsapp } from "react-icons/fa";
 import Image from "next/image";
 
 const PHONE_LABEL = "+91 63985 55038";
-const PHONE_HREF = "tel:+919398555038";
+const PHONE_HREF = "tel:+916398555038";
 const EMAIL = "contact.comfortify@gmail.com";
 
 const SERVICES = [
@@ -16,6 +16,11 @@ const SERVICES = [
   { title: "New Recliner", desc: "Plush, smooth-reclining designs", href: "/new-recliner" },
   { title: "Dining Chair Repair", desc: "Joints, seats and finishes", href: "/dining-chair-repair" },
   { title: "New Dining Chair", desc: "Elegant sets for every table", href: "/new-dining-chair" },
+  { title: "Bed Repair", desc: "Headboard, foam and fabric", href: "/bed-repair" },
+  { title: "New Bed", desc: "Upholstered, made to order", href: "/new-bed" },
+  { title: "High-Back Chair Repair", desc: "Foam refill and new cover", href: "/highback-chair-repair" },
+  { title: "New High-Back Chair", desc: "Wingback comfort, custom-made", href: "/new-highback-chair" },
+  { title: "Sofa Cum Bed Repair", desc: "Hinge and mechanism fix", href: "/sofa-cum-bed-repair" },
 ];
 
 const LINKS = [
@@ -27,10 +32,9 @@ const LINKS = [
 ];
 
 const SOCIALS = [
-  { icon: FaInstagram, label: "Instagram", href: "https://instagram.com" },
-  { icon: FaFacebookF, label: "Facebook", href: "https://facebook.com" },
-  { icon: FaLinkedinIn, label: "LinkedIn", href: "https://linkedin.com" },
-  { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/9163985 55038" },
+  { icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/visit_comfortify.in/" },
+  { icon: FaFacebookF, label: "Facebook", href: "https://www.facebook.com/share/1KmrvdWeNB/" },
+  { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/916398555038" },
 ];
 
 function Footer() {
@@ -46,13 +50,13 @@ function Footer() {
            <div>
               <Link
                 href="/"
-                aria-label="Comfotify  Home"
+                aria-label="Comfortify  Home"
                 className="inline-block transition-opacity duration-300 hover:opacity-90"
               >
                 <Image
                   src="/logo2/craftify-white-logo.png"
-                  alt="Comfotify  White Logo"
-                  title="Comfotify "
+                  alt="Comfortify  White Logo"
+                  title="Comfortify "
                   width={170}
                   height={48}
                   className="h-10 w-auto object-contain sm:h-12"
@@ -73,7 +77,7 @@ function Footer() {
                 Call ({PHONE_LABEL})
               </a>
               <a
-                href="https://wa.me/9163985 55038"
+                href="https://wa.me/916398555038"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-2.5 text-xs font-medium text-[#F4F0E8] transition-colors duration-300 hover:bg-white/10 hover:border-[#9B795B]"
@@ -86,9 +90,9 @@ function Footer() {
 
           {/* Services Links (Col 5-8) */}
           <div className="lg:col-span-5">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
               Our Craft & Services
-            </h3>
+            </p>
             <ul className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               {SERVICES.map((service) => (
                 <li key={service.href}>
@@ -112,9 +116,9 @@ function Footer() {
           {/* Quick Navigation & Direct Email (Col 9-12) */}
           <div className="lg:col-span-3 flex flex-col justify-between">
             <div>
-              <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
                 Navigation & Legal
-              </h3>
+              </p>
               <ul className="mt-5 flex flex-col gap-2.5">
                 {LINKS.map((link) => (
                   <li key={link.href}>
@@ -148,7 +152,7 @@ function Footer() {
         {/* Bottom Bar: Copyright & Social Handles */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <p className="text-xs text-[#D6CCBE]/70">
-            &copy; 2021 Atelier Workshop. All rights reserved.
+            &copy; Comfortify. All rights reserved.
           </p>
 
           {/* Social Icons */}

@@ -38,7 +38,7 @@ type Section3Props = {
 };
 
 /* ---------- Constants ---------- */
-const BRAND = "Sophisticate Decor";
+const BRAND = "Comfortify";
 const DEFAULT_PHONE = "916398555038";
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -437,7 +437,7 @@ function Section3({ data }: Section3Props) {
           {data?.para && (
             <motion.p
               variants={fade}
-              className="mx-auto mt-3 max-w-3xl text-center text-sm leading-relaxed text-[var(--color-paragraph)] sm:mt-4 sm:text-base lg:text-lg"
+              className="cf-supporting-para mx-auto mt-3 max-w-3xl text-center text-sm leading-relaxed text-[var(--color-paragraph)] sm:mt-4 sm:text-base lg:text-lg"
             >
               {data.para}
             </motion.p>

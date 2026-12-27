@@ -97,7 +97,7 @@ function ThankYouPage() {
 
           <motion.p
             variants={rise}
-            className="mx-auto mt-4 max-w-md text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
+            className="cf-supporting-para mx-auto mt-4 max-w-md text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
           >
             Your enquiry has been received. We will connect with you shortly to discuss your
             requirements and share a free quote.

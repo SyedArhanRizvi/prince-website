@@ -128,7 +128,7 @@ function Section5() {
             </h2>
           </div>
 
-          <p className="max-w-sm text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-right">
+          <p className="cf-supporting-para max-w-sm text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-right">
             Hover over any note to pause and read what homeowners say about our restoration & custom work.
           </p>
         </div>

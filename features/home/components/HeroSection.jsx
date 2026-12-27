@@ -36,7 +36,7 @@ function HeroSection() {
       >
         <Image
           src="/home/s1/hero-banner.jpg"
-          alt="Elegant modern living room with warm neutral tones"
+          alt="Custom sofa and furniture repair by Comfortify in Gurugram, Delhi NCR"
           fill
           priority
           quality={85}
@@ -45,7 +45,7 @@ function HeroSection() {
         />
     <Image
           src="/home/s1/hero-mobile-banner.jpg"
-          alt="Elegant modern living room with warm neutral tones"
+          alt="Custom sofa and furniture repair by Comfortify in Gurugram, Delhi NCR"
           fill
           priority
           quality={85}
@@ -82,15 +82,15 @@ function HeroSection() {
           variants={fadeUp}
           className="max-w-4xl text-3xl font-semibold leading-[1.12] tracking-tight !text-[var(--color-background)] sm:text-5xl sm:leading-[1.08] md:text-[3.4rem] lg:text-6xl xl:text-[4.25rem]"
         >
-          Showroom-new comfort for{" "}
+          Sofa repair &amp; custom sofas in{" "}
           <span className="italic font-normal text-[var(--color-surface)]">
-            sofas, recliners, beds &amp; chairs
+            Gurugram, Delhi NCR
           </span>
         </motion.h1>
 
         <motion.p
           variants={fadeUp}
-          className="mt-5 max-w-md text-sm leading-relaxed text-[var(--color-border)] sm:mt-6 sm:max-w-xl sm:text-base md:max-w-2xl md:text-lg"
+          className="cf-supporting-para mt-5 max-w-md text-sm leading-relaxed text-[var(--color-border)] sm:mt-6 sm:max-w-xl sm:text-base md:max-w-2xl md:text-lg"
         >
           Bespoke furniture building and on-site upholstery restoration across
           Delhi NCR tailored to your space for lasting comfort.

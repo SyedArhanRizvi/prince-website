@@ -41,7 +41,7 @@ const EASE = [0.22, 1, 0.36, 1];
 const BRAND_NAME = "Comfortify";
 const PHONE_LABEL = "+91 63985 55038";
 const PHONE_HREF = "tel:+916398555038";
-const EMAIL = "connect.comfortify@gmail.com";
+const EMAIL = "contact.comfortify@gmail.com";
 const WHATSAPP_HREF =
   "https://wa.me/916398555038?text=Hi%20Comfortify%2C%20I%20would%20like%20to%20enquire%20about%20furniture%20repair%20or%20custom%20furniture.";
 
@@ -565,15 +565,15 @@ function Hero() {
             variants={rise}
             className="mt-5 text-4xl leading-[1.05] tracking-tight !text-[var(--color-background)] sm:text-5xl lg:text-6xl xl:text-[4.25rem]"
           >
-            Crafting &amp; restoring furniture with{" "}
+            Crafting &amp; restoring furniture in{" "}
             <span className="italic text-[color-mix(in_srgb,var(--color-bronze),white_35%)]">
-              honest care
+              Gurugram, Delhi NCR
             </span>
           </motion.h1>
 
           <motion.p
             variants={rise}
-            className="mt-5 max-w-xl text-base leading-relaxed text-[var(--color-border)] sm:text-lg"
+            className="cf-supporting-para mt-5 max-w-xl text-base leading-relaxed text-[var(--color-border)] sm:text-lg"
           >
             Based in Sikandarpur, Gurugram—right near Sikandarpur Metro
             Station—Comfortify has spent over 15 years repairing and building
@@ -692,7 +692,7 @@ function SectionHead({ id, eyebrow, children, text, center = true }) {
       {text && (
         <motion.p
           variants={rise}
-          className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
+          className="cf-supporting-para mt-5 max-w-2xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
         >
           {text}
         </motion.p>
@@ -845,7 +845,7 @@ function Different() {
 
           <motion.p
             variants={rise}
-            className="mt-4 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] lg:text-[1.05rem]"
+            className="cf-supporting-para mt-4 max-w-xl text-base leading-relaxed text-[var(--color-paragraph)] lg:text-[1.05rem]"
           >
             Most local shops just take a rough guess over the phone or outsource
             your furniture to someone else. At Comfortify, everything happens in

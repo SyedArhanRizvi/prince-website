@@ -9,7 +9,6 @@ import {
   FiChevronDown,
   FiFacebook,
   FiInstagram,
-  FiLinkedin,
   FiMail,
   FiMapPin,
   FiPhone,
@@ -54,10 +53,9 @@ const DETAILS = [
 ];
 
 const SOCIALS = [
-  { icon: FiInstagram, label: "Instagram", href: "https://instagram.com/yourbrand" },
-  { icon: FiFacebook, label: "Facebook", href: "https://facebook.com/yourbrand" },
+  { icon: FiInstagram, label: "Instagram", href: "https://www.instagram.com/visit_comfortify.in/" },
+  { icon: FiFacebook, label: "Facebook", href: "https://www.facebook.com/share/1KmrvdWeNB/" },
   { icon: FaWhatsapp, label: "WhatsApp", href: WHATSAPP_HREF },
-  { icon: FiLinkedin, label: "LinkedIn", href: "https://linkedin.com/company/yourbrand" },
 ];
 
 const SERVICE_CATEGORIES = [
@@ -277,7 +275,7 @@ function DetailRow({ icon: Icon, label, value, href, title }) {
 }
 
 /* ---------- Section ---------- */
-function ContactSection() {
+function ContactSection({ headingAsH1 = false } = {}) {
   const router = useRouter();
   const [values, setValues] = useState(INITIAL);
   const [errors, setErrors] = useState({});
@@ -362,18 +360,29 @@ function ContactSection() {
                 Get In Touch
               </motion.span>
 
-              <motion.h2
-                id="contact-heading"
-                variants={rise}
-                className="mt-3 text-3xl leading-[1.08] tracking-tight text-[var(--color-heading)] sm:text-4xl lg:text-5xl"
-              >
-                Let&rsquo;s bring your furniture{" "}
-                <span className="italic text-[var(--color-bronze)]">back to life</span>
-              </motion.h2>
+              {headingAsH1 ? (
+                <motion.h1
+                  id="contact-heading"
+                  variants={rise}
+                  className="cf-heading-exempt mt-3 text-[30px] leading-[1.12] tracking-tight text-[var(--color-heading)] sm:text-[38px] lg:text-[44px] xl:text-[50px]"
+                >
+                  Sofa &amp; furniture repair in{" "}
+                  <span className="italic text-[var(--color-bronze)]">Gurugram, Delhi NCR</span>
+                </motion.h1>
+              ) : (
+                <motion.h2
+                  id="contact-heading"
+                  variants={rise}
+                  className="mt-3 text-3xl leading-[1.08] tracking-tight text-[var(--color-heading)] sm:text-4xl lg:text-5xl"
+                >
+                  Let&rsquo;s bring your furniture{" "}
+                  <span className="italic text-[var(--color-bronze)]">back to life</span>
+                </motion.h2>
+              )}
 
               <motion.p
                 variants={rise}
-                className="mt-3.5 max-w-md text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-base"
+                className="cf-supporting-para mt-3.5 max-w-md text-sm leading-relaxed text-[var(--color-paragraph)] sm:text-base"
               >
                 Tell us what you need: a repair, a custom build, or expert advice. We&rsquo;ll get
                 back to you within 24 hours with a free quote.

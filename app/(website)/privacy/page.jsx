@@ -3,18 +3,18 @@ import { FiArrowUpRight, FiMail, FiMapPin, FiPhone } from "react-icons/fi";
 
 /* ---------- SEO ---------- */
 export const metadata = {
-  title: "Privacy Policy | Your Brand Name",
+  title: "Privacy Policy",
   description:
-    "Read how Your Brand Name collects, uses and protects your personal information. We never sell or share your details with third parties.",
-  alternates: { canonical: "/privacy-policy" },
+    "Read how Comfortify collects, uses and protects your personal information. We never sell or share your details with third parties.",
+  alternates: { canonical: "/privacy" },
 };
 
 /* ---------- Replace with your real details ---------- */
-const BRAND = "Your Brand Name";
+const BRAND = "Comfortify";
 const EMAIL = "contact.comfortify@gmail.com";
 const PHONE_LABEL = "+91 63985 55038";
-const PHONE_HREF = "tel:+919398555038";
-const ADDRESS = "Sector 62, Noida, Uttar Pradesh 201301";
+const PHONE_HREF = "tel:+916398555038";
+const ADDRESS = "Near Sikandarpur Metro Station, Gurugram, Haryana 122004";
 const UPDATED = "22 November 2026";
 
 /* ---------- Content (edit freely) ---------- */
@@ -97,7 +97,7 @@ const SECTIONS = [
     id: "third-party-links",
     title: "Third-Party Links",
     paras: [
-      "Our website may link to other services such as WhatsApp, Instagram, Facebook, LinkedIn or Google Maps. These services have their own privacy policies, and we are not responsible for how they handle your data.",
+      "Our website may link to other services such as WhatsApp, Instagram, Facebook or Google Maps. These services have their own privacy policies, and we are not responsible for how they handle your data.",
     ],
   },
   {
@@ -127,7 +127,7 @@ export default function PrivacyPolicyPage() {
           <h1 className="mt-4 max-w-3xl text-4xl leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
             Privacy <span className="italic text-[var(--color-bronze)]">Policy</span>
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg">
+          <p className="cf-supporting-para mt-5 max-w-2xl text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg">
             Your trust matters to us. We keep your details private and we never share them with anyone.
           </p>
           <p className="mt-4 text-sm text-[var(--color-muted)]">Last updated: {UPDATED}</p>
@@ -225,7 +225,7 @@ export default function PrivacyPolicyPage() {
                 >
                   Questions about this <span className="italic text-[#F4E3C8]">policy</span>?
                 </h2>
-                <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--color-background)]/90 sm:text-base">
+                <p className="cf-supporting-para mt-3 max-w-xl text-sm leading-relaxed text-[var(--color-background)]/90 sm:text-base">
                   If you have any question about your data or about this policy, or if you want your information
                   deleted, please get in touch.
                 </p>

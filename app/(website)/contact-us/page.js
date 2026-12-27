@@ -4,7 +4,7 @@ import ContactSection from "../../../components/Form/ContactSection";
 function Page() {
   return (
     <div className="pt-12">
-      <ContactSection />
+      <ContactSection headingAsH1 />
     </div>
   );
 }

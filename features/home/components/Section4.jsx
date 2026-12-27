@@ -178,7 +178,7 @@ export default function Section4() {
           </div>
 
           <div className="flex max-w-xl flex-col items-start gap-3.5 lg:max-w-md lg:items-end">
-            <p className="text-[0.95rem] leading-[1.65] text-[var(--color-paragraph)] sm:text-base lg:text-right">
+            <p className="cf-supporting-para text-[0.95rem] leading-[1.65] text-[var(--color-paragraph)] sm:text-base lg:text-right">
               Whether you want a brand-new piece built from scratch or your old
               favorite fixed at home in Delhi NCR, we handle both.
             </p>
@@ -218,7 +218,7 @@ export default function Section4() {
                     {group.category}
                   </h3>
                 </div>
-                <p className="text-[0.95rem] leading-[1.65] text-[var(--color-paragraph)] sm:text-base md:max-w-sm md:text-right lg:max-w-md">
+                <p className="cf-supporting-para text-[0.95rem] leading-[1.65] text-[var(--color-paragraph)] sm:text-base md:max-w-sm md:text-right lg:max-w-md">
                   {group.subtitle}
                 </p>
               </div>

@@ -14,7 +14,7 @@ const TILES = [
   {
     type: "image",
     src: "/home/s2/Craftsman Upholstering a Cream Sofa.jpg",
-    alt: "Warm minimal living room with a low bench and plant",
+    alt: "Custom furniture and upholstery by Comfortify in Gurugram, Delhi NCR",
   },
   {
     type: "stat",
@@ -26,7 +26,7 @@ const TILES = [
   {
     type: "image",
     src: "/home/s2/Warm Living Room Fabric Consultation.jpg",
-    alt: "Open kitchen and lounge with warm ambient lighting",
+    alt: "Bespoke furniture craftsmanship by Comfortify across Delhi NCR",
   },
   {
     type: "stat",
@@ -45,7 +45,7 @@ const TILES = [
   {
     type: "image",
     src: "/home/s2/Luxury Interiors & Craftsmanship Montage.jpg",
-    alt: "Double-height living space with lounge chair", 
+    alt: "High-back lounge chair upholstery by Comfortify in Delhi NCR",
   },
   {
     type: "stat",
@@ -57,7 +57,7 @@ const TILES = [
   {
     type: "image",
     src: "/home/s2/Smart City Living_ Connected Landmarks and Modern Comfort.jpg",
-    alt: "Living room with large windows and mountain view",
+    alt: "Sofa and furniture restoration by Comfortify in Gurgaon, Delhi NCR",
   },
 ];
 
@@ -148,7 +148,7 @@ function Section2() {
 
             <motion.p
               variants={rise}
-              className="mt-5 text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
+              className="cf-supporting-para mt-5 text-base leading-relaxed text-[var(--color-paragraph)] sm:text-lg"
             >
              We have been providing custom furniture along with sofa making, servicing and interiors to the Delhi NCR region for more than 15 years. Using our strong knowledge base and values of high standards, integrity and good customer relations, we combine classic skills with contemporary styles so that our furniture is perfectly suited to your way of life. Whether you are looking for new sofas and upholstery, or furniture servicing and interior upgrades, we continuously strive to apply the highest quality, precision and level of customer service.
             </motion.p>

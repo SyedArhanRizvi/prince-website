@@ -13,8 +13,7 @@ if (typeof window !== "undefined") {
 /* ---------- Static data ---------- */
 const EASE = [0.22, 1, 0.36, 1];
 
-/* TODO: replace with the client's real number (country code, digits only for WhatsApp) */
-const PHONE_DISPLAY = "+91 00000 00000";
+const PHONE_DISPLAY = "+91 63985 55038";
 const PHONE_TEL = "+916398555038";
 const WHATSAPP_NUMBER = "916398555038";
 const WHATSAPP_TEXT = "Hi, I'd like to talk about an interior project.";
@@ -32,7 +31,7 @@ const CHAPTERS = [
     ],
     image: {
       src: "/home/s3/Luxe Interior Design Showroom.jpg",
-      alt: "Spacious minimal living room with natural light and warm neutral tones",
+      alt: "Custom sofa made to order by Comfortify in Gurugram, Delhi NCR",
       caption: "Space with intention",
     },
     flip: false,
@@ -49,7 +48,7 @@ const CHAPTERS = [
     ],
     image: {
       src: "/home/s3/Living Room Sofa Upholstery Repair.jpg",
-      alt: "Luxury sofa with fine upholstery and handcrafted detailing",
+      alt: "Luxury custom sofa upholstery by Comfortify in Delhi NCR",
       caption: "Crafted to last",
     },
     flip: true,
@@ -226,7 +225,7 @@ function ChapterPanel({ chapter, className = "" }) {
 
       <motion.p
         variants={fade}
-        className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-paragraph)] sm:mt-5 sm:text-base"
+        className="cf-supporting-para mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-paragraph)] sm:mt-5 sm:text-base"
       >
         {chapter.text}
       </motion.p>

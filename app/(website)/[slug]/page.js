@@ -1,8 +1,9 @@
-import { notFound } from "next/navigation";
 import ServicePage from "@/features/services/page/ServicePage";
 import BlogDetails from "@/components/blog/BlogDetails";
 import { servicePageData } from "@/public/data/services";
 import blogs from "@/public/blogs/blogs";
+import { buildMetadata, SERVICE_SEO, serviceSchema } from "@/lib/seo";
+import { notFound } from "next/navigation";
 
 const published = blogs
     .filter((b) => b.status === "published")
@@ -29,16 +30,19 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
     const { slug } = await params;
 
-    const service = findService(slug);
-    if (service) {
-        // apne service data ke field names ke hisaab se badal lein
-        return {
-            title: service.metaTitle ?? service.title,
-            description: service.metaDescription,
-            alternates: { canonical: `/${slug}` },
-        };
+    // 1. service: per-service title, description, keywords, canonical and social tags
+    if (findService(slug)) {
+        const seo = SERVICE_SEO[slug];
+        if (!seo) return {};
+        return buildMetadata({
+            title: seo.title,
+            description: seo.description,
+            path: `/${slug}`,
+            keywords: seo.keywords,
+        });
     }
 
+    // 2. blog
     const blog = findBlog(slug);
     if (!blog) return {};
 
@@ -73,7 +77,23 @@ export default async function Page({ params }) {
 
     // 1. service
     const service = findService(slug);
-    if (service) return <ServicePage data={service} />;
+    if (service) {
+        return (
+            <>
+                {/* Source-only structured data; nothing renders in the UI */}
+                {serviceSchema(slug).map((schema, i) => (
+                    <script
+                        key={i}
+                        type="application/ld+json"
+                        dangerouslySetInnerHTML={{
+                            __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
+                        }}
+                    />
+                ))}
+                <ServicePage data={service} />
+            </>
+        );
+    }
 
     // 2. blog
     const blog = findBlog(slug);
