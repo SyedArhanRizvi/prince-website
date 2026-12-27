@@ -53,6 +53,7 @@ const SERVICE_CATEGORIES = [
 const LINKS = [
   { label: "Work", href: "/work" },
   { label: "About", href: "/about-us" },
+  { label: "Blogs", href: "/blogs" },
   { label: "Contact", href: "/contact-us" },
 ];
 

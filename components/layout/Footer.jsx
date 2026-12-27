@@ -21,6 +21,7 @@ const SERVICES = [
 const LINKS = [
   { label: "Work", href: "/work" },
   { label: "About", href: "/about-us" },
+   { label: "Blogs", href: "/blogs" },
   { label: "Contact", href: "/contact-us" },
   { label: "Privacy Policy", href: "/privacy" },
 ];

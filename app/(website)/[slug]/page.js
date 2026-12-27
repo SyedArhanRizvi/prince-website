@@ -1,25 +1,127 @@
-
-import ServicePage from "@/features/services/page/ServicePage";
-import { servicePageData } from "@/public/data/services";
 import { notFound } from "next/navigation";
+import ServicePage from "@/features/services/page/ServicePage";
+import BlogDetails from "@/components/blog/BlogDetails";
+import { servicePageData } from "@/public/data/services";
+import blogs from "@/public/blogs/blogs";
 
-// Generate all service URLs at build time
+const published = blogs
+    .filter((b) => b.status === "published")
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+
+const findService = (slug) => servicePageData.find((s) => s.slug === slug);
+const findBlog = (slug) => published.find((b) => b.slug === slug);
+
+const toSummary = (b) => ({
+    slug: b.slug,
+    title: b.title,
+    excerpt: b.excerpt,
+    category: b.category,
+    publishedAt: b.publishedAt,
+    bannerImagePath: b.bannerImagePath,
+    bannerImageAlt: b.bannerImageAlt,
+});
+
+// Generate all service and blog URLs at build time
 export function generateStaticParams() {
-  return servicePageData.map((service) => ({
-    slug: service.slug,
-  }));
+    return [...servicePageData, ...published].map(({ slug }) => ({ slug }));
+}
+
+export async function generateMetadata({ params }) {
+    const { slug } = await params;
+
+    const service = findService(slug);
+    if (service) {
+        // apne service data ke field names ke hisaab se badal lein
+        return {
+            title: service.metaTitle ?? service.title,
+            description: service.metaDescription,
+            alternates: { canonical: `/${slug}` },
+        };
+    }
+
+    const blog = findBlog(slug);
+    if (!blog) return {};
+
+    return {
+        title: blog.metaTitle,
+        description: blog.metaDescription,
+        keywords: blog.metaKeywords,
+        authors: [{ name: blog.author }],
+        alternates: { canonical: `/${slug}` },
+        openGraph: {
+            type: "article",
+            url: `/${slug}`,
+            title: blog.metaTitle,
+            description: blog.metaDescription,
+            publishedTime: blog.publishedAt,
+            modifiedTime: blog.updatedAt ?? blog.publishedAt,
+            authors: [blog.author],
+            tags: blog.tags,
+            images: [{ url: blog.bannerImagePath, alt: blog.bannerImageAlt }],
+        },
+        twitter: {
+            card: "summary_large_image",
+            title: blog.metaTitle,
+            description: blog.metaDescription,
+            images: [blog.bannerImagePath],
+        },
+    };
 }
 
 export default async function Page({ params }) {
-  const { slug } = await params;
+    const { slug } = await params;
 
-  const data = servicePageData.find(
-    (service) => service.slug === slug
-  );
+    // 1. service
+    const service = findService(slug);
+    if (service) return <ServicePage data={service} />;
 
-  if (!data) {
-    notFound();
-  }
+    // 2. blog
+    const blog = findBlog(slug);
+    // 3. 404
+    if (!blog) notFound();
 
-  return <ServicePage data={data} />;
+    // same category aur common tags wale pehle
+    const score = (b) =>
+        (b.category === blog.category ? 10 : 0) +
+        b.tags.filter((t) => blog.tags.includes(t)).length;
+
+    const others = published.filter((b) => b.slug !== slug);
+    const related = [...others].sort((a, b) => score(b) - score(a)).slice(0, 3);
+    const latest = others.filter((b) => !related.includes(b)).slice(0, 3);
+
+    const jsonLd = [
+        {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            headline: blog.title,
+            description: blog.metaDescription,
+            image: blog.bannerImagePath,
+            datePublished: blog.publishedAt,
+            dateModified: blog.updatedAt ?? blog.publishedAt,
+            author: { "@type": "Person", name: blog.author },
+        },
+        ...(blog.faqs?.length
+            ? [
+                  {
+                      "@context": "https://schema.org",
+                      "@type": "FAQPage",
+                      mainEntity: blog.faqs.map((f) => ({
+                          "@type": "Question",
+                          name: f.question,
+                          acceptedAnswer: { "@type": "Answer", text: f.answer },
+                      })),
+                  },
+              ]
+            : []),
+    ];
+
+    return (
+        <>
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+            />
+            <BlogDetails blog={blog} related={related.map(toSummary)} latest={latest.map(toSummary)} />
+        </>
+    );
 }
