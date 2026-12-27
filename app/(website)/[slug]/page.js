@@ -2,7 +2,7 @@ import ServicePage from "@/features/services/page/ServicePage";
 import BlogDetails from "@/components/blog/BlogDetails";
 import { servicePageData } from "@/public/data/services";
 import blogs from "@/public/blogs/blogs";
-import { buildMetadata, SERVICE_SEO, serviceSchema } from "@/lib/seo";
+import { buildMetadata, SERVICE_SEO, serviceSchema, SITE_URL } from "@/lib/seo";
 import { notFound } from "next/navigation";
 
 const published = blogs
@@ -115,10 +115,30 @@ export default async function Page({ params }) {
             "@type": "BlogPosting",
             headline: blog.title,
             description: blog.metaDescription,
-            image: blog.bannerImagePath,
+            image: `${SITE_URL}${blog.bannerImagePath}`,
             datePublished: blog.publishedAt,
             dateModified: blog.updatedAt ?? blog.publishedAt,
             author: { "@type": "Person", name: blog.author },
+            publisher: {
+                "@type": "Organization",
+                name: "Comfortify",
+                logo: {
+                    "@type": "ImageObject",
+                    url: `${SITE_URL}/logo2/craftify-white-logo.png`,
+                },
+            },
+            mainEntityOfPage: `${SITE_URL}/${slug}`,
+            articleSection: blog.category,
+            keywords: blog.metaKeywords.join(", "),
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+                { "@type": "ListItem", position: 2, name: "Blogs", item: `${SITE_URL}/blogs` },
+                { "@type": "ListItem", position: 3, name: blog.title, item: `${SITE_URL}/${slug}` },
+            ],
         },
         ...(blog.faqs?.length
             ? [

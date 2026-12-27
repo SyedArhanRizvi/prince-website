@@ -18,10 +18,10 @@ import type { Blog } from "@/public/blogs/blogs";
 
 /* ---------- apni asli details yahan daalein ---------- */
 const CONTACT = {
-    phone: "+91XXXXXXXXXX",
-    whatsapp: "91XXXXXXXXXX", // country code ke saath, bina + ke
-    instagram: "https://instagram.com/your_account",
-    facebook: "https://facebook.com/your_page",
+    phone: "+916398555038",
+    whatsapp: "916398555038", // country code ke saath, bina + ke
+    instagram: "https://www.instagram.com/visit_comfortify.in/",
+    facebook: "https://www.facebook.com/share/1KmrvdWeNB/",
 };
 
 export type BlogSummary = Pick<
