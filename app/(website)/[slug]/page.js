@@ -81,7 +81,7 @@ export default async function Page({ params }) {
         return (
             <>
                 {/* Source-only structured data; nothing renders in the UI */}
-                {serviceSchema(slug).map((schema, i) => (
+                {serviceSchema(slug, service.faq?.faqs).map((schema, i) => (
                     <script
                         key={i}
                         type="application/ld+json"
