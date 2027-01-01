@@ -111,6 +111,26 @@ function Footer() {
                 </li>
               ))}
             </ul>
+            <p className="mt-7 text-xs font-semibold uppercase tracking-[0.25em] text-[#9B795B]">
+              Sofa Repair by City
+            </p>
+            <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2.5">
+              {[
+                { label: "Sofa Repair in Gurugram", href: "/sofa-repair-in-gurugram" },
+                { label: "Sofa Repair in Noida", href: "/sofa-repair-in-noida" },
+                { label: "Sofa Repair in Greater Noida", href: "/sofa-repair-in-greater-noida" },
+                { label: "Sofa Repair in Ghaziabad", href: "/sofa-repair-in-ghaziabad" },
+              ].map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm font-medium text-[#F4F0E8]/90 transition-colors duration-300 hover:text-[#9B795B]"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* Quick Navigation & Direct Email (Col 9-12) */}

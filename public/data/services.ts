@@ -1339,6 +1339,878 @@ cards: [
     },
   },
   {
+    slug: "sofa-repair-in-gurugram",
+    HeroSection: {
+      title:
+        "Sofa Repair in Gurugram - Fabric Change, Foam Replacement and Upholstery",
+      description:
+        "Sofa repair in Gurugram by Comfortify, near Sikandarpur Metro Station. Fabric change, foam replacement, sagging seat correction, leatherette repair and complete upholstery makeover for fabric, leather and L-shape sofas across Gurgaon. Call or WhatsApp +91 63985 55038, share a photo of your sofa, and we will tell you honestly whether repair makes sense before you spend anything.",
+      backgroundImage: "/services/sofa/city/sofa-repair-in-gurugram.jpg",
+      backgroundAlt:
+        "Comfortify craftsman doing sofa repair in a Gurugram home, fabric and foam work in progress",
+    },
+    Section2: {
+      eyebrow: "SOFA REPAIR & RESTORATION BY COMFORTIFY",
+      h2_title:
+        "Sofa Repair in Gurugram - What We Fix at Your Home",
+      para: "Gurugram homes see heavy daily use, and premium fabric and leatherette sofas here usually need foam, stitching or cover work long before the frame gives up. Comfortify is based near Sikandarpur Metro Station, so Gurugram is our home ground for sofa repair. We cover DLF Phases 1 to 5, Golf Course Road, Sohna Road, Sushant Lok, Sector 56, Palam Vihar, MG Road and New Gurugram. Share a photo on WhatsApp and we will explain what your sofa needs - foam, fabric, springs, frame or a full makeover - and what it will involve, before any work starts.",
+    cards: [
+  {
+    id: 1,
+    title: "Sofa Foam Replacement & Cushion Repair",
+    para: "When sofa seats become flat, uneven or uncomfortable, worn-out foam may be the reason. We assess the condition of the cushions and discuss suitable foam and filling options according to the seating support you need. Whether one cushion has lost its shape or the entire sofa feels less comfortable than before, the repair can be planned around its actual condition.",
+    imageSrc: "/services/sofa/repair/sofa-form-cloth-repair.jpg",
+    tag: "Repair",
+  },
+  {
+    id: 3,
+    title: "Wooden Sofa Frame & Joint Repair",
+    para: "Loose joints, cracked wooden sections and an unstable frame can affect the strength of a sofa as well as the way it feels when you sit down. The damaged areas need to be checked carefully before deciding how they should be repaired. We consider the existing frame and its construction while discussing suitable ways to improve the sofa's stability and support.",
+    imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+    tag: "Structural",
+  },
+  {
+    id: 4,
+    title: "Sofa Spring & Seat Support Repair",
+    para: "A sofa seat that dips in the middle or feels uneven may have a problem with its springs or underlying support. Simply adding new foam will not always solve the issue. We consider the seat structure and supporting components to understand what is causing the problem, then discuss the repair required to bring the seating back to a more comfortable condition.",
+    imageSrc: "/services/sofa/repair/spring-repair.jpg",
+    tag: "Support",
+  },
+  {
+    id: 5,
+    title: "Sofa Stitching & Upholstery Finishing Repair",
+    para: "Loose stitching, open seams and damaged upholstery around the arms, seats or backrest can spoil the appearance of a sofa. Depending on the extent of the damage, the affected sections may need stitching, refitting or upholstery work. Attention to these smaller details helps give the sofa a neater finish and keeps the repaired areas in line with the rest of the furniture.",
+    imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+    tag: "Detailing",
+  },
+  {
+    id: 6,
+    title: "Leather & Rexine Sofa Repair",
+    para: "Leather and rexine sofas need an approach that suits their surface material. Cracked, peeling or damaged sections should be assessed before choosing a repair or upholstery solution. Share the sofa's condition and material details with our team so we can discuss the suitable treatment and available options for your furniture.",
+    imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+    tag: "Surface Care",
+  },
+  {
+    id: 7,
+    title: "Complete Sofa Repair & Restoration",
+    para: "Sometimes a sofa needs attention in more than one area. The cushions may have lost their support, the fabric may be worn and the frame may also need repair. In such cases, we consider the sofa as a whole and discuss the work needed across its different components. The aim is to make practical use of the existing furniture wherever its condition allows.",
+    imageSrc: "/services/sofa/repair/complete-sofa-repair.jpg",
+    tag: "Restoration",
+  },
+],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title: "Why Gurugram Families Choose Comfortify for Sofa Repair",
+      para: "Comfortify has 15+ years of furniture experience, 400+ satisfied clients and a 5-year warranty on repair work. For sofa repair in Gurugram, we first check the frame, foam, springs and cover, then suggest only the work your sofa actually needs. You choose the fabric and foam firmness from samples, the price is confirmed before work begins, and most repairs are planned around your home schedule. Call or WhatsApp +91 63985 55038 to book your sofa inspection in Gurugram.",
+      imageSrc: "/services/sofa/city/sofa-repair-in-gurugram.jpg",
+      imageTitleandAlt:
+        "Sofa repair work by Comfortify at a home in Gurugram",
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY COMFORTIFY",
+      h2_title:
+        "Reliable Sofa Repair with Assurance on Materials and Workmanship",
+      para: "At Comfortify, we want you to feel confident about the sofa repair work carried out at your home. Our repair guarantee covers the materials used, fabric replaced and specific areas repaired, depending on the work included in your service. Whether we replace worn-out foam, change the upholstery fabric, repair the wooden frame or improve the seating support, we provide assurance on the work completed by our team. If the same problem returns in an area repaired by us within the applicable guarantee period, you can contact us so that the issue can be inspected and addressed under the agreed repair terms.",
+      materials: [
+        {
+          id: "materials-used",
+          title: "Guarantee on Materials Used",
+          para: "When new materials are used during your sofa repair, the applicable guarantee covers the materials supplied and installed by Comfortify. Whether it involves replacing foam, springs or other supporting components, we take responsibility for the materials used as part of the agreed repair work, giving you added confidence in the restoration.",
+          imageSrc: "/services/sofa/repair/spring-repair.jpg",
+          imageAlt: "High-density replacement foam and spring support components",
+          highlights: ["Supplied foam & springs", "Verified quality", "Agreed terms"],
+        },
+        {
+          id: "fabric-replacement",
+          title: "Guarantee on Sofa Fabric Replacement",
+          para: "When we replace the fabric of your sofa, our guarantee covers the fabric supplied and the upholstery work completed by our team, according to the agreed terms. We pay attention to fabric fitting, stitching and finishing to ensure the replaced upholstery looks neat and complements your existing sofa.",
+          imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+          imageAlt: "Replaced sofa upholstery fabric with neat stitching and finish",
+          highlights: ["Supplied fabric covered", "Neat upholstery fit", "Clean stitching"],
+        },
+        {
+          id: "frame-seating-support",
+          title: "Guarantee on Repaired Frame & Seating Support",
+          para: "A sofa's wooden frame, joints, springs and seating support play an important role in its stability and comfort. When these components are repaired by Comfortify, our guarantee covers the specific areas and workmanship included in the repair. We focus on restoring the affected sections so your sofa can provide dependable support during everyday use.",
+          imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+          imageAlt: "Reinforced wooden sofa frame joints and seating support webbing",
+          highlights: ["Repaired joints & springs", "Restored stability", "Covered workmanship"],
+        },
+        {
+          id: "same-repair-assurance",
+          title: "Assurance Against the Same Repair Problem",
+          para: "We stand behind the repair work completed by our team. If the same problem returns in the specific area repaired by Comfortify within its applicable guarantee period, you can contact us to have the issue inspected and addressed under the agreed terms. This assurance applies to the original repair work and does not automatically cover new damage, unrelated faults or problems caused by misuse or accidental damage.",
+          imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+          imageAlt: "Quality inspection on a restored sofa after upholstery and frame repair",
+          highlights: ["Re-inspection support", "Original repair covered", "Transparent policy"],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "Assurance on materials supplied, fabric replaced, and specific repaired areas under agreed service terms.",
+      },
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title: "Sofa Repair in Gurugram - Common Questions",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I get sofa repair in Gurugram?",
+          answer:
+            "Comfortify provides sofa repair across Gurugram, covering DLF Phases 1 to 5, Golf Course Road, Sohna Road, Sushant Lok, Sector 56, Palam Vihar, MG Road and New Gurugram. Call or WhatsApp +91 63985 55038, share a photo of your sofa, and we will confirm the repair options and estimate for your locality.",
+        },
+        {
+          id: 2,
+          question: "How much does sofa repair cost in Gurugram?",
+          answer:
+            "The cost depends on the sofa size, number of seats, fabric grade, foam quality and whether springs or frame work are needed. A single cushion refill is very different from a full fabric change. Share photos on WhatsApp and we will give a clear estimate before work starts - no hidden charges later.",
+        },
+        {
+          id: 3,
+          question: "Do you provide sofa repair at home in Gurugram?",
+          answer:
+            "Yes, most sofa repair work in Gurugram is done at your home, including foam replacement, fabric fitting and stitching. Bigger frame or complete restoration work may be taken to the workshop and delivered back, which we confirm with you in advance.",
+        },
+        {
+          id: 4,
+          question:
+            "How long does sofa repair take in Gurugram?",
+          answer:
+            "Small repairs like cushion refilling or stitching are usually finished the same day. A full fabric change or complete makeover generally takes a few days depending on sofa size and fabric selection. We confirm the timeline before starting.",
+        },
+        {
+          id: 5,
+          question: "Can you change sofa fabric and foam together in Gurugram?",
+          answer:
+            "Yes, fabric change with fresh foam is the most common makeover we do. You pick the fabric colour and texture from samples, choose foam firmness, and we rebuild the seat comfort and look together.",
+        },
+        {
+          id: 6,
+          question: "Is there a warranty on sofa repair?",
+          answer:
+            "Yes, Comfortify gives a 5-year warranty on repair work, covering materials supplied and the specific areas repaired under the agreed service terms.",
+        },
+        {
+          id: 7,
+          question:
+            "Can a sagging sofa be repaired without buying a new one?",
+          answer:
+            "In many cases, yes. A sofa that has started sagging may have worn-out foam, damaged springs, loose webbing or an issue with its supporting frame. The correct solution depends on what is causing the problem. If the main structure is still in a repairable condition, addressing the damaged components may help restore its seating comfort without replacing the entire sofa.",
+        },
+        {
+          id: 8,
+          question:
+            "Can you replace sofa foam without changing the existing fabric?",
+          answer:
+            "Yes, replacing the foam does not always require a complete fabric change. If the existing upholstery is in suitable condition, the possibility of retaining it can be discussed. The final approach depends on how the sofa has been made, how the covers are fitted and whether the old fabric can be removed and refitted properly.",
+        },
+        {
+          id: 9,
+          question:
+            "Can I change the fabric of my old sofa during repair?",
+          answer:
+            "Yes. A sofa fabric change can give old furniture a fresh appearance without requiring a completely new sofa. You can explore different upholstery fabrics, colours and textures with Comfortify before choosing a suitable option. The condition of the existing cushions and frame should also be considered when planning the upholstery work.",
+        },
+        {
+          id: 10,
+          question:
+            "Can you repair a broken wooden sofa frame or loose joints?",
+          answer:
+            "A damaged wooden sofa frame or loose joints should be checked before deciding on the repair. The work depends on the location of the damage, the frame construction and the overall condition of the sofa. Where the existing structure can be repaired, the affected sections and joints can be addressed as part of the restoration work.",
+        },
+        {
+          id: 11,
+          question:
+            "Why does my sofa feel uncomfortable even after replacing its cushions?",
+          answer:
+            "If a sofa still feels uncomfortable after cushion replacement, the cause may be related to its springs, webbing or underlying frame support. The problem may not be limited to the foam. Having the seating structure checked can help identify the reason for uneven or sagging support and determine what should be repaired next.",
+        },
+        {
+          id: 12,
+          question: "Do you repair leather and rexine sofas?",
+          answer:
+            "Leather and rexine sofas need repair solutions suited to their particular surface material. The type of damage, such as peeling, cracking or worn upholstery, affects the work that may be possible. Share the material details and condition of your sofa with Comfortify so the team can discuss suitable treatment and available options.",
+        },
+        {
+          id: 13,
+          question: "How long does it take to repair a sofa?",
+          answer:
+            "The time required depends on the type of repair and the amount of work involved. A small cushion or stitching repair may take less time than a complete fabric change or a job that also involves the wooden frame and seating support. The timeline can be discussed more accurately once the condition of the sofa and the required work have been understood.",
+        },
+        {
+          id: 14,
+          question:
+            "Is repairing an old sofa better than buying a new one?",
+          answer:
+            "It depends on the condition of the sofa and what needs to be repaired. If the frame is still sound and the main problems are related to foam, cushions or upholstery, repairing the existing furniture may be worth considering. If the structure is severely damaged or the repair required is extensive, replacement may be a more practical choice. Assessing the sofa first helps you make a more informed decision.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "sofa-repair-in-noida",
+    HeroSection: {
+      title:
+        "Sofa Repair in Noida - Fabric Change, Foam Replacement and Upholstery",
+      description:
+        "Sofa repair in Noida by Comfortify - fabric change, foam replacement, sagging seat fix, spring and frame repair, and leatherette upholstery work at your home. We serve Noida sectors and expressway societies across the city. Call or WhatsApp +91 63985 55038 with a photo of your sofa for an honest repair estimate.",
+      backgroundImage: "/services/sofa/city/sofa-repair-in-noida.jpg",
+      backgroundAlt:
+        "Comfortify craftsman doing sofa repair in a Noida home, fabric and foam work in progress",
+    },
+    Section2: {
+      eyebrow: "SOFA REPAIR & RESTORATION BY COMFORTIFY",
+      h2_title:
+        "Sofa Repair in Noida - What We Fix at Your Home",
+      para: "In Noida, most sofa repair calls come from apartment families whose seat foam has flattened or whose fabric has faded in strong sunlight. Replacing the foam and cover usually costs far less than a new sofa of the same quality, and the frame you already own is often better than a budget replacement. We cover Sector 18, Sector 62, Sector 76, Sector 137, Sector 150, Noida Extension side sectors, Indirapuram border areas and the expressway societies. Share a photo on WhatsApp and we will explain what your sofa needs - foam, fabric, springs, frame or a full makeover - and what it will involve, before any work starts.",
+    cards: [
+  {
+    id: 1,
+    title: "Sofa Foam Replacement & Cushion Repair",
+    para: "When sofa seats become flat, uneven or uncomfortable, worn-out foam may be the reason. We assess the condition of the cushions and discuss suitable foam and filling options according to the seating support you need. Whether one cushion has lost its shape or the entire sofa feels less comfortable than before, the repair can be planned around its actual condition.",
+    imageSrc: "/services/sofa/repair/sofa-form-cloth-repair.jpg",
+    tag: "Repair",
+  },
+  {
+    id: 3,
+    title: "Wooden Sofa Frame & Joint Repair",
+    para: "Loose joints, cracked wooden sections and an unstable frame can affect the strength of a sofa as well as the way it feels when you sit down. The damaged areas need to be checked carefully before deciding how they should be repaired. We consider the existing frame and its construction while discussing suitable ways to improve the sofa's stability and support.",
+    imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+    tag: "Structural",
+  },
+  {
+    id: 4,
+    title: "Sofa Spring & Seat Support Repair",
+    para: "A sofa seat that dips in the middle or feels uneven may have a problem with its springs or underlying support. Simply adding new foam will not always solve the issue. We consider the seat structure and supporting components to understand what is causing the problem, then discuss the repair required to bring the seating back to a more comfortable condition.",
+    imageSrc: "/services/sofa/repair/spring-repair.jpg",
+    tag: "Support",
+  },
+  {
+    id: 5,
+    title: "Sofa Stitching & Upholstery Finishing Repair",
+    para: "Loose stitching, open seams and damaged upholstery around the arms, seats or backrest can spoil the appearance of a sofa. Depending on the extent of the damage, the affected sections may need stitching, refitting or upholstery work. Attention to these smaller details helps give the sofa a neater finish and keeps the repaired areas in line with the rest of the furniture.",
+    imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+    tag: "Detailing",
+  },
+  {
+    id: 6,
+    title: "Leather & Rexine Sofa Repair",
+    para: "Leather and rexine sofas need an approach that suits their surface material. Cracked, peeling or damaged sections should be assessed before choosing a repair or upholstery solution. Share the sofa's condition and material details with our team so we can discuss the suitable treatment and available options for your furniture.",
+    imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+    tag: "Surface Care",
+  },
+  {
+    id: 7,
+    title: "Complete Sofa Repair & Restoration",
+    para: "Sometimes a sofa needs attention in more than one area. The cushions may have lost their support, the fabric may be worn and the frame may also need repair. In such cases, we consider the sofa as a whole and discuss the work needed across its different components. The aim is to make practical use of the existing furniture wherever its condition allows.",
+    imageSrc: "/services/sofa/repair/complete-sofa-repair.jpg",
+    tag: "Restoration",
+  },
+],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title: "Why Noida Families Choose Comfortify for Sofa Repair",
+      para: "Comfortify has 15+ years of furniture experience, 400+ satisfied clients and a 5-year warranty on repair work. For sofa repair in Noida, we first check the frame, foam, springs and cover, then suggest only the work your sofa actually needs. You choose the fabric and foam firmness from samples, the price is confirmed before work begins, and most repairs are planned around your home schedule. Call or WhatsApp +91 63985 55038 to book your sofa inspection in Noida.",
+      imageSrc: "/services/sofa/city/sofa-repair-in-noida.jpg",
+      imageTitleandAlt:
+        "Sofa repair work by Comfortify at a home in Noida",
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY COMFORTIFY",
+      h2_title:
+        "Reliable Sofa Repair with Assurance on Materials and Workmanship",
+      para: "At Comfortify, we want you to feel confident about the sofa repair work carried out at your home. Our repair guarantee covers the materials used, fabric replaced and specific areas repaired, depending on the work included in your service. Whether we replace worn-out foam, change the upholstery fabric, repair the wooden frame or improve the seating support, we provide assurance on the work completed by our team. If the same problem returns in an area repaired by us within the applicable guarantee period, you can contact us so that the issue can be inspected and addressed under the agreed repair terms.",
+      materials: [
+        {
+          id: "materials-used",
+          title: "Guarantee on Materials Used",
+          para: "When new materials are used during your sofa repair, the applicable guarantee covers the materials supplied and installed by Comfortify. Whether it involves replacing foam, springs or other supporting components, we take responsibility for the materials used as part of the agreed repair work, giving you added confidence in the restoration.",
+          imageSrc: "/services/sofa/repair/spring-repair.jpg",
+          imageAlt: "High-density replacement foam and spring support components",
+          highlights: ["Supplied foam & springs", "Verified quality", "Agreed terms"],
+        },
+        {
+          id: "fabric-replacement",
+          title: "Guarantee on Sofa Fabric Replacement",
+          para: "When we replace the fabric of your sofa, our guarantee covers the fabric supplied and the upholstery work completed by our team, according to the agreed terms. We pay attention to fabric fitting, stitching and finishing to ensure the replaced upholstery looks neat and complements your existing sofa.",
+          imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+          imageAlt: "Replaced sofa upholstery fabric with neat stitching and finish",
+          highlights: ["Supplied fabric covered", "Neat upholstery fit", "Clean stitching"],
+        },
+        {
+          id: "frame-seating-support",
+          title: "Guarantee on Repaired Frame & Seating Support",
+          para: "A sofa's wooden frame, joints, springs and seating support play an important role in its stability and comfort. When these components are repaired by Comfortify, our guarantee covers the specific areas and workmanship included in the repair. We focus on restoring the affected sections so your sofa can provide dependable support during everyday use.",
+          imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+          imageAlt: "Reinforced wooden sofa frame joints and seating support webbing",
+          highlights: ["Repaired joints & springs", "Restored stability", "Covered workmanship"],
+        },
+        {
+          id: "same-repair-assurance",
+          title: "Assurance Against the Same Repair Problem",
+          para: "We stand behind the repair work completed by our team. If the same problem returns in the specific area repaired by Comfortify within its applicable guarantee period, you can contact us to have the issue inspected and addressed under the agreed terms. This assurance applies to the original repair work and does not automatically cover new damage, unrelated faults or problems caused by misuse or accidental damage.",
+          imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+          imageAlt: "Quality inspection on a restored sofa after upholstery and frame repair",
+          highlights: ["Re-inspection support", "Original repair covered", "Transparent policy"],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "Assurance on materials supplied, fabric replaced, and specific repaired areas under agreed service terms.",
+      },
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title: "Sofa Repair in Noida - Common Questions",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I get sofa repair in Noida?",
+          answer:
+            "Comfortify provides sofa repair across Noida, covering Sector 18, Sector 62, Sector 76, Sector 137, Sector 150, Noida Extension side sectors, Indirapuram border areas and the expressway societies. Call or WhatsApp +91 63985 55038, share a photo of your sofa, and we will confirm the repair options and estimate for your locality.",
+        },
+        {
+          id: 2,
+          question: "How much does sofa repair cost in Noida?",
+          answer:
+            "The cost depends on the sofa size, number of seats, fabric grade, foam quality and whether springs or frame work are needed. A single cushion refill is very different from a full fabric change. Share photos on WhatsApp and we will give a clear estimate before work starts - no hidden charges later.",
+        },
+        {
+          id: 3,
+          question: "Do you provide sofa repair at home in Noida?",
+          answer:
+            "Yes, most sofa repair work in Noida is done at your home, including foam replacement, fabric fitting and stitching. Bigger frame or complete restoration work may be taken to the workshop and delivered back, which we confirm with you in advance.",
+        },
+        {
+          id: 4,
+          question:
+            "How long does sofa repair take in Noida?",
+          answer:
+            "Small repairs like cushion refilling or stitching are usually finished the same day. A full fabric change or complete makeover generally takes a few days depending on sofa size and fabric selection. We confirm the timeline before starting.",
+        },
+        {
+          id: 5,
+          question: "Can you change sofa fabric and foam together in Noida?",
+          answer:
+            "Yes, fabric change with fresh foam is the most common makeover we do. You pick the fabric colour and texture from samples, choose foam firmness, and we rebuild the seat comfort and look together.",
+        },
+        {
+          id: 6,
+          question: "Is there a warranty on sofa repair?",
+          answer:
+            "Yes, Comfortify gives a 5-year warranty on repair work, covering materials supplied and the specific areas repaired under the agreed service terms.",
+        },
+        {
+          id: 7,
+          question:
+            "Can a sagging sofa be repaired without buying a new one?",
+          answer:
+            "In many cases, yes. A sofa that has started sagging may have worn-out foam, damaged springs, loose webbing or an issue with its supporting frame. The correct solution depends on what is causing the problem. If the main structure is still in a repairable condition, addressing the damaged components may help restore its seating comfort without replacing the entire sofa.",
+        },
+        {
+          id: 8,
+          question:
+            "Can you replace sofa foam without changing the existing fabric?",
+          answer:
+            "Yes, replacing the foam does not always require a complete fabric change. If the existing upholstery is in suitable condition, the possibility of retaining it can be discussed. The final approach depends on how the sofa has been made, how the covers are fitted and whether the old fabric can be removed and refitted properly.",
+        },
+        {
+          id: 9,
+          question:
+            "Can I change the fabric of my old sofa during repair?",
+          answer:
+            "Yes. A sofa fabric change can give old furniture a fresh appearance without requiring a completely new sofa. You can explore different upholstery fabrics, colours and textures with Comfortify before choosing a suitable option. The condition of the existing cushions and frame should also be considered when planning the upholstery work.",
+        },
+        {
+          id: 10,
+          question:
+            "Can you repair a broken wooden sofa frame or loose joints?",
+          answer:
+            "A damaged wooden sofa frame or loose joints should be checked before deciding on the repair. The work depends on the location of the damage, the frame construction and the overall condition of the sofa. Where the existing structure can be repaired, the affected sections and joints can be addressed as part of the restoration work.",
+        },
+        {
+          id: 11,
+          question:
+            "Why does my sofa feel uncomfortable even after replacing its cushions?",
+          answer:
+            "If a sofa still feels uncomfortable after cushion replacement, the cause may be related to its springs, webbing or underlying frame support. The problem may not be limited to the foam. Having the seating structure checked can help identify the reason for uneven or sagging support and determine what should be repaired next.",
+        },
+        {
+          id: 12,
+          question: "Do you repair leather and rexine sofas?",
+          answer:
+            "Leather and rexine sofas need repair solutions suited to their particular surface material. The type of damage, such as peeling, cracking or worn upholstery, affects the work that may be possible. Share the material details and condition of your sofa with Comfortify so the team can discuss suitable treatment and available options.",
+        },
+        {
+          id: 13,
+          question: "How long does it take to repair a sofa?",
+          answer:
+            "The time required depends on the type of repair and the amount of work involved. A small cushion or stitching repair may take less time than a complete fabric change or a job that also involves the wooden frame and seating support. The timeline can be discussed more accurately once the condition of the sofa and the required work have been understood.",
+        },
+        {
+          id: 14,
+          question:
+            "Is repairing an old sofa better than buying a new one?",
+          answer:
+            "It depends on the condition of the sofa and what needs to be repaired. If the frame is still sound and the main problems are related to foam, cushions or upholstery, repairing the existing furniture may be worth considering. If the structure is severely damaged or the repair required is extensive, replacement may be a more practical choice. Assessing the sofa first helps you make a more informed decision.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "sofa-repair-in-greater-noida",
+    HeroSection: {
+      title:
+        "Sofa Repair in Greater Noida - Fabric Change, Foam Replacement and Upholstery",
+      description:
+        "Sofa repair in Greater Noida and Greater Noida West by Comfortify - sofa fabric change, foam replacement, cushion refilling, sagging seat correction and complete restoration. From Pari Chowk to Gaur City, call or WhatsApp +91 63985 55038 and share your sofa photo for a clear repair estimate.",
+      backgroundImage: "/services/sofa/city/sofa-repair-in-greater-noida.jpg",
+      backgroundAlt:
+        "Comfortify craftsman doing sofa repair in a Greater Noida home, fabric and foam work in progress",
+    },
+    Section2: {
+      eyebrow: "SOFA REPAIR & RESTORATION BY COMFORTIFY",
+      h2_title:
+        "Sofa Repair in Greater Noida - What We Fix at Your Home",
+      para: "Greater Noida and Greater Noida West families often bought their sofa with the flat, and five to seven years later the foam and fabric show it first. A proper repair with fresh foam and fabric brings back the sitting comfort without the cost and hassle of buying and shifting a new set. We cover Alpha, Beta, Gamma and Delta sectors, Pari Chowk, Knowledge Park, Gaur City, Noida Extension (Greater Noida West), Techzone and the Yamuna Expressway side societies. Share a photo on WhatsApp and we will explain what your sofa needs - foam, fabric, springs, frame or a full makeover - and what it will involve, before any work starts.",
+    cards: [
+  {
+    id: 1,
+    title: "Sofa Foam Replacement & Cushion Repair",
+    para: "When sofa seats become flat, uneven or uncomfortable, worn-out foam may be the reason. We assess the condition of the cushions and discuss suitable foam and filling options according to the seating support you need. Whether one cushion has lost its shape or the entire sofa feels less comfortable than before, the repair can be planned around its actual condition.",
+    imageSrc: "/services/sofa/repair/sofa-form-cloth-repair.jpg",
+    tag: "Repair",
+  },
+  {
+    id: 3,
+    title: "Wooden Sofa Frame & Joint Repair",
+    para: "Loose joints, cracked wooden sections and an unstable frame can affect the strength of a sofa as well as the way it feels when you sit down. The damaged areas need to be checked carefully before deciding how they should be repaired. We consider the existing frame and its construction while discussing suitable ways to improve the sofa's stability and support.",
+    imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+    tag: "Structural",
+  },
+  {
+    id: 4,
+    title: "Sofa Spring & Seat Support Repair",
+    para: "A sofa seat that dips in the middle or feels uneven may have a problem with its springs or underlying support. Simply adding new foam will not always solve the issue. We consider the seat structure and supporting components to understand what is causing the problem, then discuss the repair required to bring the seating back to a more comfortable condition.",
+    imageSrc: "/services/sofa/repair/spring-repair.jpg",
+    tag: "Support",
+  },
+  {
+    id: 5,
+    title: "Sofa Stitching & Upholstery Finishing Repair",
+    para: "Loose stitching, open seams and damaged upholstery around the arms, seats or backrest can spoil the appearance of a sofa. Depending on the extent of the damage, the affected sections may need stitching, refitting or upholstery work. Attention to these smaller details helps give the sofa a neater finish and keeps the repaired areas in line with the rest of the furniture.",
+    imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+    tag: "Detailing",
+  },
+  {
+    id: 6,
+    title: "Leather & Rexine Sofa Repair",
+    para: "Leather and rexine sofas need an approach that suits their surface material. Cracked, peeling or damaged sections should be assessed before choosing a repair or upholstery solution. Share the sofa's condition and material details with our team so we can discuss the suitable treatment and available options for your furniture.",
+    imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+    tag: "Surface Care",
+  },
+  {
+    id: 7,
+    title: "Complete Sofa Repair & Restoration",
+    para: "Sometimes a sofa needs attention in more than one area. The cushions may have lost their support, the fabric may be worn and the frame may also need repair. In such cases, we consider the sofa as a whole and discuss the work needed across its different components. The aim is to make practical use of the existing furniture wherever its condition allows.",
+    imageSrc: "/services/sofa/repair/complete-sofa-repair.jpg",
+    tag: "Restoration",
+  },
+],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title: "Why Greater Noida Families Choose Comfortify for Sofa Repair",
+      para: "Comfortify has 15+ years of furniture experience, 400+ satisfied clients and a 5-year warranty on repair work. For sofa repair in Greater Noida, we first check the frame, foam, springs and cover, then suggest only the work your sofa actually needs. You choose the fabric and foam firmness from samples, the price is confirmed before work begins, and most repairs are planned around your home schedule. Call or WhatsApp +91 63985 55038 to book your sofa inspection in Greater Noida.",
+      imageSrc: "/services/sofa/city/sofa-repair-in-greater-noida.jpg",
+      imageTitleandAlt:
+        "Sofa repair work by Comfortify at a home in Greater Noida",
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY COMFORTIFY",
+      h2_title:
+        "Reliable Sofa Repair with Assurance on Materials and Workmanship",
+      para: "At Comfortify, we want you to feel confident about the sofa repair work carried out at your home. Our repair guarantee covers the materials used, fabric replaced and specific areas repaired, depending on the work included in your service. Whether we replace worn-out foam, change the upholstery fabric, repair the wooden frame or improve the seating support, we provide assurance on the work completed by our team. If the same problem returns in an area repaired by us within the applicable guarantee period, you can contact us so that the issue can be inspected and addressed under the agreed repair terms.",
+      materials: [
+        {
+          id: "materials-used",
+          title: "Guarantee on Materials Used",
+          para: "When new materials are used during your sofa repair, the applicable guarantee covers the materials supplied and installed by Comfortify. Whether it involves replacing foam, springs or other supporting components, we take responsibility for the materials used as part of the agreed repair work, giving you added confidence in the restoration.",
+          imageSrc: "/services/sofa/repair/spring-repair.jpg",
+          imageAlt: "High-density replacement foam and spring support components",
+          highlights: ["Supplied foam & springs", "Verified quality", "Agreed terms"],
+        },
+        {
+          id: "fabric-replacement",
+          title: "Guarantee on Sofa Fabric Replacement",
+          para: "When we replace the fabric of your sofa, our guarantee covers the fabric supplied and the upholstery work completed by our team, according to the agreed terms. We pay attention to fabric fitting, stitching and finishing to ensure the replaced upholstery looks neat and complements your existing sofa.",
+          imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+          imageAlt: "Replaced sofa upholstery fabric with neat stitching and finish",
+          highlights: ["Supplied fabric covered", "Neat upholstery fit", "Clean stitching"],
+        },
+        {
+          id: "frame-seating-support",
+          title: "Guarantee on Repaired Frame & Seating Support",
+          para: "A sofa's wooden frame, joints, springs and seating support play an important role in its stability and comfort. When these components are repaired by Comfortify, our guarantee covers the specific areas and workmanship included in the repair. We focus on restoring the affected sections so your sofa can provide dependable support during everyday use.",
+          imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+          imageAlt: "Reinforced wooden sofa frame joints and seating support webbing",
+          highlights: ["Repaired joints & springs", "Restored stability", "Covered workmanship"],
+        },
+        {
+          id: "same-repair-assurance",
+          title: "Assurance Against the Same Repair Problem",
+          para: "We stand behind the repair work completed by our team. If the same problem returns in the specific area repaired by Comfortify within its applicable guarantee period, you can contact us to have the issue inspected and addressed under the agreed terms. This assurance applies to the original repair work and does not automatically cover new damage, unrelated faults or problems caused by misuse or accidental damage.",
+          imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+          imageAlt: "Quality inspection on a restored sofa after upholstery and frame repair",
+          highlights: ["Re-inspection support", "Original repair covered", "Transparent policy"],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "Assurance on materials supplied, fabric replaced, and specific repaired areas under agreed service terms.",
+      },
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title: "Sofa Repair in Greater Noida - Common Questions",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I get sofa repair in Greater Noida?",
+          answer:
+            "Comfortify provides sofa repair across Greater Noida, covering Alpha, Beta, Gamma and Delta sectors, Pari Chowk, Knowledge Park, Gaur City, Noida Extension (Greater Noida West), Techzone and the Yamuna Expressway side societies. Call or WhatsApp +91 63985 55038, share a photo of your sofa, and we will confirm the repair options and estimate for your locality.",
+        },
+        {
+          id: 2,
+          question: "How much does sofa repair cost in Greater Noida?",
+          answer:
+            "The cost depends on the sofa size, number of seats, fabric grade, foam quality and whether springs or frame work are needed. A single cushion refill is very different from a full fabric change. Share photos on WhatsApp and we will give a clear estimate before work starts - no hidden charges later.",
+        },
+        {
+          id: 3,
+          question: "Do you provide sofa repair at home in Greater Noida?",
+          answer:
+            "Yes, most sofa repair work in Greater Noida is done at your home, including foam replacement, fabric fitting and stitching. Bigger frame or complete restoration work may be taken to the workshop and delivered back, which we confirm with you in advance.",
+        },
+        {
+          id: 4,
+          question:
+            "How long does sofa repair take in Greater Noida?",
+          answer:
+            "Small repairs like cushion refilling or stitching are usually finished the same day. A full fabric change or complete makeover generally takes a few days depending on sofa size and fabric selection. We confirm the timeline before starting.",
+        },
+        {
+          id: 5,
+          question: "Can you change sofa fabric and foam together in Greater Noida?",
+          answer:
+            "Yes, fabric change with fresh foam is the most common makeover we do. You pick the fabric colour and texture from samples, choose foam firmness, and we rebuild the seat comfort and look together.",
+        },
+        {
+          id: 6,
+          question: "Is there a warranty on sofa repair?",
+          answer:
+            "Yes, Comfortify gives a 5-year warranty on repair work, covering materials supplied and the specific areas repaired under the agreed service terms.",
+        },
+        {
+          id: 7,
+          question:
+            "Can a sagging sofa be repaired without buying a new one?",
+          answer:
+            "In many cases, yes. A sofa that has started sagging may have worn-out foam, damaged springs, loose webbing or an issue with its supporting frame. The correct solution depends on what is causing the problem. If the main structure is still in a repairable condition, addressing the damaged components may help restore its seating comfort without replacing the entire sofa.",
+        },
+        {
+          id: 8,
+          question:
+            "Can you replace sofa foam without changing the existing fabric?",
+          answer:
+            "Yes, replacing the foam does not always require a complete fabric change. If the existing upholstery is in suitable condition, the possibility of retaining it can be discussed. The final approach depends on how the sofa has been made, how the covers are fitted and whether the old fabric can be removed and refitted properly.",
+        },
+        {
+          id: 9,
+          question:
+            "Can I change the fabric of my old sofa during repair?",
+          answer:
+            "Yes. A sofa fabric change can give old furniture a fresh appearance without requiring a completely new sofa. You can explore different upholstery fabrics, colours and textures with Comfortify before choosing a suitable option. The condition of the existing cushions and frame should also be considered when planning the upholstery work.",
+        },
+        {
+          id: 10,
+          question:
+            "Can you repair a broken wooden sofa frame or loose joints?",
+          answer:
+            "A damaged wooden sofa frame or loose joints should be checked before deciding on the repair. The work depends on the location of the damage, the frame construction and the overall condition of the sofa. Where the existing structure can be repaired, the affected sections and joints can be addressed as part of the restoration work.",
+        },
+        {
+          id: 11,
+          question:
+            "Why does my sofa feel uncomfortable even after replacing its cushions?",
+          answer:
+            "If a sofa still feels uncomfortable after cushion replacement, the cause may be related to its springs, webbing or underlying frame support. The problem may not be limited to the foam. Having the seating structure checked can help identify the reason for uneven or sagging support and determine what should be repaired next.",
+        },
+        {
+          id: 12,
+          question: "Do you repair leather and rexine sofas?",
+          answer:
+            "Leather and rexine sofas need repair solutions suited to their particular surface material. The type of damage, such as peeling, cracking or worn upholstery, affects the work that may be possible. Share the material details and condition of your sofa with Comfortify so the team can discuss suitable treatment and available options.",
+        },
+        {
+          id: 13,
+          question: "How long does it take to repair a sofa?",
+          answer:
+            "The time required depends on the type of repair and the amount of work involved. A small cushion or stitching repair may take less time than a complete fabric change or a job that also involves the wooden frame and seating support. The timeline can be discussed more accurately once the condition of the sofa and the required work have been understood.",
+        },
+        {
+          id: 14,
+          question:
+            "Is repairing an old sofa better than buying a new one?",
+          answer:
+            "It depends on the condition of the sofa and what needs to be repaired. If the frame is still sound and the main problems are related to foam, cushions or upholstery, repairing the existing furniture may be worth considering. If the structure is severely damaged or the repair required is extensive, replacement may be a more practical choice. Assessing the sofa first helps you make a more informed decision.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "sofa-repair-in-ghaziabad",
+    HeroSection: {
+      title:
+        "Sofa Repair in Ghaziabad - Fabric Change, Foam Replacement and Upholstery",
+      description:
+        "Sofa repair in Ghaziabad by Comfortify - fabric change, foam and cushion replacement, wooden frame and joint repair, leatherette fixing and complete sofa restoration in Indirapuram, Vaishali, Raj Nagar Extension and across Ghaziabad. Call or WhatsApp +91 63985 55038 with your sofa photo for an honest estimate.",
+      backgroundImage: "/services/sofa/city/sofa-repair-in-ghaziabad.jpg",
+      backgroundAlt:
+        "Comfortify craftsman doing sofa repair in a Ghaziabad home, fabric and foam work in progress",
+    },
+    Section2: {
+      eyebrow: "SOFA REPAIR & RESTORATION BY COMFORTIFY",
+      h2_title:
+        "Sofa Repair in Ghaziabad - What We Fix at Your Home",
+      para: "Ghaziabad sofas work hard - big families, daily guests and wooden sofa sets that have been in the home for years. Most of these sets do not need replacing; new foam, fresh fabric and tightened joints make them feel new again at a fraction of the replacement cost. We cover Indirapuram, Vaishali, Raj Nagar, Raj Nagar Extension, Kaushambi, Vasundhara, Crossings Republik and Wave City. Share a photo on WhatsApp and we will explain what your sofa needs - foam, fabric, springs, frame or a full makeover - and what it will involve, before any work starts.",
+    cards: [
+  {
+    id: 1,
+    title: "Sofa Foam Replacement & Cushion Repair",
+    para: "When sofa seats become flat, uneven or uncomfortable, worn-out foam may be the reason. We assess the condition of the cushions and discuss suitable foam and filling options according to the seating support you need. Whether one cushion has lost its shape or the entire sofa feels less comfortable than before, the repair can be planned around its actual condition.",
+    imageSrc: "/services/sofa/repair/sofa-form-cloth-repair.jpg",
+    tag: "Repair",
+  },
+  {
+    id: 3,
+    title: "Wooden Sofa Frame & Joint Repair",
+    para: "Loose joints, cracked wooden sections and an unstable frame can affect the strength of a sofa as well as the way it feels when you sit down. The damaged areas need to be checked carefully before deciding how they should be repaired. We consider the existing frame and its construction while discussing suitable ways to improve the sofa's stability and support.",
+    imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+    tag: "Structural",
+  },
+  {
+    id: 4,
+    title: "Sofa Spring & Seat Support Repair",
+    para: "A sofa seat that dips in the middle or feels uneven may have a problem with its springs or underlying support. Simply adding new foam will not always solve the issue. We consider the seat structure and supporting components to understand what is causing the problem, then discuss the repair required to bring the seating back to a more comfortable condition.",
+    imageSrc: "/services/sofa/repair/spring-repair.jpg",
+    tag: "Support",
+  },
+  {
+    id: 5,
+    title: "Sofa Stitching & Upholstery Finishing Repair",
+    para: "Loose stitching, open seams and damaged upholstery around the arms, seats or backrest can spoil the appearance of a sofa. Depending on the extent of the damage, the affected sections may need stitching, refitting or upholstery work. Attention to these smaller details helps give the sofa a neater finish and keeps the repaired areas in line with the rest of the furniture.",
+    imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+    tag: "Detailing",
+  },
+  {
+    id: 6,
+    title: "Leather & Rexine Sofa Repair",
+    para: "Leather and rexine sofas need an approach that suits their surface material. Cracked, peeling or damaged sections should be assessed before choosing a repair or upholstery solution. Share the sofa's condition and material details with our team so we can discuss the suitable treatment and available options for your furniture.",
+    imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+    tag: "Surface Care",
+  },
+  {
+    id: 7,
+    title: "Complete Sofa Repair & Restoration",
+    para: "Sometimes a sofa needs attention in more than one area. The cushions may have lost their support, the fabric may be worn and the frame may also need repair. In such cases, we consider the sofa as a whole and discuss the work needed across its different components. The aim is to make practical use of the existing furniture wherever its condition allows.",
+    imageSrc: "/services/sofa/repair/complete-sofa-repair.jpg",
+    tag: "Restoration",
+  },
+],
+    },
+    Section3: {
+      eyebrow: "WHY CHOOSE US?",
+      h2_title: "Why Ghaziabad Families Choose Comfortify for Sofa Repair",
+      para: "Comfortify has 15+ years of furniture experience, 400+ satisfied clients and a 5-year warranty on repair work. For sofa repair in Ghaziabad, we first check the frame, foam, springs and cover, then suggest only the work your sofa actually needs. You choose the fabric and foam firmness from samples, the price is confirmed before work begins, and most repairs are planned around your home schedule. Call or WhatsApp +91 63985 55038 to book your sofa inspection in Ghaziabad.",
+      imageSrc: "/services/sofa/city/sofa-repair-in-ghaziabad.jpg",
+      imageTitleandAlt:
+        "Sofa repair work by Comfortify at a home in Ghaziabad",
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    section4: {
+      eyebrow: "QUALITY ASSURANCE BY COMFORTIFY",
+      h2_title:
+        "Reliable Sofa Repair with Assurance on Materials and Workmanship",
+      para: "At Comfortify, we want you to feel confident about the sofa repair work carried out at your home. Our repair guarantee covers the materials used, fabric replaced and specific areas repaired, depending on the work included in your service. Whether we replace worn-out foam, change the upholstery fabric, repair the wooden frame or improve the seating support, we provide assurance on the work completed by our team. If the same problem returns in an area repaired by us within the applicable guarantee period, you can contact us so that the issue can be inspected and addressed under the agreed repair terms.",
+      materials: [
+        {
+          id: "materials-used",
+          title: "Guarantee on Materials Used",
+          para: "When new materials are used during your sofa repair, the applicable guarantee covers the materials supplied and installed by Comfortify. Whether it involves replacing foam, springs or other supporting components, we take responsibility for the materials used as part of the agreed repair work, giving you added confidence in the restoration.",
+          imageSrc: "/services/sofa/repair/spring-repair.jpg",
+          imageAlt: "High-density replacement foam and spring support components",
+          highlights: ["Supplied foam & springs", "Verified quality", "Agreed terms"],
+        },
+        {
+          id: "fabric-replacement",
+          title: "Guarantee on Sofa Fabric Replacement",
+          para: "When we replace the fabric of your sofa, our guarantee covers the fabric supplied and the upholstery work completed by our team, according to the agreed terms. We pay attention to fabric fitting, stitching and finishing to ensure the replaced upholstery looks neat and complements your existing sofa.",
+          imageSrc: "/services/sofa/repair/leather-sofa-repair.jpg",
+          imageAlt: "Replaced sofa upholstery fabric with neat stitching and finish",
+          highlights: ["Supplied fabric covered", "Neat upholstery fit", "Clean stitching"],
+        },
+        {
+          id: "frame-seating-support",
+          title: "Guarantee on Repaired Frame & Seating Support",
+          para: "A sofa's wooden frame, joints, springs and seating support play an important role in its stability and comfort. When these components are repaired by Comfortify, our guarantee covers the specific areas and workmanship included in the repair. We focus on restoring the affected sections so your sofa can provide dependable support during everyday use.",
+          imageSrc: "/services/sofa/repair/wooden-joint-sofa-repair.jpg",
+          imageAlt: "Reinforced wooden sofa frame joints and seating support webbing",
+          highlights: ["Repaired joints & springs", "Restored stability", "Covered workmanship"],
+        },
+        {
+          id: "same-repair-assurance",
+          title: "Assurance Against the Same Repair Problem",
+          para: "We stand behind the repair work completed by our team. If the same problem returns in the specific area repaired by Comfortify within its applicable guarantee period, you can contact us to have the issue inspected and addressed under the agreed terms. This assurance applies to the original repair work and does not automatically cover new damage, unrelated faults or problems caused by misuse or accidental damage.",
+          imageSrc: "/services/sofa/repair/sofa-striching.jpg",
+          imageAlt: "Quality inspection on a restored sofa after upholstery and frame repair",
+          highlights: ["Re-inspection support", "Original repair covered", "Transparent policy"],
+        },
+      ],
+      guarantee: {
+        value: "5",
+        unit: "Years",
+        label: "Guarantee",
+        note: "Assurance on materials supplied, fabric replaced, and specific repaired areas under agreed service terms.",
+      },
+      ctaLabel: "Contact now",
+      ctaHref: "/contact-us",
+    },
+    faq: {
+      eyebrow: "FREQUENTLY ASKED QUESTIONS",
+      title: "Sofa Repair in Ghaziabad - Common Questions",
+      faqs: [
+        {
+          id: 1,
+          question:
+            "Where can I get sofa repair in Ghaziabad?",
+          answer:
+            "Comfortify provides sofa repair across Ghaziabad, covering Indirapuram, Vaishali, Raj Nagar, Raj Nagar Extension, Kaushambi, Vasundhara, Crossings Republik and Wave City. Call or WhatsApp +91 63985 55038, share a photo of your sofa, and we will confirm the repair options and estimate for your locality.",
+        },
+        {
+          id: 2,
+          question: "How much does sofa repair cost in Ghaziabad?",
+          answer:
+            "The cost depends on the sofa size, number of seats, fabric grade, foam quality and whether springs or frame work are needed. A single cushion refill is very different from a full fabric change. Share photos on WhatsApp and we will give a clear estimate before work starts - no hidden charges later.",
+        },
+        {
+          id: 3,
+          question: "Do you provide sofa repair at home in Ghaziabad?",
+          answer:
+            "Yes, most sofa repair work in Ghaziabad is done at your home, including foam replacement, fabric fitting and stitching. Bigger frame or complete restoration work may be taken to the workshop and delivered back, which we confirm with you in advance.",
+        },
+        {
+          id: 4,
+          question:
+            "How long does sofa repair take in Ghaziabad?",
+          answer:
+            "Small repairs like cushion refilling or stitching are usually finished the same day. A full fabric change or complete makeover generally takes a few days depending on sofa size and fabric selection. We confirm the timeline before starting.",
+        },
+        {
+          id: 5,
+          question: "Can you change sofa fabric and foam together in Ghaziabad?",
+          answer:
+            "Yes, fabric change with fresh foam is the most common makeover we do. You pick the fabric colour and texture from samples, choose foam firmness, and we rebuild the seat comfort and look together.",
+        },
+        {
+          id: 6,
+          question: "Is there a warranty on sofa repair?",
+          answer:
+            "Yes, Comfortify gives a 5-year warranty on repair work, covering materials supplied and the specific areas repaired under the agreed service terms.",
+        },
+        {
+          id: 7,
+          question:
+            "Can a sagging sofa be repaired without buying a new one?",
+          answer:
+            "In many cases, yes. A sofa that has started sagging may have worn-out foam, damaged springs, loose webbing or an issue with its supporting frame. The correct solution depends on what is causing the problem. If the main structure is still in a repairable condition, addressing the damaged components may help restore its seating comfort without replacing the entire sofa.",
+        },
+        {
+          id: 8,
+          question:
+            "Can you replace sofa foam without changing the existing fabric?",
+          answer:
+            "Yes, replacing the foam does not always require a complete fabric change. If the existing upholstery is in suitable condition, the possibility of retaining it can be discussed. The final approach depends on how the sofa has been made, how the covers are fitted and whether the old fabric can be removed and refitted properly.",
+        },
+        {
+          id: 9,
+          question:
+            "Can I change the fabric of my old sofa during repair?",
+          answer:
+            "Yes. A sofa fabric change can give old furniture a fresh appearance without requiring a completely new sofa. You can explore different upholstery fabrics, colours and textures with Comfortify before choosing a suitable option. The condition of the existing cushions and frame should also be considered when planning the upholstery work.",
+        },
+        {
+          id: 10,
+          question:
+            "Can you repair a broken wooden sofa frame or loose joints?",
+          answer:
+            "A damaged wooden sofa frame or loose joints should be checked before deciding on the repair. The work depends on the location of the damage, the frame construction and the overall condition of the sofa. Where the existing structure can be repaired, the affected sections and joints can be addressed as part of the restoration work.",
+        },
+        {
+          id: 11,
+          question:
+            "Why does my sofa feel uncomfortable even after replacing its cushions?",
+          answer:
+            "If a sofa still feels uncomfortable after cushion replacement, the cause may be related to its springs, webbing or underlying frame support. The problem may not be limited to the foam. Having the seating structure checked can help identify the reason for uneven or sagging support and determine what should be repaired next.",
+        },
+        {
+          id: 12,
+          question: "Do you repair leather and rexine sofas?",
+          answer:
+            "Leather and rexine sofas need repair solutions suited to their particular surface material. The type of damage, such as peeling, cracking or worn upholstery, affects the work that may be possible. Share the material details and condition of your sofa with Comfortify so the team can discuss suitable treatment and available options.",
+        },
+        {
+          id: 13,
+          question: "How long does it take to repair a sofa?",
+          answer:
+            "The time required depends on the type of repair and the amount of work involved. A small cushion or stitching repair may take less time than a complete fabric change or a job that also involves the wooden frame and seating support. The timeline can be discussed more accurately once the condition of the sofa and the required work have been understood.",
+        },
+        {
+          id: 14,
+          question:
+            "Is repairing an old sofa better than buying a new one?",
+          answer:
+            "It depends on the condition of the sofa and what needs to be repaired. If the frame is still sound and the main problems are related to foam, cushions or upholstery, repairing the existing furniture may be worth considering. If the structure is severely damaged or the repair required is extensive, replacement may be a more practical choice. Assessing the sofa first helps you make a more informed decision.",
+        },
+      ],
+    },
+  },
+  {
     slug: "sofa-cum-bed-repair",
     HeroSection: {
       title:
